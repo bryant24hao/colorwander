@@ -7,7 +7,7 @@
   "module": "./src/index.js",
   "types": "./types/index.d.ts",
   "bin": {
-    "colorwander-colors": "./bin/colorwander-colors.mjs"
+    "colorwander-colors": "bin/colorwander-colors.mjs"
   },
   "exports": {
     ".": {
