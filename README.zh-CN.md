@@ -25,6 +25,9 @@
 </p>
 
 <p>
+  <a href="https://www.npmjs.com/package/colorwander-colors">
+    <img src="https://img.shields.io/npm/v/colorwander-colors?style=flat-square&color=CB3837&logo=npm" alt="npm 版本" />
+  </a>
   <a href="https://github.com/bryant24hao/colorwander/actions/workflows/ci.yml">
     <img src="https://github.com/bryant24hao/colorwander/actions/workflows/ci.yml/badge.svg" alt="CI Status" />
   </a>
@@ -68,6 +71,10 @@
 
 ### 代码快速上手（JS / TS）
 
+```bash
+npm install colorwander-colors
+```
+
 ```js
 import {
   nameColor,
@@ -76,7 +83,7 @@ import {
   generateTonalScale,
   wcagAudit,
   exportPalette,
-} from './src/index.js';
+} from 'colorwander-colors';
 
 // 1. CIEDE2000 感知匹配中国传统色（带低饱和防误判门控）
 nameColor('#826F6A', { locale: 'zh-Hans' });
@@ -104,13 +111,13 @@ const css = exportPalette(['#F0EEE9', '#1A1A1A', '#F4B89D', '#5C6E8A'], { format
 ### CLI 命令行示例
 
 ```bash
-node bin/colorwander-colors.mjs name "#5C6E8A" --locale zh-Hans
-node bin/colorwander-colors.mjs palette "#0D0806,#826F6A,#A08172,#F09C57,#C59573,#D36D42" --locale ja
-node bin/colorwander-colors.mjs nearest "#F4B89D" --locale zh-Hans --limit 5
-node bin/colorwander-colors.mjs search "天青" --locale zh-Hans
-node bin/colorwander-colors.mjs scale "#5C6E8A"
-node bin/colorwander-colors.mjs contrast "#1A1A1A" "#F0EEE9"
-node bin/colorwander-colors.mjs export "#F0EEE9,#1A1A1A,#F4B89D,#5C6E8A" --format tailwind
+npx colorwander-colors name "#5C6E8A" --locale zh-Hans
+npx colorwander-colors palette "#0D0806,#826F6A,#A08172,#F09C57,#C59573,#D36D42" --locale ja
+npx colorwander-colors nearest "#F4B89D" --locale zh-Hans --limit 5
+npx colorwander-colors search "天青" --locale zh-Hans
+npx colorwander-colors scale "#5C6E8A"
+npx colorwander-colors contrast "#1A1A1A" "#F0EEE9"
+npx colorwander-colors export "#F0EEE9,#1A1A1A,#F4B89D,#5C6E8A" --format tailwind
 ```
 
 ### 在线体验 3 款纯前端开源工具（也支持本地零构建运行）
