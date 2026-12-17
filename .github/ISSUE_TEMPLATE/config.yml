@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Website & Free Web Tools
+    url: https://colorwander.app/
+    about: Explore ColorWander layouts, user manual, and free online color tools.
+  - name: Download on the App Store
+    url: https://apps.apple.com/app/id6765602238
+    about: Free download for iPhone and iPad (iOS 16+).
+  - name: User Manual & Troubleshooting
+    url: https://colorwander.app/docs/troubleshooting
+    about: Check quick fixes and answers to common questions.
+  - name: Support & Press Email
+    url: https://colorwander.app/support
+    about: Contact the developer directly (bryant@colorwander.app).

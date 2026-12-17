@@ -1,0 +1,87 @@
+{
+  "name": "ColorWander Curated Photo Color Palettes",
+  "version": "1.0.0",
+  "source": "https://colorwander.app/palettes/",
+  "description": "Six-color palettes extracted directly from real-world travel and everyday photography using ColorWander (朝色夕拾).",
+  "license": "MIT",
+  "palettes": [
+    {
+      "slug": "rome-sunset",
+      "name": "Rome Sunset",
+      "colors": ["#0D0806", "#826F6A", "#A08172", "#F09C57", "#C59573", "#D36D42"],
+      "url": "https://colorwander.app/palettes/rome-sunset"
+    },
+    {
+      "slug": "colosseum-blue-hour",
+      "name": "Colosseum Blue Hour",
+      "colors": ["#041240", "#0D0B08", "#3B2A16", "#122A6A", "#73572B", "#B89549"],
+      "url": "https://colorwander.app/palettes/colosseum-blue-hour"
+    },
+    {
+      "slug": "pantheon-summer-sky",
+      "name": "Pantheon Stone",
+      "colors": ["#4F453C", "#736C65", "#909395", "#B9B5B0", "#201B19", "#E7DCC4"],
+      "url": "https://colorwander.app/palettes/pantheon-summer-sky"
+    },
+    {
+      "slug": "roman-pines",
+      "name": "Roman Pines",
+      "colors": ["#21231A", "#3F4237", "#65685A", "#A49F71", "#C9C5C7", "#6888CA"],
+      "url": "https://colorwander.app/palettes/roman-pines"
+    },
+    {
+      "slug": "florence-through-trees",
+      "name": "Florence View",
+      "colors": ["#0A0B0B", "#AAA398", "#252827", "#C9C7C3", "#7F8173", "#4E514C"],
+      "url": "https://colorwander.app/palettes/florence-through-trees"
+    },
+    {
+      "slug": "tropical-shore",
+      "name": "Tropical Shore",
+      "colors": ["#AAC6E5", "#6E8A9E", "#607789", "#8EB2DE", "#464A47", "#23261F"],
+      "url": "https://colorwander.app/palettes/tropical-shore"
+    },
+    {
+      "slug": "quiet-harbor",
+      "name": "Quiet Harbor",
+      "colors": ["#CADCE8", "#94ADBA", "#536C7A", "#7A8D98", "#42454A", "#17191E"],
+      "url": "https://colorwander.app/palettes/quiet-harbor"
+    },
+    {
+      "slug": "white-tower-blue-sky",
+      "name": "Bright Blue Sky",
+      "colors": ["#377BF6", "#4299FA", "#69ADF8", "#686877", "#8E95AF", "#383D51"],
+      "url": "https://colorwander.app/palettes/white-tower-blue-sky"
+    },
+    {
+      "slug": "daytime-moon",
+      "name": "Daytime Moon",
+      "colors": ["#94BCE7", "#A0CAF0", "#747038", "#191C20", "#4E4C30", "#8C8F61"],
+      "url": "https://colorwander.app/palettes/daytime-moon"
+    },
+    {
+      "slug": "blue-tile-arch",
+      "name": "Blue Tile Arch",
+      "colors": ["#D1D4E3", "#8C9AB2", "#AEB3C4", "#4E5C7A", "#6B7996", "#38435E"],
+      "url": "https://colorwander.app/palettes/blue-tile-arch"
+    },
+    {
+      "slug": "marble-statue",
+      "name": "Marble and Shadow",
+      "colors": ["#C5B8A8", "#3B332C", "#A09588", "#7D7063", "#594E46", "#201B15"],
+      "url": "https://colorwander.app/palettes/marble-statue"
+    },
+    {
+      "slug": "noodle-bowl",
+      "name": "Warm Noodle Bowl",
+      "colors": ["#B68F5B", "#977241", "#725125", "#462B14", "#CBB390", "#DEDAD0"],
+      "url": "https://colorwander.app/palettes/noodle-bowl"
+    },
+    {
+      "slug": "river-town",
+      "name": "River Town",
+      "colors": ["#626163", "#79787C", "#4A484B", "#949497", "#B5C1C5", "#F6EEDC"],
+      "url": "https://colorwander.app/palettes/river-town"
+    }
+  ]
+}
