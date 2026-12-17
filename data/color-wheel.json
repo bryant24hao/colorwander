@@ -1,0 +1,1042 @@
+{
+  "palettes": [
+    {
+      "id": "dopamine",
+      "colors": ["#f38d8d", "#f7b58b", "#f3c458", "#f6dd7e", "#c5e175", "#76cdba", "#8bc1e1", "#7f96df", "#b598ed", "#ecbdf4", "#e992d2", "#ffc0d4"]
+    },
+    {
+      "id": "morandi",
+      "colors": ["#cfb6b0", "#b4a47e", "#c8cfb0", "#8eb47e", "#b0cfb6", "#7eb4a4", "#b0c8cf", "#7e8eb4", "#b6b0cf", "#a47eb4", "#cfb0c8", "#b47e8e"]
+    },
+    {
+      "id": "seasons",
+      "colors": ["#f2c2c8", "#c9dd8a", "#b7d7ee", "#f6d56a", "#f2b199", "#6eb8cc", "#e8a15c", "#e6c86a", "#b56b58", "#d4e2ec", "#a9b6c2", "#d8b89a"]
+    },
+    {
+      "id": "macaron",
+      "colors": ["#f6c9d4", "#c9e6dc", "#f8d7a8", "#c9d4f2", "#f4c4b0", "#c5ddb4", "#f6d3c6", "#d4e3f2", "#f7e3a4", "#e4d0f2", "#e0c4ae", "#c4b6dc"]
+    }
+  ],
+  "copy": {
+    "en": {
+      "ui": {
+        "spin": "Spin",
+        "spinning": "Spinning",
+        "again": "Spin again",
+        "share": "Share",
+        "copy": "Copy hex",
+        "copied": "Copied",
+        "taskLabel": "Today's colorwalk",
+        "paletteLabel": "Palette",
+        "empty": "Spin the wheel and take one color outside.",
+        "shareText": "Go find {name} {hex} before the day cools.",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "Dopamine",
+          "colors": [
+            {"name": "Tomato Candy", "caption": "A tomato still warm from the stall.", "task": "Look for tomato red on fruit, a door, or a hat."},
+            {"name": "Peach Radio", "caption": "Peach, still warm from the afternoon.", "task": "Look for warm peach on fruit, a wall, or the evening sun."},
+            {"name": "Mango Slice", "caption": "Mango, cut open in the heat.", "task": "Look for mango yellow at a stall, on a taxi, or in cloth."},
+            {"name": "Lemon Bulb", "caption": "Pale lemon, switched on at noon.", "task": "Look for pale lemon on a sign, a fruit, or a jacket."},
+            {"name": "Green Apple", "caption": "Crisp as a green apple at lunch.", "task": "Look for yellow-green on a leaf, a bottle, or a shoe."},
+            {"name": "Mint Hop", "caption": "Mint, cold in the glass.", "task": "Look for bright mint on a cup, a tile, or a shop sign."},
+            {"name": "Sky Bubble", "caption": "Clear blue, like a bubble at noon.", "task": "Look for sky blue in a puddle, a window, or the open sky."},
+            {"name": "Blue Hour Soda", "caption": "Fizz still in the evening glass.", "task": "Look for periwinkle on a sign at dusk, a notebook, or tiles."},
+            {"name": "Grape Candy", "caption": "Grape candy, unwrapped at the counter.", "task": "Look for grape purple on a wrapper, a flower, or a bag."},
+            {"name": "Lilac Candy", "caption": "Pale lilac, sweet as the wrapper.", "task": "Look for pale lilac on a wrapper, a bow, or the sunset's edge."},
+            {"name": "Cotton Cloud", "caption": "Cotton candy, pink in the open air.", "task": "Look for cotton-candy pink on a dessert, a cloud, or a sweater."},
+            {"name": "Strawberry Fizz", "caption": "Strawberry milk, still cold in the glass.", "task": "Look for strawberry pink in a drink, a petal, or a tote bag."}
+          ]
+        },
+        "morandi": {
+          "name": "Morandi",
+          "colors": [
+            {"name": "Dusty Coral", "caption": "Dusty coral, like sun-worn cloth.", "task": "Look for muted coral in old cloth, a pot, or plaster."},
+            {"name": "Sand Letter", "caption": "A sandy envelope in the afternoon.", "task": "Look for sandy beige on an envelope, a wall, or dry grass."},
+            {"name": "Dried Hay", "caption": "Hay gone dull in the dry light.", "task": "Look for hay green in straw, a basket, or an old book."},
+            {"name": "Sage Cloth", "caption": "Sage, the color of a worn coat.", "task": "Look for sage green on leaves, a coat, or a ceramic cup."},
+            {"name": "Rain Green", "caption": "Pale green left on the wet step.", "task": "Look for rain green on a wet leaf, a wall, or a coat."},
+            {"name": "Still Water", "caption": "Teal, flat as water in a bowl.", "task": "Look for a quiet teal in water, on tile, or a glazed pot."},
+            {"name": "Fog Blue", "caption": "Blue thinned by morning fog.", "task": "Look for a foggy blue in the sky, a shirt, or distant hills."},
+            {"name": "Diluted Ink", "caption": "Ink watered down on cheap paper.", "task": "Look for a dusty blue in denim, a notebook, or the evening sky."},
+            {"name": "Dusty Lilac", "caption": "Lilac dust on a paper bag.", "task": "Look for a gray lilac in flowers, a scarf, or dusk on a wall."},
+            {"name": "Pressed Violet", "caption": "Violet pressed flat in a book.", "task": "Look for a muted violet in a flower, book cloth, or a scarf."},
+            {"name": "Ash Rose", "caption": "A mauve rose, dried in the shade.", "task": "Look for a dusty rose in fabric, a petal, or a mark on a cup."},
+            {"name": "Faded Rose", "caption": "A faded rose on yesterday's cloth.", "task": "Look for a faded rose in old fabric, a petal, or a cup."}
+          ]
+        },
+        "seasons": {
+          "name": "Four seasons",
+          "colors": [
+            {"name": "Cherry Blossom", "caption": "Blossom pink on a cool morning.", "task": "Look for blossom pink on a flower, a bun, or confetti."},
+            {"name": "New Leaf", "caption": "A new leaf after the rain.", "task": "Look for a young yellow-green in new leaves, herbs, or a market stall."},
+            {"name": "Spring Rain", "caption": "Pale blue, rinsed by spring rain.", "task": "Look for a washed blue in the rain, a puddle, or a clear umbrella."},
+            {"name": "High Noon", "caption": "Noon sun on a bare wall.", "task": "Look for noon yellow on a sunlit wall, a lemon, or a sign."},
+            {"name": "Coral Melon", "caption": "The pale flesh near the rind.", "task": "Look for pale coral-peach on melon, a towel, or a swim cap."},
+            {"name": "Shallow Sea", "caption": "Clear water over a sandy bottom.", "task": "Look for a clear sea blue in water, glass, or a pool."},
+            {"name": "Persimmon", "caption": "A persimmon still on the branch.", "task": "Look for persimmon orange on fruit, a leaf, or a lantern."},
+            {"name": "Wheat Field", "caption": "Wheat gold, cut and left to dry.", "task": "Look for wheat gold in bread, dry grass, or a field."},
+            {"name": "Maple Sugar", "caption": "Burnt sugar on a maple leaf.", "task": "Look for maple brown on a leaf, in wood, or a pastry."},
+            {"name": "First Frost", "caption": "Frost, barely blue in the morning.", "task": "Look for pale frost on cold metal, a pale sky, or your breath."},
+            {"name": "Silver Branch", "caption": "A bare branch in pencil gray.", "task": "Look for silver gray on bare branches, a railing, or clouds."},
+            {"name": "Hearth", "caption": "Warm beige from the wood stove.", "task": "Look for hearth beige in wood, wool, or a cup of tea."}
+          ]
+        },
+        "macaron": {
+          "name": "Macaron",
+          "colors": [
+            {"name": "Rose Macaron", "caption": "Pale rose shell in the pastry case.", "task": "Look for a pale rose on a pastry, a ribbon, or soap."},
+            {"name": "Mint Cream", "caption": "Mint cream, cold from the case.", "task": "Look for pale mint in ice cream, on a wall, or a cup."},
+            {"name": "Vanilla", "caption": "Vanilla cream, warm in the hand.", "task": "Look for warm vanilla cream on a pastry, paper, or a candle."},
+            {"name": "Blueberry Cream", "caption": "Blueberry stirred into milk.", "task": "Look for a milky blue on a wrapper, a plate, or the sky."},
+            {"name": "Peach Shell", "caption": "A peach shell held up to the light.", "task": "Look for a pale peach on fruit, a shell, or warm light on a wall."},
+            {"name": "Pistachio", "caption": "Pistachio, ground fine and pale.", "task": "Look for pale pistachio in nuts, a cake, or a painted door."},
+            {"name": "Strawberry Milk", "caption": "Strawberry milk, pale in the glass.", "task": "Look for strawberry-milk pink in a drink, a box, or fabric."},
+            {"name": "Sea Salt", "caption": "A pinch of salt in pale blue.", "task": "Look for sea-salt blue in the sea, a shirt, or ceramic."},
+            {"name": "Lemon Zest", "caption": "Pale lemon grated over a tart.", "task": "Look for pale lemon on zest, a macaron, or a note."},
+            {"name": "Taro", "caption": "Pale taro in a small bowl.", "task": "Look for pale taro on a dessert, a flower, or a sweater."},
+            {"name": "Café au Lait", "caption": "Milky coffee, light in the cup.", "task": "Look for milky coffee brown on a cup, a bag, or wood."},
+            {"name": "Violet Cream", "caption": "Violet folded into cold cream.", "task": "Look for a pale violet in flowers, on paper, or the sky after rain."}
+          ]
+        }
+      }
+    },
+    "zh-Hans": {
+      "ui": {
+        "spin": "转一下",
+        "spinning": "转动中",
+        "again": "再转一次",
+        "share": "分享",
+        "copy": "复制色值",
+        "copied": "已复制",
+        "taskLabel": "一件小事",
+        "paletteLabel": "色板",
+        "empty": "转一下，抽出今天要找的颜色。",
+        "shareText": "今天抽到 {name} {hex}。出门找找看。",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "多巴胺",
+          "colors": [
+            {"name": "糖番茄", "caption": "纸盒里的浅粉番茄。", "task": "找一块软番茄红：水果摊、帆布袋、门口的帽子。"},
+            {"name": "蜜桃糖", "caption": "傍晚的桃子，手里还热。", "task": "找一块暖桃色：水果摊、窗帘、傍晚的墙。"},
+            {"name": "芒果金", "caption": "切开的芒果，汁还热。", "task": "找一块芒果黄：水果摊、出租车、一块桌布。"},
+            {"name": "柠檬灯", "caption": "灯一拧开，黄是浅的。", "task": "找一块浅柠檬黄：招牌、柠檬、一件外套。"},
+            {"name": "青苹糖", "caption": "咬一口，会响的青苹果。", "task": "找一块青苹黄绿：叶子、瓶子、一只球鞋。"},
+            {"name": "薄荷冰", "caption": "刚开瓶的薄荷，还凉。", "task": "找一块薄荷绿：杯子、瓷砖、一块招牌。"},
+            {"name": "晴空糖", "caption": "中午的天，薄薄一层蓝。", "task": "找一块浅天蓝：天空、水洼、一块玻璃。"},
+            {"name": "蓝紫糖", "caption": "便利店灯下的蓝紫汽水。", "task": "找一块透亮蓝紫：黄昏招牌、笔记本、瓷砖。"},
+            {"name": "葡萄软糖", "caption": "糖纸里那颗软软的紫。", "task": "找一块浅葡萄紫：糖纸、花朵、发夹。"},
+            {"name": "丁香糖", "caption": "糖纸上那块浅丁香。", "task": "找一块浅丁香粉：糖纸、晚霞边、一只发夹。"},
+            {"name": "棉花糖", "caption": "粉里一点紫，化得很慢。", "task": "找一块棉花糖粉：甜品、云、一件毛衣。"},
+            {"name": "草莓冰", "caption": "刚倒的草莓奶，还是冰的。", "task": "找一块浅草莓粉：饮料、花瓣、帆布袋。"}
+          ]
+        },
+        "morandi": {
+          "name": "莫兰迪",
+          "colors": [
+            {"name": "灰珊瑚", "caption": "墙皮上晒旧的珊瑚粉。", "task": "找一块灰珊瑚：旧布、花盆、墙皮。"},
+            {"name": "沙信封", "caption": "抽屉里那封沙色的信。", "task": "找一块沙米色：信封、墙、一把干草。"},
+            {"name": "干草捆", "caption": "干草发灰，黄绿已经不亮。", "task": "找一块哑光黄绿：稻草、篮子、旧书。"},
+            {"name": "鼠尾草", "caption": "窗台上的鼠尾草，灰绿。", "task": "找一块灰绿：叶子、大衣、一只陶杯。"},
+            {"name": "雨后绿", "caption": "台阶上还没干的浅绿。", "task": "找一块浅灰绿：湿叶子、墙、一件外套。"},
+            {"name": "平水面", "caption": "没风，池水青得发灰。", "task": "找一块灰青绿：水面、瓷砖、一只釉罐。"},
+            {"name": "晨雾蓝", "caption": "早上的雾，把蓝冲淡了。", "task": "找一块雾蓝：早晨的天、衬衫、远山。"},
+            {"name": "浅墨蓝", "caption": "纸上的蓝墨，兑过水。", "task": "找一块灰蓝：牛仔裤、笔记本、傍晚的天。"},
+            {"name": "灰丁香", "caption": "旧信纸上淡淡的灰紫。", "task": "找一块灰紫：干花、围巾、旧墙。"},
+            {"name": "书里紫", "caption": "两页纸中间夹着的紫。", "task": "找一块旧紫：干花、书衣、一条围巾。"},
+            {"name": "纸玫瑰", "caption": "玫瑰印在纸上，已经灰了。", "task": "找一块灰玫瑰：旧布、花瓣、杯沿。"},
+            {"name": "褪玫瑰", "caption": "柜里那件洗旧的玫瑰布。", "task": "找一块褪玫瑰：旧布、花瓣、一只杯子。"}
+          ]
+        },
+        "seasons": {
+          "name": "四季",
+          "colors": [
+            {"name": "淡樱", "caption": "雨后的樱花，粉得很浅。", "task": "找一块浅樱粉：花枝、点心、一张纸。"},
+            {"name": "嫩芽", "caption": "叶尖刚展开，是黄绿的。", "task": "找一块嫩黄绿：新叶子、菜摊、一根葱。"},
+            {"name": "春雨蓝", "caption": "雨停了，天被洗成浅蓝。", "task": "找一块被雨洗过的浅蓝：水洼、透明伞、天空。"},
+            {"name": "日头", "caption": "中午的墙晒成亮黄。", "task": "找一块正午黄：晒热的墙、柠檬、招牌。"},
+            {"name": "浅瓜瓤", "caption": "靠皮那层，浅浅的肉色。", "task": "找一块浅肉色：近皮的瓜瓤、毛巾、泳帽。"},
+            {"name": "浅滩", "caption": "水很浅，脚背看得清。", "task": "找一块浅海蓝：退潮的水、玻璃、泳池。"},
+            {"name": "秋柿", "caption": "枝上的柿子，傍晚发橙。", "task": "找一块柿子橙：水果、秋叶、一盏灯笼。"},
+            {"name": "麦穗", "caption": "晒干的麦穗，黄而不焦。", "task": "找一块麦金色：面包、干草、一片田。"},
+            {"name": "枫叶棕", "caption": "枫叶干了，棕里带一点红。", "task": "找一块枫叶棕：干叶、木头、一块点心。"},
+            {"name": "薄霜", "caption": "霜很薄，白里透着蓝。", "task": "找一块霜色：冰栏杆、淡天、呵出的白气。"},
+            {"name": "银树枝", "caption": "秃枝像铅笔灰，不带蓝。", "task": "找一块银灰：秃枝、铁栏杆、一块云。"},
+            {"name": "炉边", "caption": "靠近炉子的木头，暖米色。", "task": "找一块暖米色：木头、毛衣、一杯茶。"}
+          ]
+        },
+        "macaron": {
+          "name": "马卡龙",
+          "colors": [
+            {"name": "玫瑰壳", "caption": "柜里的玫瑰壳，粉得很浅。", "task": "找一块浅玫瑰粉：点心柜、丝带、一块肥皂。"},
+            {"name": "奶薄荷", "caption": "裱花袋里浅浅的薄荷奶。", "task": "找一块浅薄荷绿：冰淇淋、墙、一只杯子。"},
+            {"name": "香草奶", "caption": "奶油是暖的，带一点桃。", "task": "找一块暖奶油色：点心、包装纸、蜡烛。"},
+            {"name": "蓝莓奶", "caption": "蓝莓搅进牛奶，蓝变浅了。", "task": "找一块奶蓝紫：包装盒、瓷盘、薄云。"},
+            {"name": "浅桃壳", "caption": "壳很薄，对着光是浅桃。", "task": "找一块浅蜜桃：水果、贝壳、暖光里的墙。"},
+            {"name": "果仁绿", "caption": "碾碎的开心果，浅黄绿。", "task": "找一块浅果仁绿：坚果、蛋糕、一扇旧门。"},
+            {"name": "莓牛奶", "caption": "草莓兑了奶，粉得很浅。", "task": "找一块极浅莓粉：饮料、纸盒、一块布。"},
+            {"name": "海盐奶", "caption": "浅灰蓝的奶油，撒一点盐。", "task": "找一块浅灰蓝：海盐蛋糕、衬衫、陶瓷。"},
+            {"name": "柠檬屑", "caption": "刚擦下的柠檬皮，黄而浅。", "task": "找一块浅柠檬黄：果皮、马卡龙、一张便签。"},
+            {"name": "芋泥奶", "caption": "芋泥还温，紫得很浅。", "task": "找一块浅芋紫：甜品、干花、一件毛衣。"},
+            {"name": "奶咖啡", "caption": "咖啡兑足了奶，颜色发浅。", "task": "找一块浅咖啡奶：杯子、纸袋、浅色木。"},
+            {"name": "雪青奶", "caption": "奶油里只搅进一点浅紫。", "task": "找一块浅雪青：花朵、包装纸、一块蛋糕。"}
+          ]
+        }
+      }
+    },
+    "zh-Hant": {
+      "ui": {
+        "spin": "轉一下",
+        "spinning": "轉動中",
+        "again": "再轉一次",
+        "share": "分享",
+        "copy": "複製色碼",
+        "copied": "已複製",
+        "taskLabel": "今日任務",
+        "paletteLabel": "色板",
+        "empty": "出門前轉一下，抽出今天的顏色。",
+        "shareText": "今天的顏色：{name} {hex}。出門找找看。",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "多巴胺",
+          "colors": [
+            {"name": "番茄糖", "caption": "番茄還軟，盒子裡是熱的。", "task": "找這塊番茄紅：水果攤、一扇門、棒球帽。"},
+            {"name": "蜜桃電台", "caption": "熟透的蜜桃，傍晚還熱。", "task": "找這塊蜜桃橙：水果攤、牆、傍晚的太陽。"},
+            {"name": "芒果切片", "caption": "芒果切面，中午還在發光。", "task": "找這塊芒果黃：水果攤、計程車、一塊布。"},
+            {"name": "檸檬燈泡", "caption": "檯燈一開，檸檬黃鋪開來。", "task": "找這塊淺檸檬黃：招牌、水果、外套。"},
+            {"name": "青蘋果", "caption": "冰過的青蘋果，咬下去會響。", "task": "找這塊青蘋黃綠：葉子、玻璃瓶、球鞋。"},
+            {"name": "薄荷跳跳", "caption": "薄荷汽水，第一口是涼的。", "task": "找這塊薄荷綠：杯子、磁磚、招牌。"},
+            {"name": "晴空泡泡", "caption": "中午的天空，一顆還沒破的藍。", "task": "找這塊淺天藍：天空、水窪、玻璃窗。"},
+            {"name": "黃昏汽水", "caption": "傍晚了，藍紫還在冒泡。", "task": "找這塊透藍紫：黃昏招牌、筆記本、磁磚。"},
+            {"name": "葡萄軟糖", "caption": "葡萄軟糖，含著還是涼的。", "task": "找這塊軟紫：糖紙、繡球花、筆記本。"},
+            {"name": "糖果星球", "caption": "薄糖紙，透出一點紫粉。", "task": "找這塊淡紫粉：糖紙、晚霞邊、包裝盒。"},
+            {"name": "棉花糖雲", "caption": "棉花糖，午後化得很慢。", "task": "找這塊棉花糖粉：甜點櫃、雲、毛衣。"},
+            {"name": "草莓汽水", "caption": "草莓汽水，第一口還是冰的。", "task": "找這塊草莓汽水粉：飲料、花瓣、帆布袋。"}
+          ]
+        },
+        "morandi": {
+          "name": "莫蘭迪",
+          "colors": [
+            {"name": "舊珊瑚", "caption": "珊瑚在窗台上，曬成灰粉。", "task": "找這塊灰珊瑚：舊布、花盆、老牆。"},
+            {"name": "沙色信", "caption": "一封沙色的信，放久了。", "task": "找這塊沙米色：信封、土牆、乾草。"},
+            {"name": "乾草", "caption": "乾草曬過，只剩灰綠。", "task": "找這塊乾草灰綠：稻草、籃子、舊書。"},
+            {"name": "鼠尾草", "caption": "鼠尾草，陰天裡的那種綠。", "task": "找這塊鼠尾草綠：葉子、大衣、陶杯。"},
+            {"name": "雨綠", "caption": "雨停後，葉子上這層淺綠。", "task": "找這塊淺灰綠：濕葉子、牆、外套。"},
+            {"name": "靜水", "caption": "午後沒風，水面是灰青的。", "task": "找這塊灰青：水面、磁磚、茶罐。"},
+            {"name": "霧藍", "caption": "晨霧後面，那層淺藍。", "task": "找這塊霧藍：清晨的天、襯衫、遠山。"},
+            {"name": "淡墨", "caption": "墨裡加了水，藍是灰的。", "task": "找這塊淡墨藍：丹寧、筆記本、傍晚的天。"},
+            {"name": "灰紫", "caption": "舊布上的紫，已經灰了。", "task": "找這塊灰紫：花、圍巾、洗舊的布。"},
+            {"name": "書頁紫", "caption": "夾在兩頁紙裡的那點紫。", "task": "找這塊書頁紫：花、書套、圍巾。"},
+            {"name": "灰玫瑰", "caption": "花瓶裡的玫瑰，粉已經灰了。", "task": "找這塊灰玫瑰：舊布、花瓣、杯緣。"},
+            {"name": "褪色玫瑰", "caption": "洗過的玫瑰，紅是舊的。", "task": "找這塊褪色玫瑰：舊布、花瓣、杯子。"}
+          ]
+        },
+        "seasons": {
+          "name": "四季",
+          "colors": [
+            {"name": "櫻花", "caption": "風裡的櫻，粉得很淺。", "task": "找這塊淺櫻粉：花、櫻餅、紙屑。"},
+            {"name": "新芽", "caption": "枝頭的新葉，綠還帶黃。", "task": "找這塊嫩黃綠：新葉、菜攤、豆苗。"},
+            {"name": "春雨", "caption": "雨剛停，天還是淺的。", "task": "找這塊雨後的藍：水窪、透明傘、天空。"},
+            {"name": "正午", "caption": "正午的牆，黃得沒處躲。", "task": "找這塊正午黃：曬熱的牆、檸檬、招牌。"},
+            {"name": "淺瓜瓤", "caption": "靠皮的瓜肉，淺得像桃。", "task": "找這塊淺桃瓜肉：水果、毛巾、泳帽。"},
+            {"name": "淺海", "caption": "水很淺，看得到底下的沙。", "task": "找這塊淺海藍：海邊、玻璃、泳池。"},
+            {"name": "柿子", "caption": "枝上的柿子，午後是暖的。", "task": "找這塊柿子橙：水果、葉子、燈籠。"},
+            {"name": "麥田", "caption": "午後的麥田，黃得發乾。", "task": "找這塊麥金色：麵包、乾草、一片田。"},
+            {"name": "楓糖", "caption": "楓糖熬久，邊緣焦了。", "task": "找這塊楓糖棕：葉子、木頭、點心。"},
+            {"name": "初霜", "caption": "車頂上的霜，白裡有藍。", "task": "找這塊霜白藍：鐵欄杆、淡天、哈出的氣。"},
+            {"name": "銀枝", "caption": "冬日的枯枝，像鉛筆灰。", "task": "找這塊銀灰：枯枝、鐵欄杆、雲。"},
+            {"name": "壁爐", "caption": "冷天靠著壁爐，木頭是暖的。", "task": "找這塊暖米色：木頭、毛衣、熱茶。"}
+          ]
+        },
+        "macaron": {
+          "name": "馬卡龍",
+          "colors": [
+            {"name": "玫瑰馬卡龍", "caption": "甜點櫃裡，玫瑰殼是淺粉。", "task": "找這塊玫瑰殼粉：點心、緞帶、肥皂。"},
+            {"name": "薄荷奶", "caption": "薄荷奶霜，入口是涼的。", "task": "找這塊薄荷奶色：冰淇淋、杯子、牆。"},
+            {"name": "香草殼", "caption": "香草殼，奶油色，偏暖。", "task": "找這塊香草奶油色：點心、蠟燭、紙。"},
+            {"name": "藍莓奶油", "caption": "藍莓奶油，藍是加過奶的。", "task": "找這塊藍莓奶藍：包裝、盤子、天空。"},
+            {"name": "蜜桃殼", "caption": "對光看，蜜桃殼裡面是淺的。", "task": "找這塊淺蜜桃：水果、貝殼、暖牆。"},
+            {"name": "開心果", "caption": "開心果碎，綠得很淺。", "task": "找這塊開心果綠：堅果、蛋糕、紙袋。"},
+            {"name": "草莓牛奶", "caption": "草莓加了奶，粉幾乎要淡掉。", "task": "找這塊草莓牛奶色：飲料、紙盒、布。"},
+            {"name": "海鹽", "caption": "海鹽殼，藍裡有一點灰。", "task": "找這塊海鹽淺藍：海、襯衫、陶瓷杯。"},
+            {"name": "檸檬皮", "caption": "剛刨下來的檸檬皮，黃而淺。", "task": "找這塊檸檬皮黃：果皮、馬卡龍、便條。"},
+            {"name": "芋泥", "caption": "芋泥蒸軟了，紫是淡的。", "task": "找這塊芋泥淺紫：甜點、花、毛衣。"},
+            {"name": "咖啡牛奶", "caption": "咖啡加了很多奶，褐色變淺。", "task": "找這塊咖啡牛奶色：杯子、紙袋、木頭。"},
+            {"name": "紫羅蘭奶", "caption": "紫花拌進奶油，顏色變淺。", "task": "找這塊紫羅蘭奶色：花、包裝紙、雨後的天。"}
+          ]
+        }
+      }
+    },
+    "ja": {
+      "ui": {
+        "spin": "回す",
+        "spinning": "回転中",
+        "again": "もう一度",
+        "share": "共有",
+        "copy": "コードをコピー",
+        "copied": "コピーしました",
+        "taskLabel": "今日の色さんぽ",
+        "paletteLabel": "パレット",
+        "empty": "回して、朝の一色を引こう。",
+        "shareText": "今日の色、{name} {hex}。朝の道へ。",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "ドーパミン",
+          "colors": [
+            {"name": "トマト飴", "caption": "昼の屋台のトマト飴。", "task": "薄いトマト色を探そう。果物、ドア、帽子。"},
+            {"name": "ピーチジャム", "caption": "昼下がりの桃、まだ温かい。", "task": "薄い桃色を探そう。果物、塗った壁、夕方の空。"},
+            {"name": "マンゴー飴", "caption": "正午のマンゴー、切りたて。", "task": "マンゴーの黄を探そう。屋台、タクシー、日よけ。"},
+            {"name": "レモン電球", "caption": "昼につけた、薄い電球。", "task": "薄い黄を探そう。看板、レモン、ジャケット。"},
+            {"name": "青りんご", "caption": "かじる前の、冷えた皮。", "task": "黄緑を探そう。葉、瓶、新しい靴。"},
+            {"name": "ミントソーダ", "caption": "氷の入った、昼のソーダ。", "task": "ミントの青緑を探そう。カップ、タイル、看板。"},
+            {"name": "空シャボン", "caption": "まだ割れない、昼のシャボン。", "task": "薄い青を探そう。空、水たまり、窓ガラス。"},
+            {"name": "青紫ソーダ", "caption": "夕方の瓶、まだ冷えている。", "task": "青紫を探そう。夕方の看板、ノート、タイル。"},
+            {"name": "ぶどう飴", "caption": "紙をほどいた、昼の紫。", "task": "やわらかい紫を探そう。包み紙、花、自販機。"},
+            {"name": "ライラック飴", "caption": "夕方の雲の、薄いふち。", "task": "ごく薄い紫を探そう。包み紙、雲の縁、リボン。"},
+            {"name": "わたあめ", "caption": "風のある昼、まだ溶けない。", "task": "わたあめ色を探そう。お菓子、雲、セーター。"},
+            {"name": "いちごミルク", "caption": "最初の一口、まだ冷たい。", "task": "薄いいちご色を探そう。飲み物、花びら、袋。"}
+          ]
+        },
+        "morandi": {
+          "name": "モランディ",
+          "colors": [
+            {"name": "埃の珊瑚", "caption": "窓辺で何年も乾いた布。", "task": "くすんだ珊瑚色を探そう。古い布、植木鉢、漆喰。"},
+            {"name": "砂の手紙", "caption": "引き出しの奥の、乾いた封筒。", "task": "砂のベージュを探そう。封筒、壁、枯れた草。"},
+            {"name": "干し草", "caption": "つやを落とした午後の草。", "task": "くすんだ黄緑を探そう。わら、かご、古い本。"},
+            {"name": "セージ布", "caption": "曇りの窓辺に置いた布。", "task": "灰みの緑を探そう。葉、コート、湯のみ。"},
+            {"name": "雨の緑", "caption": "雨上がりの階段に残る緑。", "task": "薄い灰緑を探そう。濡れた葉、壁、コート。"},
+            {"name": "静水", "caption": "風のない朝の、水面。", "task": "沈んだ青緑を探そう。水路、タイル、釉薬の壺。"},
+            {"name": "霧青", "caption": "朝もやの、まだ遠い丘。", "task": "霧の青を探そう。朝の空、シャツ、遠い丘。"},
+            {"name": "薄墨青", "caption": "水を足した朝のインク。", "task": "くすんだ青を探そう。デニム、ノート、夕方の空。"},
+            {"name": "埃ライラック", "caption": "押さえた、紙の上の紫。", "task": "灰みの薄紫を探そう。花、スカーフ、壁。"},
+            {"name": "押し花紫", "caption": "本のあいだで乾いた花。", "task": "沈んだ紫を探そう。押し花、本の表紙、スカーフ。"},
+            {"name": "灰ばら", "caption": "洗い終えた、薄いばら布。", "task": "灰ばらを探そう。布、花びら、湯のみの縁。"},
+            {"name": "褪せばら", "caption": "何度も洗った、ばら色の袖。", "task": "褪せたばらを探そう。古い布、花びら、袖口。"}
+          ]
+        },
+        "seasons": {
+          "name": "四季",
+          "colors": [
+            {"name": "桜", "caption": "朝の風に、まだ残る花。", "task": "薄い桜色を探そう。花、饅頭、紙の吹雪。"},
+            {"name": "若葉", "caption": "朝日に透けた、新しい葉。", "task": "若葉色を探そう。新芽、アスパラ、店先。"},
+            {"name": "春の雨", "caption": "雨に洗われた、薄い空。", "task": "洗われた青を探そう。雨空、水たまり、ビニール傘。"},
+            {"name": "正午", "caption": "影の短い、正午の壁。", "task": "正午の黄を探そう。日なたの壁、レモン、看板。"},
+            {"name": "西瓜の縁", "caption": "皮のすぐ内側、まだ冷たい。", "task": "皮際の薄い桃を探そう。西瓜、タオル、日傘。"},
+            {"name": "浅瀬", "caption": "底の小石が見える水。", "task": "底の見える青を探そう。浅瀬、ガラス瓶、プール。"},
+            {"name": "柿", "caption": "枝に残った、午後の柿。", "task": "柿色を探そう。実、枯れた葉、灯籠。"},
+            {"name": "麦畑", "caption": "乾いた午後の、麦の穂。", "task": "麦の黄を探そう。パン、枯草、畑。"},
+            {"name": "メープル", "caption": "少し焦げた、午後のメープル。", "task": "焦げた赤茶を探そう。紅葉、樹皮、カステラ。"},
+            {"name": "初霜", "caption": "青みのある朝の霜。", "task": "霜の白青を探そう。手すり、薄い空、吐いた息。"},
+            {"name": "銀の枝", "caption": "鉛筆の線のような冬の枝。", "task": "銀鼠を探そう。裸の枝、手すり、雲。"},
+            {"name": "炉端", "caption": "寒い朝の、湯気の立つ茶。", "task": "炉端のベージュを探そう。木、ウール、湯のみ。"}
+          ]
+        },
+        "macaron": {
+          "name": "マカロン",
+          "colors": [
+            {"name": "ばらマカロン", "caption": "棚の端の、ばらの殻。", "task": "薄いばら色を探そう。マカロン、リボン、石鹸。"},
+            {"name": "ミントクリーム", "caption": "ミルクの入ったミントの殻。", "task": "ごく薄いミントを探そう。クリーム、壁、カップ。"},
+            {"name": "バニラ", "caption": "室温のカスタード、飾りなし。", "task": "薄いバニラ色を探そう。カスタード、紙、ろうそく。"},
+            {"name": "ベリーミルク", "caption": "ミルクを足した、青いクリーム。", "task": "ミルクがかった青を探そう。包み、皿、薄い空。"},
+            {"name": "白桃", "caption": "光にかざした殻の内側。", "task": "薄い白桃色を探そう。果実、殻、午後の壁。"},
+            {"name": "ピスタチオ", "caption": "細かく挽いた、殻の緑。", "task": "薄いピスタチオ色を探そう。ナッツ、ケーキ、ドア。"},
+            {"name": "苺クリーム", "caption": "ケースの隅の、薄いクリーム。", "task": "ごく薄い桃ピンクを探そう。ミルク、箱、布。"},
+            {"name": "海塩", "caption": "青いクリームに、塩がひとつ。", "task": "塩のような薄い青を探そう。海、シャツ、陶器。"},
+            {"name": "レモンゼスト", "caption": "すりおろした、朝の黄。", "task": "薄いレモン色を探そう。果皮、マカロン、メモ。"},
+            {"name": "タロイモ", "caption": "蒸したての、淡い紫。", "task": "タロイモの薄紫を探そう。菓子、花、セーター。"},
+            {"name": "カフェオレ", "caption": "ミルクの勝った、ぬるい一杯。", "task": "薄いカフェオレ色を探そう。カップ、紙袋、木。"},
+            {"name": "すみれクリーム", "caption": "クリームに溶いた、薄いすみれ。", "task": "薄いすみれ色を探そう。花、紙、雨上がりの空。"}
+          ]
+        }
+      }
+    },
+    "ko": {
+      "ui": {
+        "spin": "돌리기",
+        "spinning": "회전 중",
+        "again": "다시",
+        "share": "공유",
+        "copy": "헥스 복사",
+        "copied": "복사됨",
+        "taskLabel": "오늘의 색 산책",
+        "paletteLabel": "팔레트",
+        "empty": "룰렛을 돌려, 오늘 찾을 색을 뽑으세요.",
+        "shareText": "오늘 걸을 색, {name} {hex}. 밖에서 찾으세요.",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "도파민",
+          "colors": [
+            {"name": "토마토 캔디", "caption": "상자 안, 아직 따뜻한 토마토.", "task": "토마토 핑크를 찾으세요. 과일 상자, 현관문, 모자."},
+            {"name": "복숭아 라디오", "caption": "잘 익은 복숭아, 오후 네 시의 빛.", "task": "복숭아색을 찾으세요. 과일 좌판, 벽, 저녁 해."},
+            {"name": "망고 슬라이스", "caption": "한낮에 자른 망고, 아직 따뜻하다.", "task": "망고 노랑을 찾으세요. 좌판, 택시, 천 조각."},
+            {"name": "레몬 전구", "caption": "식탁 위, 갓 켠 레몬색 전구.", "task": "밝은 레몬색을 찾으세요. 간판, 과일, 재킷."},
+            {"name": "풋사과", "caption": "한 입 베면 소리 날 연두.", "task": "아삭한 연두를 찾으세요. 잎, 병, 신발."},
+            {"name": "민트 사이다", "caption": "잔에 부은 민트, 얼음이 아직 있다.", "task": "민트를 찾으세요. 컵, 타일, 가게 간판."},
+            {"name": "하늘 방울", "caption": "오후의 풍선, 아직 안 터진 파랑.", "task": "옅은 하늘색을 찾으세요. 하늘, 물웅덩이, 유리."},
+            {"name": "블루아워 소다", "caption": "해 지기 전 소다, 거품이 남았다.", "task": "청자색을 찾으세요. 해 질 녘 간판, 공책, 타일."},
+            {"name": "포도 사탕", "caption": "포장지 속 포도 사탕, 한낮에도 말랑하다.", "task": "포도 사탕색을 찾으세요. 포장지, 꽃, 간판."},
+            {"name": "캔디 행성", "caption": "포장지를 비춘 노을, 연보랏빛이다.", "task": "옅은 라일락을 찾으세요. 포장지, 노을 끝, 리본."},
+            {"name": "솜사탕 구름", "caption": "축제 끝의 솜사탕, 아직 안 녹았다.", "task": "솜사탕 핑크를 찾으세요. 디저트, 구름, 스웨터."},
+            {"name": "딸기 사이다", "caption": "잔 안의 딸기 사이다, 첫 모금이 차갑다.", "task": "옅은 딸기색을 찾으세요. 음료, 꽃잎, 에코백."}
+          ]
+        },
+        "morandi": {
+          "name": "모란디",
+          "colors": [
+            {"name": "먼지 산호", "caption": "여러 해 볕을 본 산호, 먼지가 앉았다.", "task": "흐린 산호색을 찾으세요. 낡은 천, 화분, 회벽."},
+            {"name": "모래 편지", "caption": "서랍 속 편지, 모래처럼 마른 종이.", "task": "모래빛 베이지를 찾으세요. 봉투, 벽, 마른 풀."},
+            {"name": "마른 풀", "caption": "볕에 마른 짚, 윤기 없는 연둣빛.", "task": "흐린 짚색을 찾으세요. 짚단, 바구니, 낡은 책."},
+            {"name": "세이지 천", "caption": "옷장 안 세이지색 코트, 먼지가 얇다.", "task": "회색이 도는 초록을 찾으세요. 잎, 코트, 도자기 컵."},
+            {"name": "비의 초록", "caption": "비 그친 계단, 잎에 남은 연초록.", "task": "옅은 회록을 찾으세요. 젖은 잎, 벽, 코트."},
+            {"name": "고요한 물", "caption": "바람 없는 아침, 항아리 속의 물.", "task": "조용한 청록을 찾으세요. 물, 타일, 유약을 올린 항아리."},
+            {"name": "안개 파랑", "caption": "강 위 아침 안개, 옅게 남은 파랑.", "task": "안개 낀 파랑을 찾으세요. 하늘, 셔츠, 먼 언덕."},
+            {"name": "묽은 먹", "caption": "붓을 헹군 물, 먹이 아직 남았다.", "task": "먼지 앉은 파랑을 찾으세요. 데님, 공책, 저녁 하늘."},
+            {"name": "먼지 라일락", "caption": "오후가 지난 라일락, 먼지가 한 겹.", "task": "회색 라일락을 찾으세요. 꽃, 스카프, 저녁 벽."},
+            {"name": "눌린 제비꽃", "caption": "책 사이에 눌린 제비꽃, 보랏빛이 말랐다.", "task": "절제한 보랏빛을 찾으세요. 꽃, 책 표지 천, 스카프."},
+            {"name": "재 장미", "caption": "재가 앉은 장미, 오후가 식었다.", "task": "재빛 장미를 찾으세요. 천, 꽃잎, 컵 가장자리."},
+            {"name": "바랜 장미", "caption": "장롱 속 장미색 천, 해가 바랬다.", "task": "바랜 장미색을 찾으세요. 낡은 천, 꽃잎, 컵."}
+          ]
+        },
+        "seasons": {
+          "name": "사계절",
+          "colors": [
+            {"name": "벚꽃", "caption": "등교길 벚꽃, 꽃잎이 어깨에 앉는다.", "task": "옅은 벚꽃을 찾으세요. 꽃, 떡, 색종이."},
+            {"name": "새 잎", "caption": "가지 끝에서 막 벌어진 연두.", "task": "어린 연두를 찾으세요. 새 잎, 채소 좌판, 공원."},
+            {"name": "봄비", "caption": "봄비 그친 오후, 하늘이 옅다.", "task": "씻긴 파랑을 찾으세요. 비, 물웅덩이, 투명한 우산."},
+            {"name": "정오", "caption": "정오의 벽, 그림자가 발밑에 있다.", "task": "한낮의 노랑을 찾으세요. 볕 든 벽, 레몬, 간판."},
+            {"name": "수박 가장자리", "caption": "껍질 바로 안, 아직 차가운 살.", "task": "껍질 옆의 수박색을 찾으세요. 과일, 수건, 수영 모자."},
+            {"name": "얕은 바다", "caption": "무릎까지 오는 바다, 바닥이 보인다.", "task": "맑은 바다색을 찾으세요. 물, 유리, 수영장."},
+            {"name": "홍시", "caption": "가지에 남은 홍시, 오후 볕에 말랑하다.", "task": "홍시색을 찾으세요. 과일 좌판, 단풍잎, 가로등."},
+            {"name": "밀밭", "caption": "오후 볕에 마른 밀, 금색이 남았다.", "task": "밀의 금색을 찾으세요. 빵, 마른 풀, 밭."},
+            {"name": "메이플", "caption": "팬에 졸인 메이플, 가장자리가 탔다.", "task": "메이플색을 찾으세요. 단풍잎, 나무 껍질, 과자."},
+            {"name": "첫서리", "caption": "새벽 난간의 서리, 푸른 흰빛.", "task": "서리색을 찾으세요. 차가운 금속, 옅은 하늘, 입김."},
+            {"name": "은가지", "caption": "잎 진 가지, 연필로 그린 듯한 회색.", "task": "은회색을 찾으세요. 벗은 가지, 난간, 구름."},
+            {"name": "난로", "caption": "난로 옆 담요, 손이 먼저 녹는다.", "task": "난롯가 베이지를 찾으세요. 나무, 울, 차 한 잔."}
+          ]
+        },
+        "macaron": {
+          "name": "마카롱",
+          "colors": [
+            {"name": "장미 마카롱", "caption": "진열장의 장미 마카롱, 껍질이 얇다.", "task": "옅은 장미색을 찾으세요. 과자, 리본, 비누."},
+            {"name": "민트 크림", "caption": "민트 크림, 우유처럼 옅고 차갑다.", "task": "옅은 민트를 찾으세요. 아이스크림, 벽, 컵."},
+            {"name": "바닐라 크림", "caption": "잔 안의 바닐라 크림, 아직 미지근하다.", "task": "바닐라 크림색을 찾으세요. 과자, 종이, 초."},
+            {"name": "블루베리 크림", "caption": "블루베리 크림, 우유에 풀린 파랑.", "task": "우유빛 파랑을 찾으세요. 포장, 접시, 하늘."},
+            {"name": "복숭아 껍질", "caption": "마카롱 껍질, 복숭아를 얇게 깐 색.", "task": "옅은 복숭아를 찾으세요. 과일, 조개껍데기, 볕 든 벽."},
+            {"name": "피스타치오", "caption": "곱게 간 피스타치오, 크림에 풀렸다.", "task": "피스타치오를 찾으세요. 견과, 케이크, 칠한 문."},
+            {"name": "딸기 우유", "caption": "딸기 우유, 얼음이 녹기 전의 색.", "task": "딸기 우유색을 찾으세요. 음료, 상자, 천."},
+            {"name": "바다 소금", "caption": "바다 소금 한 알, 크림 위의 파랑.", "task": "소금기 있는 옅은 파랑을 찾으세요. 바다, 셔츠, 도자기."},
+            {"name": "레몬 껍질", "caption": "강판에 간 레몬 껍질, 노랑이 옅다.", "task": "옅은 레몬을 찾으세요. 껍질, 마카롱, 메모."},
+            {"name": "토란 라떼", "caption": "토란 라떼, 김이 가신 뒤의 보라.", "task": "토란빛을 찾으세요. 디저트, 꽃, 스웨터."},
+            {"name": "카페오레", "caption": "카페오레, 잔 가장자리가 아직 따뜻하다.", "task": "밀크 커피색을 찾으세요. 컵, 가방, 나무."},
+            {"name": "제비꽃 크림", "caption": "제비꽃 크림, 차가워지기 전의 보라.", "task": "옅은 제비꽃색을 찾으세요. 꽃, 종이, 비 갠 하늘."}
+          ]
+        }
+      }
+    },
+    "de": {
+      "ui": {
+        "spin": "Drehen",
+        "spinning": "Dreht …",
+        "again": "Nochmal",
+        "share": "Teilen",
+        "copy": "Hex kopieren",
+        "copied": "Kopiert",
+        "taskLabel": "Heutiger Farbspaziergang",
+        "paletteLabel": "Palette",
+        "empty": "Noch nichts gezogen. Dreh das Rad für heute.",
+        "shareText": "Deine Farbe heute: {name} {hex}. Such sie draußen.",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "Dopamin",
+          "colors": [
+            {"name": "Tomatenbonbon", "caption": "Weiches Tomatenrosa, noch warm in der Kiste.", "task": "Such das weiche Tomatenrosa an Obst, einer Tür oder einem Hut."},
+            {"name": "Pfirsichfunk", "caption": "Reifer Pfirsich, warm von der Nachmittagssonne.", "task": "Such diese Pfirsichfarbe an Obst, einer Wand oder im Abendlicht."},
+            {"name": "Mangoscheibe", "caption": "Eine Mangoscheibe, goldgelb und noch warm.", "task": "Such Mangogelb an einem Stand, einem Taxi oder einem Stück Stoff."},
+            {"name": "Zitronenlampe", "caption": "Blasse Zitrone, hell wie eine Lampe am Morgen.", "task": "Such helles Zitronengelb an einem Schild, einer Frucht oder einer Jacke."},
+            {"name": "Grüner Apfel", "caption": "Knackiges Apfelgrün, kühl aus dem Kühlschrank.", "task": "Such knackiges Gelbgrün an einem Blatt, einer Flasche oder einem Schuh."},
+            {"name": "Minzhüpfer", "caption": "Minze, kalt im Glas, hell wie Seifenschaum.", "task": "Such helle Minze an einer Tasse, einer Fliese oder einem Ladenschild."},
+            {"name": "Himmelsblase", "caption": "Helles Himmelblau, wie eine Seifenblase am Mittag.", "task": "Such blasses Himmelblau am Himmel, in einer Pfütze oder im Glas."},
+            {"name": "Veilchenbonbon", "caption": "Blaulila, hell wie ein Bonbon in der Dämmerung.", "task": "Such klares Blaulila an einem Schild, einem Heft oder auf Fliesen."},
+            {"name": "Traubenbonbon", "caption": "Traubenbonbon, weich und noch ein bisschen kühl.", "task": "Such weiches Traubenlila an Papier, einer Blume oder einem Pullover."},
+            {"name": "Zuckerflieder", "caption": "Blasses Fliederrosa, süß wie Puder auf der Theke.", "task": "Such blasses Fliederrosa an Papier, einem Bonbon oder am Abendhimmel."},
+            {"name": "Zuckerwatte", "caption": "Zuckerwatte, rosa und noch warm vom Stab.", "task": "Such Zuckerwattenrosa an einem Dessert, einer Wolke oder einem Pullover."},
+            {"name": "Erdbeerschaum", "caption": "Der erste Schluck Erdbeermilch, noch kalt.", "task": "Such helles Erdbeerrosa an einem Getränk, einem Blütenblatt oder einer Stofftasche."}
+          ]
+        },
+        "morandi": {
+          "name": "Morandi",
+          "colors": [
+            {"name": "Staubkoralle", "caption": "Koralle, jahrelang in der Sonne geblichen.", "task": "Such gedämpftes Korallenrosa an altem Stoff, einem Topf oder Putz."},
+            {"name": "Sandbrief", "caption": "Ein Briefumschlag, sandfarben und trocken.", "task": "Such sandiges Beige an einem Umschlag, einer Wand oder trockenem Gras."},
+            {"name": "Dürres Heu", "caption": "Dürres Heu, matt im Nachmittagslicht.", "task": "Such fahles Heugrün an Stroh, einem Korb oder einem alten Buch."},
+            {"name": "Salbeigrün", "caption": "Salbei, graugrün wie ein gewaschenes Tuch.", "task": "Such graues Salbeigrün an Blättern, einem Mantel oder einer Keramiktasse."},
+            {"name": "Regngrün", "caption": "Blasses Grün, das der Regen auf der Stufe ließ.", "task": "Such blasses Graugrün an einem nassen Blatt, einer Wand oder einem Mantel."},
+            {"name": "Stilles Wasser", "caption": "Stilles Teichwasser, graugrün am späten Nachmittag.", "task": "Such gedämpftes Petrol an Wasser, Fliesen oder einem glasierten Topf."},
+            {"name": "Nebelblau", "caption": "Nebelblau, dünn über den Dächern am Morgen.", "task": "Such nebliges Blau am Himmel, an einem Hemd oder an fernen Hügeln."},
+            {"name": "Verdünnte Tinte", "caption": "Tinte, mit Wasser verdünnt, auf rauem Papier.", "task": "Such staubiges Blau an einer Jeans, einem Heft oder am Abendhimmel."},
+            {"name": "Staubflieder", "caption": "Flieder, staubig, in einem Glas auf der Fensterbank.", "task": "Such ein staubiges Fliederlila an Blumen, einem Schal oder einer Wand."},
+            {"name": "Gepresstes Violett", "caption": "Violett, flach zwischen zwei Buchseiten.", "task": "Such gedämpftes Violett an einer Blume, einem Bucheinband oder einem Schal."},
+            {"name": "Aschrose", "caption": "Aschrosa, wie ein verblühtes Blatt auf Leinen.", "task": "Such staubiges Rosa an Stoff, einem Blütenblatt oder einem Fleck an der Tasse."},
+            {"name": "Verblasste Rose", "caption": "Eine verblasste Rose, kühl in der Vase am Abend.", "task": "Such verblasstes Rosa an altem Stoff, einem Blütenblatt oder einer Tasse."}
+          ]
+        },
+        "seasons": {
+          "name": "Vier Jahreszeiten",
+          "colors": [
+            {"name": "Kirschblüte", "caption": "Kirschblüte, blassrosa, an einem kühlen Aprilmorgen.", "task": "Such blasses Blütenrosa an einer Kirschblüte, einem Kuchen oder einem Band."},
+            {"name": "Junges Blatt", "caption": "Junges Blatt, gelbgrün und noch feucht vom Morgen.", "task": "Such junges Gelbgrün an neuen Blättern, einem Gemüsestand oder einer Wiese."},
+            {"name": "Frühlingsregen", "caption": "Blasses Blau, wie der Himmel nach einem Frühlingsregen.", "task": "Such gewaschenes Blau im Regen, in einer Pfütze oder an einem klaren Schirm."},
+            {"name": "Hoher Mittag", "caption": "Klares Gelb, senkrecht auf dem Pflaster am Mittag.", "task": "Such Mittagsgelb an einer Wand in der Sonne, einer Zitrone oder einem Schild."},
+            {"name": "Blasse Melone", "caption": "Blasses Melonenfleisch, kühl neben der Schale.", "task": "Such blasses Melonenrosa an Obst, einem Handtuch oder einer Badekappe."},
+            {"name": "Flaches Meer", "caption": "Flaches Wasser, der Grund sichtbar, warm am Mittag.", "task": "Such klares Meerblau an Wasser, in Glas oder in einem Becken."},
+            {"name": "Reife Kaki", "caption": "Reife Kaki, orange und noch warm am Ast.", "task": "Such warmes Kakiorange an Obst, einem Blatt oder einer Laterne."},
+            {"name": "Weizenfeld", "caption": "Weizengold, trocken im Nachmittagslicht.", "task": "Such Weizengold an Brot, trockenem Gras oder einem Feld."},
+            {"name": "Ahornzucker", "caption": "Ahornzucker, rötlich braun und noch warm.", "task": "Such Ahornbraun an einem Blatt, an Holz oder an einem Gebäck."},
+            {"name": "Erster Frost", "caption": "Erster Frost, fast weiß, auf kaltem Metall am Morgen.", "task": "Such blasses Frostblau an kaltem Metall, am blassen Himmel oder im Atem."},
+            {"name": "Silberzweig", "caption": "Kahler Zweig, silbergrau im Winterlicht.", "task": "Such Silbergrau an kahlen Zweigen, einem Geländer oder in Wolken."},
+            {"name": "Warmer Herd", "caption": "Warmes Beige, wie Tee neben dem kalten Fenster.", "task": "Such warmes Herdbeige an Holz, an Wolle oder in einer Tasse Tee."}
+          ]
+        },
+        "macaron": {
+          "name": "Macarons",
+          "colors": [
+            {"name": "Rosenmacaron", "caption": "Blassrosa Schale, nach Rose, kühl in der Auslage.", "task": "Such blasses Rosa an einem Macaron, einem Band oder an Seife."},
+            {"name": "Minzcreme", "caption": "Minzcreme, ganz blass, kühl auf einem Löffel.", "task": "Such blasse Minze an Eis, einer Wand oder einer Tasse."},
+            {"name": "Vanillecreme", "caption": "Vanillecreme, warm und blass wie die Füllung.", "task": "Such blasse Vanillecreme an einem Gebäck, an Papier oder an einer Kerze."},
+            {"name": "Heidelbeercreme", "caption": "Heidelbeercreme, milchig blau, kühl im Glas.", "task": "Such milchiges Blau an Papier, einem Teller oder am Himmel."},
+            {"name": "Pfirsichschale", "caption": "Blasse Pfirsichschale, warm gegen das Licht.", "task": "Such eine blasse Pfirsichschale an Obst, einem Gebäck oder an einer warmen Wand."},
+            {"name": "Pistazie", "caption": "Pistazie, blassgrün und fein gemahlen.", "task": "Such blasse Pistazie an Nüssen, einem Kuchen oder einer gestrichenen Tür."},
+            {"name": "Erdbeermilch", "caption": "Erdbeermilch, ganz blass, kalt im Glas.", "task": "Such blasses Erdbeerrosa an einem Getränk, einer Schachtel oder an Stoff."},
+            {"name": "Meersalz", "caption": "Meersalz, blassblau, ein Körnchen Weiß im Glas.", "task": "Such milchiges Hellblau am Meer, an einem Hemd oder an Keramik."},
+            {"name": "Zitronenschale", "caption": "Blasse Zitronenschale, frisch in die Luft gerieben.", "task": "Such blasses Zitronengelb an Schale, einem Macaron oder einem Zettel."},
+            {"name": "Tarocreme", "caption": "Tarocreme, blasslila, leicht gedämpft.", "task": "Such blasses Tarolila an einem Dessert, einer Blume oder einem Pullover."},
+            {"name": "Milchkaffee", "caption": "Milchkaffee, hellbraun, noch warm in der Tasse.", "task": "Such milchiges Kaffeebraun an einer Tasse, einer Tasche oder an Holz."},
+            {"name": "Veilchencreme", "caption": "Veilchencreme, blass und kühl in der Sahne.", "task": "Such blasses Violett an Blumen, an Papier oder am Himmel nach dem Regen."}
+          ]
+        }
+      }
+    },
+    "fr": {
+      "ui": {
+        "spin": "Tourner",
+        "spinning": "Ça tourne",
+        "again": "Encore",
+        "share": "Partager",
+        "copy": "Copier le hex",
+        "copied": "Copié",
+        "taskLabel": "Balade couleur du jour",
+        "paletteLabel": "Palette",
+        "empty": "Tournez la roue : une couleur vous attend dehors.",
+        "shareText": "Couleur du jour : {name} {hex}. Sortez la chercher.",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "Dopamine",
+          "colors": [
+            {"name": "Bonbon tomate", "caption": "Un bonbon tomate, encore tiède sur l’étal.", "task": "Trouvez ce rouge bonbon sur un fruit, une porte ou un chapeau."},
+            {"name": "Pêche confite", "caption": "Une pêche tiède, à la fin du marché.", "task": "Trouvez une pêche chaude — un fruit, un mur ou le soleil du soir."},
+            {"name": "Tranche de mangue", "caption": "Mangue coupée, encore chaude au soleil.", "task": "Trouvez un jaune mangue sur un étal, un taxi ou un tissu."},
+            {"name": "Ampoule citron", "caption": "Un citron pâle, allumé comme une ampoule.", "task": "Trouvez un citron pâle sur une enseigne, un fruit ou une veste."},
+            {"name": "Pomme acidulée", "caption": "Une pomme verte, froide, qui claque.", "task": "Trouvez un jaune-vert croquant sur une feuille, une bouteille ou une chaussure."},
+            {"name": "Soda menthe", "caption": "Menthe glacée, un peu contente d’elle.", "task": "Trouvez de la menthe sur une tasse, un carreau ou une enseigne."},
+            {"name": "Bulle de ciel", "caption": "Ciel clair de midi, tenu dans une bulle.", "task": "Cherchez ce bleu clair dans le ciel, une flaque ou une vitre."},
+            {"name": "Soda pervenche", "caption": "Pervenche encore pétillante, au crépuscule.", "task": "Trouvez une pervenche claire sur une enseigne, un cahier ou des carreaux."},
+            {"name": "Bonbon raisin", "caption": "Raisin mou, sucré, posé au soleil.", "task": "Trouvez un violet raisin sur un papier, une fleur ou un bonbon."},
+            {"name": "Bonbon lilas", "caption": "Un lilas sucré, pâle, en fin d’après-midi.", "task": "Trouvez un rose lilas pâle sur un papier, un ruban ou le bord du soir."},
+            {"name": "Barbe à papa", "caption": "Barbe à papa, rose, lente à fondre au soleil.", "task": "Trouvez un rose barbe à papa sur un dessert, un nuage ou un pull."},
+            {"name": "Fraise au lait", "caption": "La première gorgée, encore froide.", "task": "Trouvez un rose fraise sur une boisson, un pétale ou un cabas."}
+          ]
+        },
+        "morandi": {
+          "name": "Morandi",
+          "colors": [
+            {"name": "Corail poussière", "caption": "Corail fané sur un crépi, encore chaud du soleil.", "task": "Trouvez un corail sourd sur un vieux tissu, un pot ou un enduit."},
+            {"name": "Lettre de sable", "caption": "Papier beige, resté trop longtemps au soleil.", "task": "Trouvez un beige sable sur une enveloppe, un mur ou de l’herbe sèche."},
+            {"name": "Foin sec", "caption": "Jaune-vert mat, comme du foin dans l’après-midi.", "task": "Trouvez ce foin pâle sur de la paille, un panier ou un livre."},
+            {"name": "Sauge sèche", "caption": "Sauge sèche, posée sur un papier gris.", "task": "Trouvez un vert gris sur des feuilles, un manteau ou une tasse mate."},
+            {"name": "Vert de pluie", "caption": "Vert pâle, laissé par la pluie sur une marche.", "task": "Trouvez un vert-gris pâle sur une feuille mouillée, un mur ou un manteau."},
+            {"name": "Eau calme", "caption": "Eau plate, bleu-vert, sous un ciel couvert.", "task": "Trouvez un bleu-vert tranquille sur l’eau, un carreau ou un pot émaillé."},
+            {"name": "Bleu de brume", "caption": "Bleu gris, vu à travers la brume du matin.", "task": "Trouvez un bleu brumeux dans le ciel, une chemise ou des collines."},
+            {"name": "Encre diluée", "caption": "Encre bleue allongée d’eau, sur du papier.", "task": "Trouvez un bleu poussiéreux sur du denim, un cahier ou le ciel du soir."},
+            {"name": "Lilas poussière", "caption": "Lilas gris, posé sur un linge oublié.", "task": "Trouvez un lilas gris sur des fleurs, une écharpe ou un mur au soir."},
+            {"name": "Violette pressée", "caption": "Violette aplatie entre deux pages, depuis longtemps.", "task": "Trouvez un violet sourd sur une fleur, une couverture de livre ou une écharpe."},
+            {"name": "Rose de cendre", "caption": "Rose grise, comme un linge lavé trop souvent.", "task": "Trouvez un rose poussiéreux sur un tissu, un pétale ou une tasse."},
+            {"name": "Rose fanée", "caption": "Une rose oubliée dans un verre, le lendemain.", "task": "Trouvez un rose fané sur un manteau, un pétale sec ou un rideau."}
+          ]
+        },
+        "seasons": {
+          "name": "Quatre saisons",
+          "colors": [
+            {"name": "Fleur de cerisier", "caption": "Pétales pâles, un matin d’avril encore frais.", "task": "Trouvez un rose de fleur sur un cerisier, une pâtisserie ou le trottoir."},
+            {"name": "Jeune feuille", "caption": "Feuille neuve, jaune-vert, encore mouillée du matin.", "task": "Trouvez un jaune-vert jeune sur de jeunes feuilles, un étal ou une salade."},
+            {"name": "Pluie d’avril", "caption": "Ciel lavé, bleu pâle, après une averse fraîche.", "task": "Trouvez un bleu lavé dans la pluie, une flaque ou un parapluie clair."},
+            {"name": "Plein midi", "caption": "Jaune franc sur un mur, à l’heure du déjeuner.", "task": "Trouvez un jaune de midi sur un mur au soleil, un citron ou une enseigne."},
+            {"name": "Pastèque pâle", "caption": "La chair pâle, près de l’écorce, encore fraîche.", "task": "Trouvez un corail pâle sur une pastèque, une serviette ou un bonnet de bain."},
+            {"name": "Mer basse", "caption": "Eau tiède, si claire qu’on voit le fond.", "task": "Trouvez un bleu de mer clair dans l’eau, du verre ou une piscine."},
+            {"name": "Kaki mûr", "caption": "Kaki mûr, encore accroché, dans un après-midi froid.", "task": "Trouvez un orange de kaki sur un fruit, une feuille ou une lanterne."},
+            {"name": "Champ de blé", "caption": "Blé coupé, doré, chaud encore en fin d’après-midi.", "task": "Trouvez un or de blé sur du pain, de l’herbe sèche ou un champ."},
+            {"name": "Sucre d’érable", "caption": "Sucre roux, un peu brûlé, sur une tartine du matin.", "task": "Trouvez un brun d’érable sur une feuille, du bois ou une pâtisserie."},
+            {"name": "Première gelée", "caption": "Blanc à peine bleu, sur une vitre au matin.", "task": "Trouvez ce givre pâle sur du métal froid, un ciel clair ou une vitre."},
+            {"name": "Branche d’argent", "caption": "Branche nue, gris argent, dans un jour sans soleil.", "task": "Trouvez un gris argent sur des branches nues, une rampe ou des nuages."},
+            {"name": "Âtre", "caption": "Beige chaud d’un âtre, quand le jour est froid.", "task": "Trouvez un beige de foyer sur du bois, de la laine ou une tasse de thé."}
+          ]
+        },
+        "macaron": {
+          "name": "Macaron",
+          "colors": [
+            {"name": "Macaron rose", "caption": "Coque rose, pâle, un peu fraîche dans la vitrine.", "task": "Trouvez un rose pâle sur une pâtisserie, un ruban ou un savon."},
+            {"name": "Crème de menthe", "caption": "Menthe au lait, très pâle, dans une coupe froide.", "task": "Trouvez une menthe pâle sur une glace, un mur ou une tasse."},
+            {"name": "Vanille", "caption": "Crème vanille, pâle et tiède, sur une assiette.", "task": "Trouvez une crème vanille sur une pâtisserie, du papier ou une bougie."},
+            {"name": "Crème de myrtille", "caption": "Myrtille allongée de lait, bleu très pâle.", "task": "Trouvez un bleu laiteux sur un emballage, une assiette ou le ciel."},
+            {"name": "Coque de pêche", "caption": "Pêche pâle, ouverte, devant la lumière de la vitrine.", "task": "Trouvez une pêche pâle — un fruit, une coque ou un mur tiède."},
+            {"name": "Pistache", "caption": "Pistache moulue, vert pâle, sur une crème.", "task": "Trouvez de la pistache sur des noix, un gâteau ou une porte pâle."},
+            {"name": "Lait fraise", "caption": "Fraise tombée dans du lait, rose très pâle.", "task": "Trouvez un rose lait-fraise sur une boisson, une boîte ou un tissu."},
+            {"name": "Sel de mer", "caption": "Bleu très pâle, avec un grain de sel sur la crème.", "task": "Trouvez un bleu pâle salé sur une nappe, une chemise ou une tasse."},
+            {"name": "Zeste de citron", "caption": "Zeste pâle, râpé au-dessus d’une crème froide.", "task": "Trouvez un citron pâle sur un zeste, un macaron ou un pense-bête."},
+            {"name": "Taro", "caption": "Taro cuit, violet pâle, écrasé dans du lait.", "task": "Trouvez un violet taro pâle sur un dessert, une fleur ou un pull."},
+            {"name": "Café au lait", "caption": "Café très allongé, beige doux, dans un verre.", "task": "Trouvez un brun café au lait sur une tasse, un sac ou du bois clair."},
+            {"name": "Crème de violette", "caption": "Violette tournée dans la crème, lilas très pâle.", "task": "Trouvez un violet pâle sur des fleurs, du papier ou un ciel lavé."}
+          ]
+        }
+      }
+    },
+    "es": {
+      "ui": {
+        "spin": "Girar",
+        "spinning": "Girando",
+        "again": "Otra vez",
+        "share": "Compartir",
+        "copy": "Copiar hex",
+        "copied": "Copiado",
+        "taskLabel": "Paseo de color de hoy",
+        "paletteLabel": "Paleta",
+        "empty": "Gira. El color de hoy todavía no ha salido.",
+        "shareText": "Hoy te tocó {name} {hex}. Sal a buscarlo.",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "Dopamina",
+          "colors": [
+            {"name": "Caramelo de tomate", "caption": "Tomate aún tibio, recién salido de la caja.", "task": "Busca un rojo tomate suave en una fruta, una puerta o un gorro."},
+            {"name": "Radio melocotón", "caption": "Melocotón tibio, a la salida del colegio.", "task": "Busca un melocotón cálido en una fruta, una pared o el sol de tarde."},
+            {"name": "Rodaja de mango", "caption": "Mango abierto, todavía caliente del sol.", "task": "Busca un amarillo mango en un puesto, un taxi o un trozo de tela."},
+            {"name": "Bombilla de limón", "caption": "Una lámpara de limón, suave, sobre la mesa.", "task": "Busca un limón pálido en un letrero, una fruta o una chaqueta."},
+            {"name": "Manzana verde", "caption": "Manzana verde, recién partida y fría.", "task": "Busca un verde manzana en una hoja, una botella o un zapato."},
+            {"name": "Menta saltarina", "caption": "Menta fría, todavía con el hielo del vaso.", "task": "Busca una menta fresca en una taza, un azulejo o un letrero."},
+            {"name": "Burbuja de cielo", "caption": "Burbuja azul, quieta contra el cielo de la tarde.", "task": "Busca un azul cielo claro en el cielo, un charco o un cristal."},
+            {"name": "Refresco de hora azul", "caption": "Hora azul, todavía con gas en el vaso.", "task": "Busca un azul lavanda claro en un letrero, un cuaderno o un azulejo."},
+            {"name": "Caramelo de uva", "caption": "Uva blanda, de un día libre y soleado.", "task": "Busca un morado de uva en un papel, una flor o un envoltorio."},
+            {"name": "Planeta caramelo", "caption": "Lila pálido, como un caramelo a contraluz.", "task": "Busca un lila rosa pálido en un papel, una nube o el borde del cielo."},
+            {"name": "Algodón de azúcar", "caption": "Algodón de azúcar, pegado aún al palo.", "task": "Busca un rosa de algodón en un postre, una nube o un jersey."},
+            {"name": "Fresa con gas", "caption": "El primer sorbo, todavía frío.", "task": "Busca un rosa fresa claro en una bebida, un pétalo o una bolsa."}
+          ]
+        },
+        "morandi": {
+          "name": "Morandi",
+          "colors": [
+            {"name": "Coral en polvo", "caption": "Coral apagado, como yeso al sol de la tarde.", "task": "Busca un coral apagado en una tela vieja, una maceta o el yeso."},
+            {"name": "Carta de arena", "caption": "Papel de arena, dejado al sol de la ventana.", "task": "Busca un beige de arena en un sobre, una pared o hierba seca."},
+            {"name": "Heno seco", "caption": "Heno seco, sin brillo, en el borde del camino.", "task": "Busca un verde de heno en la paja, una cesta o un libro viejo."},
+            {"name": "Salvia apagada", "caption": "Salvia gris, en un tarro junto a la ventana.", "task": "Busca un verde salvia en unas hojas, un abrigo o una taza."},
+            {"name": "Verde de lluvia", "caption": "Un verde que la lluvia dejó en el escalón.", "task": "Busca un verde gris pálido en una hoja mojada, una pared o un abrigo."},
+            {"name": "Agua quieta", "caption": "Agua quieta en el tarro, a la sombra de la tarde.", "task": "Busca un verdeazulado en el agua, un azulejo o un tarro."},
+            {"name": "Azul de niebla", "caption": "Azul de niebla, a primera hora, sobre los tejados.", "task": "Busca un azul de niebla en el cielo, una camisa o unas colinas."},
+            {"name": "Tinta aguada", "caption": "Tinta aguada, aún húmeda en el papel.", "task": "Busca un azul polvoriento en unos vaqueros, un cuaderno o el cielo."},
+            {"name": "Lila en polvo", "caption": "Lila en polvo, sobre un mantel a media tarde.", "task": "Busca un lila gris en unas flores, una bufanda o una pared."},
+            {"name": "Violeta prensada", "caption": "Un morado guardado entre dos páginas.", "task": "Busca un violeta apagado en una flor, una tela o una bufanda."},
+            {"name": "Rosa de ceniza", "caption": "Rosa de ceniza, en una tela lavada muchas veces.", "task": "Busca un rosa de ceniza en una tela, un pétalo o una taza."},
+            {"name": "Rosa desvaída", "caption": "Rosa desvaída, en un vestido que ya no sale.", "task": "Busca un rosa desvaído en una tela vieja, un pétalo o una taza."}
+          ]
+        },
+        "seasons": {
+          "name": "Cuatro estaciones",
+          "colors": [
+            {"name": "Flor de cerezo", "caption": "Pétalos de cerezo, pálidos, sobre el banco a mediodía.", "task": "Busca un rosa pálido de flor en una rama, un dulce o una cinta."},
+            {"name": "Hoja nueva", "caption": "Hoja nueva, aún clara, después de la lluvia.", "task": "Busca un verde tierno en hojas nuevas, un puesto o una lechuga."},
+            {"name": "Lluvia de primavera", "caption": "Lluvia fina, y el cielo queda azul pálido.", "task": "Busca un azul lavado en la lluvia, un charco o un paraguas claro."},
+            {"name": "Mediodía alto", "caption": "Mediodía, amarillo y sin sombra en la plaza.", "task": "Busca un amarillo de mediodía en una pared, un limón o un letrero."},
+            {"name": "Sandía pálida", "caption": "La pulpa clara, junto a la corteza, al sol.", "task": "Busca un coral pálido en la sandía, una toalla o un melocotón."},
+            {"name": "Mar poco profundo", "caption": "Agua en la que se ve el fondo.", "task": "Busca un azul de mar claro en el agua, un cristal o una piscina."},
+            {"name": "Caqui maduro", "caption": "Caqui maduro, todavía colgado de la rama.", "task": "Busca un naranja de caqui en la fruta, una hoja o un farol."},
+            {"name": "Campo de trigo", "caption": "Trigo seco, dorado, a última hora del día.", "task": "Busca un oro de trigo en el pan, la hierba seca o un campo."},
+            {"name": "Azúcar de arce", "caption": "Azúcar de arce, tostado en el borde de la cuchara.", "task": "Busca un marrón de arce en una hoja, la madera o un dulce."},
+            {"name": "Primera escarcha", "caption": "Escarcha temprana, blanca con un resto de azul.", "task": "Busca un blanco azulado en el metal frío, el cielo o un aliento."},
+            {"name": "Rama de plata", "caption": "Rama desnuda, gris plata, contra el cielo frío.", "task": "Busca un gris plata en unas ramas, una barandilla o las nubes."},
+            {"name": "Lana del hogar", "caption": "Lana tibia en la silla, con el frío fuera.", "task": "Busca un beige cálido en la madera, una lana o una taza de té."}
+          ]
+        },
+        "macaron": {
+          "name": "Macaron",
+          "colors": [
+            {"name": "Macaron de rosa", "caption": "Macaron de rosa, pálido, en la vitrina fría.", "task": "Busca un rosa pálido en un dulce, una cinta o un jabón."},
+            {"name": "Crema de menta", "caption": "Crema de menta, fría, en una cucharilla.", "task": "Busca una menta pálida en un helado, una pared o una taza."},
+            {"name": "Crema de vainilla", "caption": "Crema de vainilla, tibia, en el papel del mostrador.", "task": "Busca una crema de vainilla en un dulce, un papel o una vela."},
+            {"name": "Crema de arándano", "caption": "Arándano con leche, pálido, en el plato.", "task": "Busca un azul lechoso en un envoltorio, un plato o el cielo."},
+            {"name": "Cáscara de melocotón", "caption": "Cáscara de melocotón, pálida, a contraluz.", "task": "Busca un melocotón pálido en la fruta, una cáscara o una pared."},
+            {"name": "Pistacho", "caption": "Pistacho molido, pálido, sobre la crema.", "task": "Busca pistacho pálido en unos frutos secos, un pastel o una puerta."},
+            {"name": "Leche de fresa", "caption": "Leche de fresa, muy clara, en un vaso frío.", "task": "Busca un rosa de leche en una bebida, una caja o una tela."},
+            {"name": "Sal marina", "caption": "Azul pálido, con un grano de sal en la crema.", "task": "Busca un azul de sal pálido en una camisa, una taza o el cielo."},
+            {"name": "Ralladura de limón", "caption": "Ralladura pálida, suelta sobre el macaron.", "task": "Busca un limón pálido en la ralladura, un macaron o una nota."},
+            {"name": "Crema de taro", "caption": "Taro con leche, lila muy claro, en un plato pequeño.", "task": "Busca un lila de taro en un postre, una flor o un jersey."},
+            {"name": "Café con leche", "caption": "Café con leche, tibio, en la taza de la mañana.", "task": "Busca un café con leche en una taza, una bolsa o la madera."},
+            {"name": "Crema de violeta", "caption": "Violeta disuelta en crema, fría, en la vitrina.", "task": "Busca un violeta pálido en unas flores, un papel o el cielo."}
+          ]
+        }
+      }
+    },
+    "pt-BR": {
+      "ui": {
+        "spin": "Girar",
+        "spinning": "Girando",
+        "again": "De novo",
+        "share": "Compartilhar",
+        "copy": "Copiar hex",
+        "copied": "Copiado",
+        "taskLabel": "Passeio de cor de hoje",
+        "paletteLabel": "Paleta",
+        "empty": "Gire a roleta e tire a cor desta tarde.",
+        "shareText": "Cor de hoje: {name} {hex}. Saia e ache na calçada.",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "Dopamina",
+          "colors": [
+            {"name": "Bala de tomate", "caption": "Tomate doce, ainda morno na banca.", "task": "Encontre esse tomate-bala numa fruta, numa porta ou num chapéu."},
+            {"name": "Pêssego maduro", "caption": "Pêssego maduro, quente no fim da aula.", "task": "Encontre um pêssego quente numa fruta, numa parede ou no sol da tarde."},
+            {"name": "Fatia de manga", "caption": "Manga madura, aberta no calor.", "task": "Encontre um amarelo manga na banca, num táxi ou numa camisa."},
+            {"name": "Lâmpada de limão", "caption": "Limão pálido, aceso na cozinha.", "task": "Encontre um limão claro numa placa, numa fruta ou numa jaqueta."},
+            {"name": "Maçã verde", "caption": "Maçã verde, crocante e ainda fria.", "task": "Encontre um verde-maçã numa folha, numa garrafa ou num sapato."},
+            {"name": "Menta gelada", "caption": "Menta gelada, ainda úmida no copo.", "task": "Encontre menta fresca numa xícara, num azulejo ou na placa de uma loja."},
+            {"name": "Bolha de céu", "caption": "Bolha de céu, ainda inteira ao meio-dia.", "task": "Encontre um azul-céu claro no céu, numa poça ou num vidro."},
+            {"name": "Refri da hora azul", "caption": "Fim de tarde, ainda com gás no copo.", "task": "Encontre um lilás-azulado claro numa placa, num caderno ou num azulejo."},
+            {"name": "Bala de uva", "caption": "Bala de uva, macia entre os dentes.", "task": "Encontre um roxo de uva num papel, numa flor ou numa vitrine."},
+            {"name": "Planeta bala", "caption": "Lilás pálido, doce na palma da mão.", "task": "Encontre um lilás-rosa pálido num papel, num doce ou no fim do céu."},
+            {"name": "Algodão-doce", "caption": "Algodão-doce, rosa e ainda morno.", "task": "Encontre um rosa de algodão-doce num doce, numa nuvem ou num suéter."},
+            {"name": "Morango com gás", "caption": "Primeiro gole, ainda frio no copo.", "task": "Encontre um rosa de morango numa bebida, numa pétala ou numa ecobag."}
+          ]
+        },
+        "morandi": {
+          "name": "Morandi",
+          "colors": [
+            {"name": "Coral empoeirado", "caption": "Coral empoeirado, quente no reboco.", "task": "Encontre um coral abafado num tecido velho, num vaso ou no reboco."},
+            {"name": "Carta de areia", "caption": "Papel de areia, esquecido na mesa.", "task": "Encontre um bege arenoso num envelope, numa parede ou na grama seca."},
+            {"name": "Feno seco", "caption": "Feno seco, sem brilho, no fim da tarde.", "task": "Encontre um verde-palha fosco na palha, numa cesta ou num livro velho."},
+            {"name": "Pano de sálvia", "caption": "Sálvia empoeirada, dobrada no pano.", "task": "Encontre um verde acinzentado nas folhas, num casaco ou numa xícara."},
+            {"name": "Verde de chuva", "caption": "Verde pálido, deixado pela chuva no degrau.", "task": "Encontre um verde-acinzentado pálido numa folha molhada, numa parede ou num casaco."},
+            {"name": "Água parada", "caption": "Água parada, verde-azul, sem vento.", "task": "Encontre um verde-azulado quieto na água, num azulejo ou num pote esmaltado."},
+            {"name": "Azul de névoa", "caption": "Azul de névoa, cedo, ainda sem sol.", "task": "Encontre um azul enevoado no céu, numa camisa ou nos morros distantes."},
+            {"name": "Tinta diluída", "caption": "Tinta diluída, azul esticado no papel.", "task": "Encontre um azul empoeirado num jeans, num caderno ou no céu da tarde."},
+            {"name": "Lilás empoeirado", "caption": "Lilás empoeirado, pousado no cachecol.", "task": "Encontre um lilás acinzentado numa flor, num cachecol ou numa parede."},
+            {"name": "Violeta prensada", "caption": "Violeta prensada entre duas páginas.", "task": "Encontre um violeta abafado numa flor, num tecido ou num cachecol."},
+            {"name": "Rosa de cinza", "caption": "Rosa de cinza, baixa, no pano da cadeira.", "task": "Encontre um rosa empoeirado num tecido, numa pétala ou numa xícara."},
+            {"name": "Rosa desbotada", "caption": "Rosa desbotada, gasta na manga do casaco.", "task": "Encontre um rosa desbotado num tecido velho, numa pétala ou numa xícara."}
+          ]
+        },
+        "seasons": {
+          "name": "Quatro estações",
+          "colors": [
+            {"name": "Flor de cerejeira", "caption": "Cerejeira pálida, poucos dias no galho.", "task": "Encontre um rosa de flor numa árvore, num doce ou num confete."},
+            {"name": "Folha nova", "caption": "Folha nova, verde-amarela, ainda úmida.", "task": "Encontre um verde-amarelo jovem nas folhas, na banca ou num broto."},
+            {"name": "Chuva de primavera", "caption": "Céu enxaguado, azul pálido de chuva.", "task": "Encontre um azul lavado na chuva, numa poça ou num guarda-chuva."},
+            {"name": "Meio-dia alto", "caption": "Meio-dia alto, amarelo sem sombra.", "task": "Encontre um amarelo de meio-dia numa parede, num limão ou numa placa."},
+            {"name": "Polpa pálida", "caption": "Polpa pálida, perto da casca, ainda fria.", "task": "Encontre um pêssego-coral pálido na polpa, numa toalha ou num picolé."},
+            {"name": "Mar raso", "caption": "Mar raso, dá para ver o fundo.", "task": "Encontre um azul-mar claro na água, num vidro ou numa piscina."},
+            {"name": "Caqui maduro", "caption": "Caqui maduro, laranja, ainda no galho.", "task": "Encontre um laranja de caqui na fruta, numa folha ou numa lanterna."},
+            {"name": "Campo de trigo", "caption": "Trigo seco, ouro claro, tarde inteira.", "task": "Encontre um ouro de trigo no pão, na grama seca ou num campo."},
+            {"name": "Açúcar de bordo", "caption": "Açúcar de bordo, doce e um pouco queimado.", "task": "Encontre um marrom de bordo numa folha, na madeira ou num doce."},
+            {"name": "Primeira geada", "caption": "Geada fina, branco que ainda tem azul.", "task": "Encontre a cor da geada no metal frio, no céu pálido ou no vidro."},
+            {"name": "Galho de prata", "caption": "Galho nu, cinza de lápis, sem folha.", "task": "Encontre um cinza prata nos galhos nus, num corrimão ou nas nuvens."},
+            {"name": "Bege de lareira", "caption": "Madeira morna, bege, num dia frio.", "task": "Encontre um bege de lareira na madeira, na lã ou numa xícara de chá."}
+          ]
+        },
+        "macaron": {
+          "name": "Macaron",
+          "colors": [
+            {"name": "Macaron de rosa", "caption": "Casca rosa, açúcar, pálida na vitrine.", "task": "Encontre um rosa pálido num doce, numa fita ou num sabonete."},
+            {"name": "Creme de menta", "caption": "Creme de menta, pálido e frio na colher.", "task": "Encontre uma menta pálida num sorvete, numa parede ou numa xícara."},
+            {"name": "Creme de baunilha", "caption": "Creme de baunilha, morno, quase pêssego.", "task": "Encontre um creme de baunilha num doce, num papel ou numa vela."},
+            {"name": "Creme de mirtilo", "caption": "Mirtilo com leite, azul pálido no prato.", "task": "Encontre um azul leitoso numa embalagem, num prato ou no céu."},
+            {"name": "Casca de pêssego", "caption": "Casca de pêssego, pálida contra a luz.", "task": "Encontre um pêssego pálido na fruta, numa casca ou na luz da parede."},
+            {"name": "Casca de pistache", "caption": "Pistache moído, verde pálido na casca.", "task": "Encontre pistache pálido nas castanhas, num bolo ou numa porta."},
+            {"name": "Leite de morango", "caption": "Leite de morango, rosa pálido e frio.", "task": "Encontre um rosa de leite de morango numa bebida, numa caixa ou num tecido."},
+            {"name": "Sal do mar", "caption": "Sal do mar, azul pálido com leite.", "task": "Encontre um azul-pálido de sal no mar raso, numa camisa ou na cerâmica."},
+            {"name": "Raspas de limão", "caption": "Raspa de limão, amarelo pálido no ar.", "task": "Encontre um limão pálido nas raspas, num macaron ou num bilhete."},
+            {"name": "Creme de taro", "caption": "Taro no vapor, lilás pálido e leitoso.", "task": "Encontre um roxo de taro pálido numa sobremesa, numa flor ou num suéter."},
+            {"name": "Café com leite", "caption": "Café com leite, morno, ainda com espuma.", "task": "Encontre um marrom de café com leite numa xícara, numa bolsa ou na madeira."},
+            {"name": "Creme de violeta", "caption": "Violeta no creme, roxo pálido e frio.", "task": "Encontre um violeta pálido numa flor, num papel ou no céu após a chuva."}
+          ]
+        }
+      }
+    },
+    "vi": {
+      "ui": {
+        "spin": "Quay",
+        "spinning": "Đang quay",
+        "again": "Quay lại",
+        "share": "Chia sẻ",
+        "copy": "Chép mã hex",
+        "copied": "Đã chép",
+        "taskLabel": "Đi bộ màu hôm nay",
+        "paletteLabel": "Bảng màu",
+        "empty": "Quay vòng, rút màu cho buổi đi bộ hôm nay.",
+        "shareText": "Hôm nay: {name} {hex}. Ra đường tìm màu đó.",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "Dopamine",
+          "colors": [
+            {"name": "Kẹo cà chua", "caption": "Đỏ cà chua, còn ấm trong thùng kẹo.", "task": "Tìm đỏ cà chua dịu — quả chín, cánh cửa, hoặc mũ."},
+            {"name": "Radio đào", "caption": "Đào chín, phát sáng lúc tan trường.", "task": "Tìm màu đào ấm — quả đào, bức tường, hoặc nắng chiều."},
+            {"name": "Lát xoài", "caption": "Lát xoài, mùa hè dính trên dao.", "task": "Tìm vàng xoài — quầy trái cây, chiếc taxi, hoặc mảnh vải."},
+            {"name": "Bóng đèn chanh", "caption": "Chanh nhạt, bật sáng cả phòng trưa.", "task": "Tìm vàng chanh tươi — biển hiệu, quả chanh, hoặc áo khoác."},
+            {"name": "Táo xanh", "caption": "Táo xanh, cắn một miếng còn lạnh.", "task": "Tìm vàng xanh giòn — chiếc lá, cái chai, hoặc đôi giày."},
+            {"name": "Bạc hà nhảy", "caption": "Kẹo bạc hà, mát và hơi đắc ý.", "task": "Tìm bạc hà — cái cốc, viên gạch, hoặc biển hiệu."},
+            {"name": "Bong bóng trời", "caption": "Xanh trời, bong bóng chưa vỡ.", "task": "Tìm xanh da trời nhạt — bầu trời, vũng nước, hoặc kính."},
+            {"name": "Soda giờ xanh", "caption": "Soda tím xanh, chiều tối còn ga.", "task": "Tìm một xanh tím trong — biển hiệu lúc chạng vạng, cuốn sổ, hoặc gạch men."},
+            {"name": "Kẹo nho", "caption": "Kẹo nho, tím mềm và còn mát.", "task": "Tìm tím nho — giấy gói, bông hoa, hoặc áo len."},
+            {"name": "Hành tinh kẹo", "caption": "Kẹo hành tinh, nhạt và rất ngọt.", "task": "Tìm hồng tím nhạt — giấy gói, mép hoàng hôn, hoặc nơ."},
+            {"name": "Mây kẹo bông", "caption": "Kẹo bông, hồng và tan rất chậm.", "task": "Tìm hồng kẹo bông — món tráng miệng, đám mây, hoặc áo len."},
+            {"name": "Soda dâu", "caption": "Ngụm đầu, vẫn còn lạnh.", "task": "Tìm hồng dâu — đồ uống, cánh hoa, hoặc túi vải."}
+          ]
+        },
+        "morandi": {
+          "name": "Morandi",
+          "colors": [
+            {"name": "San hô bụi", "caption": "San hô phơi nắng, đã thành màu vải.", "task": "Tìm san hô trầm — vải cũ, chậu cây, hoặc vữa tường."},
+            {"name": "Thư cát", "caption": "Tờ thư màu cát, nằm chờ cả buổi.", "task": "Tìm be cát — phong bì, bức tường, hoặc cỏ khô."},
+            {"name": "Cỏ khô", "caption": "Cỏ khô, vàng đã mất nắng.", "task": "Tìm vàng mờ — rơm, cái rổ, hoặc sách cũ."},
+            {"name": "Lá xô thơm", "caption": "Lá xô thơm, xanh sau cơn mưa.", "task": "Tìm xanh xám — lá xô thơm, áo khoác, hoặc cốc gốm."},
+            {"name": "Xanh mưa", "caption": "Xanh mưa, còn ướt trên bậc thềm.", "task": "Tìm xanh xám nhạt — lá ướt, bức tường, hoặc áo khoác."},
+            {"name": "Nước lặng", "caption": "Mặt nước lặng, xanh và chưa gợn.", "task": "Tìm xanh nước lặng — mặt hồ, gạch men, hoặc bình."},
+            {"name": "Xanh sương", "caption": "Xanh sương, nhìn xuyên buổi sớm.", "task": "Tìm xanh sương — bầu trời sớm, áo sơ mi, hoặc đồi xa."},
+            {"name": "Mực loãng", "caption": "Mực loãng, xanh đã pha nước.", "task": "Tìm xanh bụi — vải bò, cuốn sổ, hoặc trời chiều."},
+            {"name": "Tử đinh hương bụi", "caption": "Tử đinh hương, tím đã bám bụi.", "task": "Tìm tím bụi — hoa tử đinh hương, khăn, hoặc tường."},
+            {"name": "Tím ép", "caption": "Tím kẹp giữa hai trang giấy.", "task": "Tìm tím trầm — một bông hoa, vải bọc sách, hoặc khăn."},
+            {"name": "Hồng tro", "caption": "Hồng tro, như vải đã giặt nhiều.", "task": "Tìm hồng bụi — vải, cánh hoa, hoặc miệng cốc."},
+            {"name": "Hồng phai", "caption": "Hồng phai, cánh hoa nằm trên bàn.", "task": "Tìm hồng phai — vải cũ, cánh hoa, hoặc cái cốc."}
+          ]
+        },
+        "seasons": {
+          "name": "Bốn mùa",
+          "colors": [
+            {"name": "Hoa anh đào", "caption": "Anh đào nở, một tuần rồi rụng.", "task": "Tìm hồng hoa — cánh anh đào, bánh, hoặc hoa giấy."},
+            {"name": "Lá non", "caption": "Lá non, xanh vừa ra sau mưa.", "task": "Tìm vàng xanh non — lá mới, ngọn rau, hoặc chồi cây."},
+            {"name": "Mưa xuân", "caption": "Mưa xuân vừa tạnh, trời còn ướt.", "task": "Tìm xanh đã rửa — mưa, vũng nước, hoặc ô trong."},
+            {"name": "Giữa trưa", "caption": "Giữa trưa, vàng không chỗ trú.", "task": "Tìm vàng giữa trưa — tường nắng, quả chanh, hoặc biển hiệu."},
+            {"name": "Sát vỏ dưa", "caption": "Miếng dưa sát vỏ, mát và nhạt.", "task": "Tìm hồng nhạt — lát dưa sát vỏ, khăn, hoặc mũ."},
+            {"name": "Biển nông", "caption": "Biển nông, nhìn xuống thấy cát.", "task": "Tìm xanh biển trong — nước nông, kính, hoặc hồ bơi."},
+            {"name": "Quả hồng", "caption": "Quả hồng còn treo, nắng cuối thu.", "task": "Tìm cam quả hồng — trái chín, chiếc lá, hoặc đèn lồng."},
+            {"name": "Cánh đồng lúa", "caption": "Lúa chín, phơi cả buổi chiều.", "task": "Tìm vàng lúa — bánh mì, cỏ khô, hoặc cánh đồng."},
+            {"name": "Đường phong", "caption": "Lá phong, nâu đỏ và hơi cháy.", "task": "Tìm nâu phong — lá phong, thanh gỗ, hoặc vỏ bánh."},
+            {"name": "Sương đầu", "caption": "Sương đầu, trắng còn lẫn xanh.", "task": "Tìm sương đầu — lan can lạnh, trời nhạt, hoặc hơi thở."},
+            {"name": "Cành bạc", "caption": "Cành trụi, xám như nét bút chì.", "task": "Tìm xám bạc — cành trụi, lan can, hoặc mây."},
+            {"name": "Gỗ bếp", "caption": "Gỗ bếp, ấm giữa ngày lạnh.", "task": "Tìm be bếp — gỗ, len, hoặc một tách trà."}
+          ]
+        },
+        "macaron": {
+          "name": "Macaron",
+          "colors": [
+            {"name": "Macaron hồng", "caption": "Vỏ hồng, phần lớn là đường.", "task": "Tìm hồng nhạt — bánh ngọt, dải ruy băng, hoặc xà phòng."},
+            {"name": "Kem bạc hà", "caption": "Kem bạc hà, mát và rất nhạt.", "task": "Tìm bạc hà nhạt — kem, tường tiệm bánh, hoặc cái cốc."},
+            {"name": "Kem vani", "caption": "Vani, kem ấm trong tủ bánh.", "task": "Tìm kem vani — bánh ngọt, giấy gói, hoặc nến."},
+            {"name": "Kem việt quất", "caption": "Việt quất, sữa làm xanh dịu lại.", "task": "Tìm xanh sữa — hộp bánh, cái đĩa, hoặc trời nhạt."},
+            {"name": "Vỏ đào", "caption": "Vỏ đào, giơ lên là thấy sáng.", "task": "Tìm đào nhạt — quả đào, vỏ bánh, hoặc tường nắng."},
+            {"name": "Hạt dẻ cười", "caption": "Hạt dẻ cười, nghiền đến khi nhạt.", "task": "Tìm xanh hạt dẻ cười — nhân bánh, vỏ macaron, hoặc cửa."},
+            {"name": "Sữa dâu", "caption": "Sữa dâu, hồng nhạt và còn mát.", "task": "Tìm hồng sữa dâu — ly sữa, cái hộp, hoặc vải."},
+            {"name": "Muối biển", "caption": "Muối biển, xanh có hạt trắng.", "task": "Tìm xanh muối — hũ muối, áo sơ mi, hoặc gốm."},
+            {"name": "Vỏ chanh", "caption": "Vỏ chanh bào, vàng tan vào kem.", "task": "Tìm vàng chanh nhạt — vỏ chanh, bánh macaron, hoặc giấy."},
+            {"name": "Khoai môn", "caption": "Khoai môn hấp, tím đã dịu lại.", "task": "Tìm tím khoai môn — bánh, hoa, hoặc áo len."},
+            {"name": "Cà phê sữa", "caption": "Cà phê sữa, nâu nhạt còn ấm.", "task": "Tìm nâu cà phê sữa — cái cốc, túi giấy, hoặc gỗ."},
+            {"name": "Kem hoa tím", "caption": "Hoa tím khuấy vào kem, nhạt.", "task": "Tìm tím nhạt — hoa, giấy gói, hoặc trời sau mưa."}
+          ]
+        }
+      }
+    },
+    "th": {
+      "ui": {
+        "spin": "หมุน",
+        "spinning": "กำลังหมุน",
+        "again": "หมุนอีก",
+        "share": "แชร์",
+        "copy": "คัดลอก hex",
+        "copied": "คัดลอกแล้ว",
+        "taskLabel": "เดินหาสีวันนี้",
+        "paletteLabel": "ชุดสี",
+        "empty": "หมุนวงล้อ แล้วได้สีให้ไปหาวันนี้",
+        "shareText": "สีวันนี้ {name} {hex} ออกไปหามันบนทาง",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "โดพามีน",
+          "colors": [
+            {"name": "ลูกอมมะเขือเทศ", "caption": "แดงมะเขือเทศ ยังอุ่นในลัง", "task": "หาแดงอมชมพูนุ่ม ๆ ที่มะเขือเทศ ประตู หรือหมวก"},
+            {"name": "ลูกพีชสุก", "caption": "เนื้อพีชอุ่น ตอนแสงเย็น", "task": "หาสีพีชอุ่นที่ผลไม้ ผนัง หรือแสงเย็นบนเสื้อ"},
+            {"name": "มะม่วงหั่น", "caption": "เนื้อมะม่วงสุก เพิ่งหั่น", "task": "หาเหลืองมะม่วงที่แผงผลไม้ แท็กซี่ หรือผ้า"},
+            {"name": "หลอดไฟเลมอน", "caption": "เหลืองเลมอน ในหลอดไฟห้อง", "task": "หาเหลืองเลมอนอ่อนที่ป้าย ผลไม้ หรือเสื้อ"},
+            {"name": "แอปเปิลเขียว", "caption": "เขียวกรอบ อย่างแอปเปิลกัดคำ", "task": "หาเขียวอมเหลืองกรอบที่แอปเปิล ขวด หรือรองเท้า"},
+            {"name": "โซดามิ้นต์", "caption": "มิ้นต์เย็นในแก้วที่ยังมีฟอง", "task": "หามิ้นต์เย็นที่ถ้วย กระเบื้อง หรือป้ายร้าน"},
+            {"name": "ฟองฟ้า", "caption": "ฟ้าอ่อน ฟองยังไม่แตก", "task": "หาฟ้าอ่อนที่ท้องฟ้า แอ่งน้ำ หรือกระจก"},
+            {"name": "โซดาน้ำเงิน", "caption": "น้ำเงินมีม่วง เย็นและยังมีฟอง", "task": "หาน้ำเงินอมม่วงที่ป้ายยามเย็น สมุด หรือกระเบื้อง"},
+            {"name": "ลูกอมองุ่น", "caption": "ม่วงองุ่นนุ่มในซองลูกอม", "task": "หาม่วงองุ่นที่ซองขนม ดอกไม้ หรือปกสมุด"},
+            {"name": "ลูกอมไลแลค", "caption": "ชมพูไลแลคอ่อน หวานจนล้นซอง", "task": "หาชมพูไลแลคอ่อนที่ซองขนม ริบบิ้น หรือขอบฟ้าเย็น"},
+            {"name": "สายไหมชมพู", "caption": "ชมพูสายไหม ละลายช้าบนไม้", "task": "หาชมพูสายไหมที่ขนม เมฆเย็น หรือเสื้อถัก"},
+            {"name": "นมชมพูเย็น", "caption": "อึกแรกยังเย็น ชมพูจางในแก้ว", "task": "หาชมพูนมจางที่แก้วเครื่องดื่ม กลีบดอก หรือถุงผ้า"}
+          ]
+        },
+        "morandi": {
+          "name": "โมรองดี",
+          "colors": [
+            {"name": "ปะการังฝุ่น", "caption": "ปะการังซีดบนผนังที่แดดเก่า", "task": "หาชมพูเบจหม่นที่ผ้าเก่า กระถาง หรือปูนผนัง"},
+            {"name": "จดหมายทราย", "caption": "ซองเบจที่ค้างบนโต๊ะทั้งบ่าย", "task": "หาเบจทรายที่ซองจดหมาย ผนัง หรือหญ้าแห้ง"},
+            {"name": "หญ้าแห้ง", "caption": "หญ้าที่แดดถอดสีทองออกแล้ว", "task": "หาเขียวทองด้านที่ฟาง ตะกร้า หรือสันหนังสือ"},
+            {"name": "ผ้าเสจ", "caption": "เขียวเสจบนผ้าที่พับไว้", "task": "หาเขียวอมเทาที่ใบไม้ เสื้อโค้ต หรือถ้วยเซรามิก"},
+            {"name": "เขียวฝน", "caption": "เขียวอ่อนที่ฝนทิ้งบนขั้นบันได", "task": "หาเขียวเทาอ่อนที่ใบไม้เปียก ผนัง หรือเสื้อบาง"},
+            {"name": "น้ำนิ่ง", "caption": "เขียวน้ำเงินในอ่างที่น้ำไม่ขยับ", "task": "หาเขียวน้ำเงินหม่นที่น้ำ กระเบื้อง หรือโถเคลือบ"},
+            {"name": "น้ำเงินหมอก", "caption": "ฟ้าจางตอนเช้า มองผ่านหมอก", "task": "หาน้ำเงินหมอกที่ท้องฟ้า เสื้อเชิ้ต หรือเนินไกล"},
+            {"name": "หมึกเจือจาง", "caption": "น้ำเงินที่ผสมน้ำในจานสี", "task": "หาน้ำเงินหม่นที่ผ้าเดนิม สมุด หรือฟ้าตอนเย็น"},
+            {"name": "ไลแลคฝุ่น", "caption": "ม่วงเทาบนผ้าที่พักทั้งบ่าย", "task": "หาไลแลคเทาที่ดอกไม้ ผ้าพันคอ หรือผนังสนธยา"},
+            {"name": "ม่วงคั่นหน้า", "caption": "ม่วงหม่นที่คั่นไว้ระหว่างหน้า", "task": "หาม่วงหม่นที่ดอกไม้ ปกหนังสือ หรือผ้าพันคอ"},
+            {"name": "กุหลาบเถ้า", "caption": "กุหลาบที่สีจางลงบนก้าน", "task": "หาชมพูกุหลาบหม่นที่ผ้า กลีบดอก หรือรอยในถ้วย"},
+            {"name": "กุหลาบซีด", "caption": "กุหลาบซีดในแจกันตอนบ่าย", "task": "หาชมพูซีดหม่นที่ผ้าเก่า กลีบดอก หรือถ้วย"}
+          ]
+        },
+        "seasons": {
+          "name": "สี่ฤดู",
+          "colors": [
+            {"name": "ซากุระ", "caption": "กลีบชมพูอ่อน อยู่ได้ไม่กี่วัน", "task": "หาชมพูอ่อนที่ดอกไม้ ขนม หรือเศษกระดาษ"},
+            {"name": "ใบอ่อน", "caption": "ใบใหม่สีเหลืองเขียว เพิ่งคลี่", "task": "หาเหลืองเขียวใบอ่อนที่กิ่ง สวน หรือแผงผัก"},
+            {"name": "ฟ้าหลังฝน", "caption": "ฟ้าอ่อนที่ฝนเพิ่งล้าง", "task": "หาฟ้าที่ถูกฝนชะ ที่แอ่งน้ำ ร่ม หรือกระจก"},
+            {"name": "เที่ยงวัน", "caption": "เหลืองจัดบนผนังที่ไม่มีเงา", "task": "หาเหลืองเที่ยงที่ผนังแดด เลมอน หรือป้าย"},
+            {"name": "เนื้อแตงโมอ่อน", "caption": "เนื้อชมพูอ่อนติดเปลือกแตง", "task": "หาชมพูพีชอ่อนที่เนื้อแตง ผ้าเช็ดตัว หรือหมวกว่าย"},
+            {"name": "ทะเลตื้น", "caption": "น้ำทะเลใส เห็นก้นตอนบ่าย", "task": "หาน้ำเงินทะเลใสที่น้ำ กระจก หรือสระ"},
+            {"name": "ลูกพลับ", "caption": "ลูกพลับส้ม ยังห้อยบนต้น", "task": "หาส้มพลับที่ผลไม้ ใบไม้ หรือโคม"},
+            {"name": "ทุ่งข้าวสาลี", "caption": "ทองข้าวที่แดดตากจนแห้ง", "task": "หาทองข้าวสาลีที่ขนมปัง หญ้าแห้ง หรือทุ่ง"},
+            {"name": "น้ำตาลเมเปิล", "caption": "น้ำตาลไหม้ปลาย หวานในช้อน", "task": "หาน้ำตาลแดงไหม้ที่ใบไม้ ไม้ หรือขนม"},
+            {"name": "น้ำค้างแข็งแรก", "caption": "ขาวจางบนหญ้า เช้าแรกของฤดู", "task": "หาฟ้าขาวจางที่ราวโลหะ กระจก หรือฟ้าเช้า"},
+            {"name": "กิ่งเงิน", "caption": "กิ่งเปลือยสีเทาเงินตอนเช้า", "task": "หาเทาเงินที่กิ่งเปลือย ราว หรือเมฆ"},
+            {"name": "เตาผิง", "caption": "เบจอุ่นข้างเตาในวันที่หนาว", "task": "หาเบจอุ่นที่ไม้ ผ้าขนสัตว์ หรือชาในถ้วย"}
+          ]
+        },
+        "macaron": {
+          "name": "มาการอง",
+          "colors": [
+            {"name": "มาการองกุหลาบ", "caption": "เปลือกชมพูอ่อน ไส้เป็นครีม", "task": "หาชมพูอ่อนที่มาการอง ริบบิ้น หรือสบู่"},
+            {"name": "ครีมมิ้นต์", "caption": "มิ้นต์จางในครีม เย็นบนลิ้น", "task": "หาเขียวมิ้นต์จางที่ไอศกรีม ผนัง หรือถ้วย"},
+            {"name": "ครีมวานิลลา", "caption": "ครีมวานิลลาอุ่นในถ้วยกระดาษ", "task": "หาครีมอุ่นที่ขนม กระดาษรอง หรือเทียน"},
+            {"name": "ครีมบลูเบอร์รี", "caption": "น้ำเงินจางที่นมทำให้ละมุน", "task": "หาน้ำเงินนมที่กล่องขนม จาน หรือฟ้าครึ้ม"},
+            {"name": "เปลือกพีช", "caption": "พีชอ่อนยามส่องไฟในตู้ขนม", "task": "หาพีชอ่อนที่ผลไม้ เปลือกหอย หรือผนังไฟอุ่น"},
+            {"name": "พิสตาชิโอ", "caption": "เขียวพิสตาชิโอบดละเอียดในครีม", "task": "หาเขียวพิสตาชิโอที่ถั่ว เค้ก หรือประตูสีอ่อน"},
+            {"name": "นมสตรอว์เบอร์รี", "caption": "ชมพูพีชในแก้ว นมมากกว่าผลไม้", "task": "หาชมพูนมจางที่แก้ว กล่องขนม หรือผ้า"},
+            {"name": "เกลือทะเล", "caption": "ฟ้าจางมีเกลือเม็ดหนึ่ง", "task": "หาฟ้าเกลือจางที่ทะเล เสื้อเชิ้ต หรือถ้วยเซรามิก"},
+            {"name": "เปลือกเลมอน", "caption": "เหลืองบางที่ขูดลงบนครีม", "task": "หาเหลืองเลมอนจางที่เปลือก มาการอง หรือกระดาษโน้ต"},
+            {"name": "ครีมเผือก", "caption": "ม่วงเผือกนึ่ง จางในครีม", "task": "หาม่วงเผือกอ่อนที่ขนม ดอกไม้ หรือเสื้อถัก"},
+            {"name": "กาแฟนม", "caption": "กาแฟที่เติมนมจนเป็นเบจ", "task": "หาเบจกาแฟนมที่ถ้วย กระเป๋า หรือไม้"},
+            {"name": "ครีมไวโอเลต", "caption": "ม่วงเย็นคนในครีมจนจาง", "task": "หาม่วงครีมจางที่ดอกไม้ กระดาษ หรือฟ้าหลังฝน"}
+          ]
+        }
+      }
+    },
+    "tr": {
+      "ui": {
+        "spin": "Çevir",
+        "spinning": "Dönüyor",
+        "again": "Yeniden",
+        "share": "Paylaş",
+        "copy": "Hex kopyala",
+        "copied": "Kopyalandı",
+        "taskLabel": "Bugünün renk yürüyüşü",
+        "paletteLabel": "Palet",
+        "empty": "Çarkı çevir. Bugünün rengi bir kapıda duruyor.",
+        "shareText": "Bugünün rengi: {name} {hex}. Çık, onu bul.",
+        "fileBase": "colorwander"
+      },
+      "palettes": {
+        "dopamine": {
+          "name": "Dopamin",
+          "colors": [
+            {"name": "Domates şekeri", "caption": "Kasada hâlâ ılık domates.", "task": "Yumuşak domates pembesi ara — tezgahta, kapıda ya da şapkada."},
+            {"name": "Şeftali dilimi", "caption": "Öğleden sonra, hâlâ ılık kabuk.", "task": "Olgun şeftali ara — meyve kasasında, duvarda ya da akşam güneşinde."},
+            {"name": "Mango dilimi", "caption": "Tezgahta, ortadan kesik, hâlâ sıcak.", "task": "Mango sarısı ara — tezgahta, takside ya da kumaşta."},
+            {"name": "Limon ampul", "caption": "Mutfakta yanan soluk bir ampul.", "task": "Açık limon sarısı ara — tabelada, meyve kasasında ya da cekette."},
+            {"name": "Yeşil elma", "caption": "Buzdolabında, ısırınca çıtır.", "task": "Çıtır sarı-yeşil ara — yaprakta, şişede ya da ayakkabıda."},
+            {"name": "Nane şekeri", "caption": "Bardakta, buz henüz erimeden.", "task": "Serin bir nane ara — fincanda, karoda ya da tabelada."},
+            {"name": "Gök balonu", "caption": "Öğle göğünde, ipi gergin bir balon.", "task": "Açık gök mavisi ara — gökte, su birikintisinde ya da camda."},
+            {"name": "Mavi leylak gazozu", "caption": "Akşam, şişede hâlâ köpük var.", "task": "Leylaklı bir mavi ara — tabelada, defterde ya da karoda."},
+            {"name": "Üzüm şekeri", "caption": "Poşette, parmaklara yapışan mor.", "task": "Yumuşak üzüm moru ara — kâğıtta, çiçekte ya da tabelada."},
+            {"name": "Lila draje", "caption": "Avuçta eriyen, çok açık bir mor.", "task": "Çok açık leylak pembesi ara — kâğıtta, kurdelede ya da göğün kenarında."},
+            {"name": "Pamuk şeker", "caption": "Çubukta, panayırda şeker pembesi.", "task": "Pamuk şekeri pembesi ara — şekerde, bulutta ya da kazağın üstünde."},
+            {"name": "Çilek gazozu", "caption": "İlk yudum, bardak hâlâ soğuk.", "task": "Açık çilek pembesi ara — içecekte, taç yaprakta ya da bez çantada."}
+          ]
+        },
+        "morandi": {
+          "name": "Morandi",
+          "colors": [
+            {"name": "Toz mercan", "caption": "Pencere pervazında, güneş almış bez.", "task": "Soluk, tozlu bir mercan ara — kumaşta, saksıda ya da sıvada."},
+            {"name": "Kum mektubu", "caption": "Çekmecede bekleyen, sararmış zarf.", "task": "Kum beji ara — zarfta, duvarda ya da kuru otta."},
+            {"name": "Kuru saman", "caption": "Ambarda, ışığı gitmiş bir demet.", "task": "Mat saman yeşili ara — samanda, sepette ya da eski kitapta."},
+            {"name": "Adaçayı bezi", "caption": "Öğleden sonra, gölgedeki yaprak.", "task": "Gri bir adaçayı ara — yaprakta, paltoda ya da seramik fincanda."},
+            {"name": "Yağmur yeşili", "caption": "Basamakta, yağmurdan sonra ıslak yaprak.", "task": "Soluk gri-yeşil ara — ıslak yaprakta, duvarda ya da paltoda."},
+            {"name": "Durgun su", "caption": "Kuyuda, öğleden sonra kıpırtısız.", "task": "Sessiz bir deniz yeşili ara — suda, karoda ya da sırlı kapta."},
+            {"name": "Sis mavisi", "caption": "Sabah camında, henüz silinmemiş sis.", "task": "Sisli açık mavi ara — gökte, gömlekte ya da uzak tepede."},
+            {"name": "İnce mürekkep", "caption": "Bardakta durulan kalemin suyu.", "task": "Tozlu bir mavi ara — kotta, defterde ya da akşam göğünde."},
+            {"name": "Toz leylak", "caption": "Rafta, toz almış bir kumaş topu.", "task": "Gri bir leylak ara — çiçekte, atkıda ya da akşam duvarında."},
+            {"name": "Preslenmiş menekşe", "caption": "Defterin arasında, düzleşmiş mor.", "task": "Tozlu bir menekşe ara — çiçekte, kitap kumaşında ya da atkıda."},
+            {"name": "Kül gülü", "caption": "Vazoda, üçüncü günün gülü.", "task": "Tozlu bir gül ara — kumaşta, taç yaprakta ya da fincan izinde."},
+            {"name": "Solmuş gül", "caption": "Perdede, öğleden sonra solmuş.", "task": "Solmuş bir gül ara — eski kumaşta, taç yaprakta ya da fincanda."}
+          ]
+        },
+        "seasons": {
+          "name": "Dört mevsim",
+          "colors": [
+            {"name": "Kiraz çiçeği", "caption": "Dalda, serin bir sabahın pembe çiçeği.", "task": "Açık kiraz pembesi ara — çiçekte, lokumda ya da kâğıt süsünde."},
+            {"name": "Taze yaprak", "caption": "Sabah dalında, henüz yumuşak yeşil.", "task": "Taze sarı-yeşil ara — yeni yaprakta, pazarda ya da sebze tezgahında."},
+            {"name": "İlkbahar yağmuru", "caption": "Camda, yeni dinmiş yağmurun mavisi.", "task": "Yıkanmış açık mavi ara — yağmurda, su birikintisinde ya da şemsiyede."},
+            {"name": "Öğle güneşi", "caption": "Duvarda, gölgesiz duran sarı.", "task": "Öğle sarısı ara — güneşli duvarda, limonda ya da tabelada."},
+            {"name": "Karpuz kenarı", "caption": "Karpuz diliminin kenarı, gölgede serin.", "task": "Kabuğa yakın soluk karpuz ara — dilimde, havluda ya da bonede."},
+            {"name": "Sığ deniz", "caption": "Diz boyu suda, taşlar görünüyor.", "task": "İçi görünen deniz mavisi ara — suda, camda ya da havuzda."},
+            {"name": "Trabzon hurması", "caption": "Dalda, alçak güneşte hâlâ sert.", "task": "Trabzon hurması turuncusu ara — meyvede, yaprakta ya da fenerde."},
+            {"name": "Buğday başağı", "caption": "Öğleden sonra, kesilip yan yatmış.", "task": "Buğday altını ara — ekmekte, kuru otta ya da tarlada."},
+            {"name": "Akçaağaç şekeri", "caption": "Tavada, kenarı hafif tutmuş şeker.", "task": "Akçaağaç kahverengisi ara — yaprakta, tahtada ya da fırın tepsisinde."},
+            {"name": "İlk kırağı", "caption": "Sabah camında, ince bir kırağı.", "task": "Kırağı beyazı ara — soğuk metalde, soluk gökte ya da nefeste."},
+            {"name": "Gümüş dal", "caption": "Kış ışığında, çıplak bir dal.", "task": "Gümüş gri ara — çıplak dalda, korkulukta ya da bulutta."},
+            {"name": "Ocak başı", "caption": "Sobanın yanında, çay henüz sıcak.", "task": "Ocak beji ara — tahtada, yünde ya da çay fincanında."}
+          ]
+        },
+        "macaron": {
+          "name": "Makaron",
+          "colors": [
+            {"name": "Gül makaron", "caption": "Vitrinde, sütlü gül kabuğu.", "task": "Soluk gül pembesi ara — hamur işinde, kurdelede ya da sabunda."},
+            {"name": "Nane kreması", "caption": "Kaşıkta, sütle açılmış serin yeşil.", "task": "Sütlü soluk nane ara — dondurmada, duvarda ya da fincanda."},
+            {"name": "Vanilya kreması", "caption": "Tepside, ılık, rengi henüz dönmemiş.", "task": "Ilık vanilya kreması ara — hamur işinde, kâğıtta ya da mumda."},
+            {"name": "Yaban mersini kreması", "caption": "Sütte ezilmiş, açık mavi taneler.", "task": "Sütlü açık mavi ara — ambalajda, tabakta ya da gökte."},
+            {"name": "Şeftali kabuğu", "caption": "Vitrin ışığında, ince bir şeftali kabuğu.", "task": "Soluk şeftali ara — meyvede, deniz kabuğunda ya da sıcak duvarda."},
+            {"name": "Antep fıstığı", "caption": "Öğütülmüş, kremaya karışmış yeşil.", "task": "Soluk antep fıstığı ara — kuruyemişte, kekte ya da boyalı kapıda."},
+            {"name": "Çilek sütü", "caption": "Bardakta, bol sütlü soluk çilek.", "task": "Çilek sütü pembesi ara — içecekte, kutuda ya da kumaşta."},
+            {"name": "Deniz tuzu", "caption": "Tepede bir tuz tanesi, sütlü mavi.", "task": "Sütlü soluk mavi ara — denizde, gömlekte ya da seramikte."},
+            {"name": "Limon kabuğu", "caption": "Rendelenmiş kabuk, ılık süt köpüğü.", "task": "Soluk limon ara — kabukta, makaronda ya da not kâğıdında."},
+            {"name": "Taro kreması", "caption": "Buharda, sütle açılmış mor.", "task": "Açık taro moru ara — tatlıda, çiçekte ya da kazakta."},
+            {"name": "Sütlü kahve", "caption": "Fincanda, bol sütlü ılık kahve.", "task": "Sütlü açık kahve ara — fincanda, çantada ya da tahtada."},
+            {"name": "Menekşe kreması", "caption": "Kremada ezilmiş, serin bir menekşe.", "task": "Soluk menekşe ara — çiçekte, kâğıtta ya da yağmur sonrası gökte."}
+          ]
+        }
+      }
+    }
+  }
+}

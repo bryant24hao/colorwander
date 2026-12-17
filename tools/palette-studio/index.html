@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Palette Studio — Photo Palette Extractor &amp; CIEDE2000 Traditional Color Namer | ColorWander</title>
+  <style>
+    :root {
+      --cream: #F0EEE9;
+      --paper: #FAF8F5;
+      --ink: #1A1A1A;
+      --muted: #66615A;
+      --border: rgba(26, 26, 26, 0.12);
+      --slate: #5C6E8A;
+      --coral: #F4B89D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 72px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+    header a { text-decoration: none; color: inherit; }
+    .back { font-size: 13px; color: var(--muted); }
+    .back:hover { color: var(--ink); }
+    h1 { font-size: clamp(24px, 4vw, 34px); letter-spacing: -0.025em; margin: 4px 0 6px; }
+    .subtitle { margin: 0; font-size: 14px; color: var(--muted); }
+    .panel {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 18px;
+      padding: 20px; margin-bottom: 18px;
+    }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .drop {
+      border: 1.5px dashed rgba(26,26,26,0.28); border-radius: 14px; padding: 14px 18px;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 10px;
+      background: #fff; font-size: 14px; transition: border-color 0.15s;
+    }
+    .drop:hover, .drop.drag { border-color: var(--slate); background: #f5f7fa; }
+    input[type="file"] { display: none; }
+    select, button {
+      font: inherit; font-size: 13px; padding: 9px 13px; border-radius: 10px;
+      border: 1px solid var(--border); background: #fff; color: var(--ink); cursor: pointer;
+    }
+    button.primary { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 500; }
+    button:hover { border-color: rgba(26,26,26,0.35); }
+    .workspace { display: grid; grid-template-columns: 320px 1fr; gap: 20px; align-items: start; }
+    @media (max-width: 860px) { .workspace { grid-template-columns: 1fr; } }
+    .preview-box img, .preview-box canvas {
+      width: 100%; border-radius: 14px; display: block; border: 1px solid var(--border);
+      background: #e6e2da;
+    }
+    .sample-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    .sample-row button { font-size: 12px; padding: 6px 10px; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 12px; }
+    .swatch-card {
+      border-radius: 14px; overflow: hidden; border: 1px solid var(--border);
+      background: #fff; cursor: pointer; transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .swatch-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.06); }
+    .swatch-card.active { outline: 2px solid var(--ink); outline-offset: 1px; }
+    .swatch-fill {
+      height: 112px; padding: 12px; display: flex; flex-direction: column;
+      justify-content: space-between;
+    }
+    .swatch-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+    .tag {
+      font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em;
+      padding: 2px 7px; border-radius: 999px; background: rgba(0,0,0,0.16); color: inherit;
+    }
+    .swatch-name { font-size: 17px; font-weight: 600; line-height: 1.2; }
+    .swatch-meta { padding: 10px 12px; font-size: 12px; color: var(--muted); display: flex; flex-direction: column; gap: 3px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .tabs button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+    pre {
+      margin: 0; padding: 14px; border-radius: 12px; background: #18181b; color: #f4f4f5;
+      font-size: 12px; overflow: auto; max-height: 260px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .scale-row { display: grid; grid-template-columns: repeat(11, 1fr); gap: 6px; }
+    @media (max-width: 720px) { .scale-row { grid-template-columns: repeat(4, 1fr); } }
+    .scale-chip {
+      border-radius: 10px; padding: 10px 6px; text-align: center; font-size: 11px;
+      cursor: pointer; border: 1px solid rgba(0,0,0,0.06);
+    }
+    .harmony-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .harmony-group { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+    .harmony-group h4 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .harmony-strip { display: flex; height: 42px; border-radius: 8px; overflow: hidden; }
+    .harmony-strip button {
+      flex: 1; border: 0; border-radius: 0; font-size: 10px; padding: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      background: var(--ink); color: #fff; padding: 9px 16px; border-radius: 999px;
+      font-size: 13px; opacity: 0; pointer-events: none; transition: opacity 0.2s;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <a class="back" href="../index.html">← All Open Web Tools</a>
+        <h1>Palette Studio · 照片取色与传统色命名</h1>
+        <p class="subtitle">OKLab 3-layer &amp; k-means extraction + CIEDE2000 naming (简体 / 繁體 / 日本語 / English) — 100% local in browser.</p>
+      </div>
+      <a class="back" href="https://apps.apple.com/app/id6765602238" style="font-weight:600;color:#1A1A1A;">Get ColorWander iOS App →</a>
+    </header>
+
+    <section class="panel">
+      <div class="controls">
+        <label class="drop" id="dropZone">
+          <input type="file" id="fileInput" accept="image/*" />
+          <strong>Choose / Drop a Photo</strong>
+          <span style="color:var(--muted);font-size:12px;">(never uploaded)</span>
+        </label>
+        <select id="algoSelect" aria-label="Algorithm">
+          <option value="oklab" selected>ColorWander OKLab 3-Layer</option>
+          <option value="kmeans">Weighted Perceptual k-means</option>
+        </select>
+        <select id="localeSelect" aria-label="Naming locale">
+          <option value="zh-Hans" selected>中国传统色 (简体)</option>
+          <option value="zh-Hant">中國傳統色 (繁體)</option>
+          <option value="ja">日本の伝統色 (日本語)</option>
+          <option value="en">English Named Colors</option>
+        </select>
+        <select id="presetSelect" aria-label="Dataset preset">
+          <option value="curated" selected>Curated (ColorWander iOS)</option>
+          <option value="extended">Extended (588 ZH / 250 JA / 151 EN)</option>
+        </select>
+        <select id="countSelect" aria-label="Color count">
+          <option value="4">4 colors</option>
+          <option value="5">5 colors</option>
+          <option value="6" selected>6 colors</option>
+          <option value="8">8 colors</option>
+        </select>
+        <button id="downloadPngBtn" class="primary">Download PNG Card</button>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <aside class="panel preview-box">
+        <img id="photoPreview" alt="Selected photo preview" />
+        <div class="sample-row">
+          <button type="button" data-sample="rome">Rome Sunset</button>
+          <button type="button" data-sample="kyoto">Kyoto Moss</button>
+          <button type="button" data-sample="bluehour">Blue Hour</button>
+          <button type="button" data-sample="og">ColorWander Cover</button>
+        </div>
+        <p style="font-size:12px;color:var(--muted);margin:12px 0 0;">
+          Click any swatch on the right to inspect its harmonies, OKLCH 50–950 scale, and copy HEX.
+        </p>
+      </aside>
+
+      <main>
+        <section class="panel">
+          <div id="swatches" class="swatches"></div>
+        </section>
+
+        <section class="panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+            <strong id="focusTitle">Selected Swatch — OKLCH 50–950 Tonal Scale &amp; Harmonies</strong>
+            <span id="focusDetails" class="mono" style="font-size:12px;color:var(--muted);"></span>
+          </div>
+          <div id="scaleRow" class="scale-row" style="margin-bottom:16px;"></div>
+          <div id="harmonyGrid" class="harmony-grid"></div>
+        </section>
+
+        <section class="panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+            <div class="tabs" id="exportTabs" style="margin:0;">
+              <button data-fmt="css" class="active">CSS Variables</button>
+              <button data-fmt="tailwind">Tailwind</button>
+              <button data-fmt="scss">SCSS</button>
+              <button data-fmt="json">JSON</button>
+              <button data-fmt="svg">SVG Card</button>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <button id="copyExportBtn">Copy Code</button>
+              <button id="downloadSvgBtn">Download SVG</button>
+            </div>
+          </div>
+          <pre id="exportPreview"></pre>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script type="module">
+    import {
+      convertColor,
+      exportPalette,
+      extractPaletteFromImage,
+      generateTonalScale,
+      getHarmonies,
+      namePalette,
+      swatchInk,
+      wcagAudit,
+    } from '../../src/index.js';
+
+    const $ = (id) => document.getElementById(id);
+    const photoPreview = $('photoPreview');
+    const swatchesEl = $('swatches');
+    const scaleRowEl = $('scaleRow');
+    const harmonyGridEl = $('harmonyGrid');
+    const exportPreviewEl = $('exportPreview');
+    const toastEl = $('toast');
+
+    let currentImg = null;
+    let currentSwatches = [];
+    let currentNames = [];
+    let activeIndex = 0;
+    let exportFormat = 'css';
+
+    function toast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => toastEl.classList.remove('show'), 1500);
+    }
+
+    async function copyText(text, label) {
+      try {
+        await navigator.clipboard.writeText(text);
+        toast(`Copied ${label || text}`);
+      } catch {
+        toast('Clipboard unavailable');
+      }
+    }
+
+    function makeGradientSample(stops, accent) {
+      const c = document.createElement('canvas');
+      c.width = 480;
+      c.height = 360;
+      const ctx = c.getContext('2d');
+      const g = ctx.createLinearGradient(0, 0, 480, 360);
+      stops.forEach(([pos, col]) => g.addColorStop(pos, col));
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, 480, 360);
+      if (accent) {
+        ctx.fillStyle = accent;
+        ctx.beginPath();
+        ctx.arc(340, 120, 62, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      const img = new Image();
+      img.src = c.toDataURL('image/jpeg', 0.92);
+      return img;
+    }
+
+    function loadSample(kind) {
+      let img;
+      if (kind === 'og') {
+        img = new Image();
+        img.src = '../../assets/og-image.jpg';
+      } else if (kind === 'kyoto') {
+        img = makeGradientSample([[0, '#213322'], [0.45, '#597451'], [0.8, '#B8C29F'], [1, '#E6DEC8']], '#C84B31');
+      } else if (kind === 'bluehour') {
+        img = makeGradientSample([[0, '#041240'], [0.45, '#122A6A'], [0.8, '#5C6E8A'], [1, '#CADCE8']], '#E8A85C');
+      } else {
+        img = makeGradientSample([[0, '#1B1418'], [0.35, '#82565B'], [0.7, '#D36D42'], [1, '#F0B67F']], '#F4E4C1');
+      }
+      img.onload = () => {
+        currentImg = img;
+        photoPreview.src = img.src;
+        activeIndex = 0;
+        recompute();
+      };
+    }
+
+    function recompute() {
+      if (!currentImg) return;
+      const algorithm = $('algoSelect').value;
+      const locale = $('localeSelect').value;
+      const preset = $('presetSelect').value;
+      const count = Number($('countSelect').value);
+
+      currentSwatches = extractPaletteFromImage(currentImg, { count, algorithm });
+      const hexes = currentSwatches.map((s) => s.hex);
+      currentNames = namePalette(hexes, { locale, preset });
+      if (activeIndex >= currentSwatches.length) activeIndex = 0;
+
+      renderSwatches();
+      renderInspector();
+      renderExport();
+    }
+
+    function renderSwatches() {
+      swatchesEl.innerHTML = '';
+      currentSwatches.forEach((s, idx) => {
+        const named = currentNames[idx];
+        const ink = swatchInk(s.hex);
+        const audit = wcagAudit(ink, s.hex);
+        const card = document.createElement('div');
+        card.className = 'swatch-card' + (idx === activeIndex ? ' active' : '');
+        card.innerHTML = `
+          <div class="swatch-fill" style="background:${s.hex};color:${ink};">
+            <div class="swatch-top">
+              <span class="tag">${s.layer}</span>
+              <span class="mono" style="font-size:11px;opacity:.85;">${audit.level} ${audit.ratio}:1</span>
+            </div>
+            <div>
+              <div class="swatch-name">${named.name}</div>
+              ${named.romanization ? `<div style="font-size:11px;opacity:.82;">${named.romanization}</div>` : ''}
+            </div>
+          </div>
+          <div class="swatch-meta">
+            <strong class="mono" style="color:var(--ink);">${s.hex}</strong>
+            <span>${named.isFallback ? 'Lab descriptive fallback' : `ΔE2000 = ${named.deltaE}`}</span>
+          </div>
+        `;
+        card.addEventListener('click', () => {
+          activeIndex = idx;
+          renderSwatches();
+          renderInspector();
+          copyText(s.hex, `${named.name} ${s.hex}`);
+        });
+        swatchesEl.appendChild(card);
+      });
+    }
+
+    function renderInspector() {
+      const s = currentSwatches[activeIndex];
+      const named = currentNames[activeIndex];
+      if (!s) return;
+      const full = convertColor(s.hex);
+      $('focusTitle').textContent = `${named.name} (${s.hex}) — OKLCH Scale & Harmonies`;
+      $('focusDetails').textContent = `${full.css.oklch} · ${full.css.rgb}`;
+
+      const scale = generateTonalScale(s.hex);
+      scaleRowEl.innerHTML = '';
+      for (const [stop, hex] of Object.entries(scale)) {
+        const ink = swatchInk(hex);
+        const btn = document.createElement('div');
+        btn.className = 'scale-chip';
+        btn.style.background = hex;
+        btn.style.color = ink;
+        btn.innerHTML = `<strong>${stop}</strong><div class="mono" style="font-size:10px;opacity:.85;">${hex}</div>`;
+        btn.addEventListener('click', () => copyText(hex, `stop ${stop} (${hex})`));
+        scaleRowEl.appendChild(btn);
+      }
+
+      const h = getHarmonies(s.hex);
+      harmonyGridEl.innerHTML = '';
+      for (const [label, cols] of Object.entries(h)) {
+        if (label === 'base') continue;
+        const box = document.createElement('div');
+        box.className = 'harmony-group';
+        const strip = cols
+          .map((c) => `<button type="button" data-hex="${c}" style="background:${c};color:${swatchInk(c)};">${c}</button>`)
+          .join('');
+        box.innerHTML = `<h4>${label}</h4><div class="harmony-strip">${strip}</div>`;
+        box.querySelectorAll('button').forEach((b) => {
+          b.addEventListener('click', () => copyText(b.dataset.hex));
+        });
+        harmonyGridEl.appendChild(box);
+      }
+    }
+
+    function renderExport() {
+      const hexes = currentSwatches.map((s) => s.hex);
+      const names = currentNames.map((n) => n.name);
+      const code = exportPalette(hexes, {
+        format: exportFormat,
+        prefix: 'colorwander',
+        names,
+        title: 'ColorWander Palette',
+      });
+      exportPreviewEl.textContent = code;
+    }
+
+    function downloadPngCard() {
+      if (!currentImg || !currentSwatches.length) return;
+      const W = 1080;
+      const H = 1440;
+      const band = 420;
+      const canvas = document.createElement('canvas');
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      const c0 = currentSwatches[0].hex;
+      const c1 = (currentSwatches[1] || currentSwatches[0]).hex;
+      const grd = ctx.createLinearGradient(0, 0, 0, band);
+      grd.addColorStop(0, c1);
+      grd.addColorStop(1, c0);
+      ctx.fillStyle = grd;
+      ctx.fillRect(0, 0, W, band);
+
+      const ph = H - band;
+      const scale = Math.max(W / currentImg.naturalWidth, ph / currentImg.naturalHeight);
+      const w = currentImg.naturalWidth * scale;
+      const h = currentImg.naturalHeight * scale;
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(0, band, W, ph);
+      ctx.clip();
+      ctx.drawImage(currentImg, (W - w) / 2, band + (ph - h) / 2, w, h);
+      ctx.restore();
+
+      const ink = swatchInk(c0);
+      ctx.fillStyle = ink;
+      ctx.textAlign = 'center';
+      ctx.font = '600 44px -apple-system, "PingFang SC", sans-serif';
+      const titleNames = currentNames.slice(0, 3).map((n) => n.name).join(' · ');
+      ctx.fillText(titleNames, W / 2, 150);
+
+      const n = currentSwatches.length;
+      const spacing = Math.min(110, Math.floor(820 / Math.max(1, n)));
+      currentSwatches.forEach((s, i) => {
+        const cx = W / 2 + (i - (n - 1) / 2) * spacing;
+        ctx.fillStyle = s.hex;
+        ctx.beginPath();
+        ctx.arc(cx, 255, 34, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = ink;
+        ctx.globalAlpha = 0.35;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = ink;
+        ctx.font = '500 20px -apple-system, "PingFang SC", sans-serif';
+        ctx.fillText(currentNames[i].name, cx, 322);
+      });
+
+      ctx.fillStyle = ink;
+      ctx.globalAlpha = 0.65;
+      ctx.font = '22px ui-monospace, Menlo, monospace';
+      ctx.fillText('colorwander.app', W / 2, 382);
+      ctx.globalAlpha = 1;
+
+      const a = document.createElement('a');
+      a.download = 'colorwander-palette-card.png';
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+    }
+
+    function handleFile(file) {
+      if (!file || !/^image\//.test(file.type)) return;
+      const img = new Image();
+      img.onload = () => {
+        currentImg = img;
+        photoPreview.src = img.src;
+        activeIndex = 0;
+        recompute();
+      };
+      img.src = URL.createObjectURL(file);
+    }
+
+    $('fileInput').addEventListener('change', (e) => handleFile(e.target.files[0]));
+    const dz = $('dropZone');
+    dz.addEventListener('dragover', (e) => { e.preventDefault(); dz.classList.add('drag'); });
+    dz.addEventListener('dragleave', () => dz.classList.remove('drag'));
+    dz.addEventListener('drop', (e) => { e.preventDefault(); dz.classList.remove('drag'); handleFile(e.dataTransfer.files[0]); });
+
+    ['algoSelect', 'localeSelect', 'presetSelect', 'countSelect'].forEach((id) => {
+      $(id).addEventListener('change', recompute);
+    });
+    document.querySelectorAll('[data-sample]').forEach((b) => {
+      b.addEventListener('click', () => loadSample(b.dataset.sample));
+    });
+    document.querySelectorAll('#exportTabs button').forEach((b) => {
+      b.addEventListener('click', () => {
+        exportFormat = b.dataset.fmt;
+        document.querySelectorAll('#exportTabs button').forEach((x) => x.classList.toggle('active', x === b));
+        renderExport();
+      });
+    });
+    $('copyExportBtn').addEventListener('click', () => copyText(exportPreviewEl.textContent, exportFormat.toUpperCase()));
+    $('downloadSvgBtn').addEventListener('click', () => {
+      const svg = exportPalette(currentSwatches.map((s) => s.hex), {
+        format: 'svg',
+        names: currentNames.map((n) => n.name),
+      });
+      const blob = new Blob([svg], { type: 'image/svg+xml' });
+      const a = document.createElement('a');
+      a.download = 'colorwander-palette.svg';
+      a.href = URL.createObjectURL(blob);
+      a.click();
+    });
+    $('downloadPngBtn').addEventListener('click', downloadPngCard);
+
+    loadSample('rome');
+  </script>
+</body>
+</html>

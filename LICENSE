@@ -1,31 +1,37 @@
-MIT License (Documentation, Open Data & Web Utilities)
+MIT License
 
 Copyright (c) 2026 Zhenghao Chen (ColorWander)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of the documentation, open datasets (under `data/`), and open-source web
-utilities (under `tools/`) in this repository, to deal in those materials
-without restriction, including without limitation the rights to use, copy,
-modify, merge, publish, distribute, sublicense, and/or sell copies of those
-materials, and to permit persons to whom those materials are furnished to do
-so, subject to the following conditions:
+of the source code (`src/`, `bin/`, `types/`, `scripts/`, `test/`, `tools/`),
+documentation (`docs/`, `README*.md`), and open datasets (`data/`) in this
+repository (collectively, the "Software"), to deal in the Software without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software,
+and to permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of those materials.
+copies or substantial portions of the Software.
 
-THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE MATERIALS OR THE USE OR OTHER DEALINGS IN THE
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
 
+Third-Party Dataset Notices:
+
+Upstream MIT license notices and attributions for extended traditional color
+datasets in `data/` are preserved in `THIRD_PARTY_NOTICES.md`.
+
 Brand Assets & App Notice:
 
-The ColorWander (朝色夕拾) iOS/iPadOS application itself is proprietary software
+The ColorWander (朝色夕拾) iOS/iPadOS application is proprietary software
 distributed via the Apple App Store (id6765602238). The ColorWander name, app
 icon, screenshots, and photography under `assets/` are copyright Zhenghao Chen.
 Press, reviewers, and creators may use the brand assets under `assets/` with

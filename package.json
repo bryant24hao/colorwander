@@ -1,0 +1,92 @@
+{
+  "name": "colorwander-colors",
+  "version": "1.6.2",
+  "description": "Zero-dependency perceptual color science toolkit & multi-culture traditional color datasets (588 Chinese, 250 Japanese Nippon, 151 English) from ColorWander (朝色夕拾): CIEDE2000 color naming with neutral-tone guard & palette deduplication, OKLab 3-layer photo palette extraction, WCAG contrast, harmonies, OKLCH tonal scales, and CLI.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "bin": {
+    "colorwander-colors": "./bin/colorwander-colors.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./spaces": {
+      "types": "./types/index.d.ts",
+      "import": "./src/spaces.js"
+    },
+    "./distance": {
+      "types": "./types/index.d.ts",
+      "import": "./src/distance.js"
+    },
+    "./naming": {
+      "types": "./types/index.d.ts",
+      "import": "./src/naming.js"
+    },
+    "./extract": {
+      "types": "./types/index.d.ts",
+      "import": "./src/extract.js"
+    },
+    "./harmony": {
+      "types": "./types/index.d.ts",
+      "import": "./src/harmony.js"
+    },
+    "./datasets": {
+      "types": "./types/index.d.ts",
+      "import": "./src/datasets.js"
+    },
+    "./data/*": "./data/*"
+  },
+  "files": [
+    "src/",
+    "types/",
+    "bin/",
+    "data/",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "build:data": "node scripts/build-datasets.mjs",
+    "cli": "node bin/colorwander-colors.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "colorwander",
+    "color",
+    "color-names",
+    "chinese-colors",
+    "traditional-colors",
+    "nippon-colors",
+    "japanese-colors",
+    "ciede2000",
+    "oklab",
+    "oklch",
+    "cielab",
+    "palette",
+    "color-palette",
+    "color-extractor",
+    "wcag",
+    "contrast",
+    "tailwind",
+    "css-variables",
+    "zero-dependency"
+  ],
+  "author": "Zhenghao Chen <bryant@colorwander.app> (https://colorwander.app)",
+  "license": "MIT",
+  "homepage": "https://colorwander.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bryant24hao/colorwander.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bryant24hao/colorwander/issues"
+  }
+}

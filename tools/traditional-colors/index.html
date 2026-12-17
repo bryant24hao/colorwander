@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Traditional Color Atlas — 588 Chinese, 250 Japanese Nippon &amp; 151 English Colors | ColorWander</title>
+  <style>
+    :root {
+      --cream: #F0EEE9;
+      --paper: #FAF8F5;
+      --ink: #1A1A1A;
+      --muted: #66615A;
+      --border: rgba(26, 26, 26, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans", sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 80px; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    header a { color: inherit; text-decoration: none; }
+    .back { font-size: 13px; color: var(--muted); }
+    h1 { font-size: clamp(24px, 4vw, 34px); margin: 4px 0 4px; letter-spacing: -0.025em; }
+    .sub { margin: 0; font-size: 14px; color: var(--muted); }
+    .bar {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px; margin-bottom: 18px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+    }
+    .bar input[type="search"] {
+      flex: 1; min-width: 220px; padding: 10px 14px; border-radius: 10px;
+      border: 1px solid var(--border); background: #fff; font: inherit; font-size: 14px;
+    }
+    .bar select, .bar button {
+      font: inherit; font-size: 13px; padding: 9px 13px; border-radius: 10px;
+      border: 1px solid var(--border); background: #fff; color: var(--ink); cursor: pointer;
+    }
+    .picker-wrap { display: flex; align-items: center; gap: 8px; padding: 4px 10px; border: 1px solid var(--border); border-radius: 10px; background: #fff; font-size: 13px; }
+    .picker-wrap input[type="color"] { width: 26px; height: 26px; border: 0; padding: 0; background: none; cursor: pointer; }
+    .nearest-strip {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px; margin-bottom: 18px;
+    }
+    .nearest-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 10px; margin-top: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(156px, 1fr)); gap: 10px; }
+    .tile {
+      border-radius: 12px; padding: 12px; min-height: 108px; cursor: pointer;
+      display: flex; flex-direction: column; justify-content: space-between;
+      border: 1px solid rgba(0,0,0,0.06); transition: transform 0.14s ease;
+    }
+    .tile:hover { transform: translateY(-2px); }
+    .tile strong { font-size: 16px; line-height: 1.2; }
+    .tile small { font-size: 11px; opacity: 0.85; display: block; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .inspector {
+      position: fixed; right: 20px; bottom: 20px; width: min(360px, calc(100vw - 40px));
+      background: var(--paper); border: 1px solid rgba(26,26,26,0.18); border-radius: 16px;
+      padding: 16px; box-shadow: 0 18px 44px rgba(0,0,0,0.16); display: none; z-index: 20;
+    }
+    .inspector.open { display: block; }
+    .inspector-banner { height: 74px; border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 12px; }
+    .kv { display: grid; grid-template-columns: 62px 1fr; gap: 4px 10px; font-size: 12px; }
+    .kv dt { color: var(--muted); }
+    .kv dd { margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      background: var(--ink); color: #fff; padding: 9px 16px; border-radius: 999px;
+      font-size: 13px; opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 30;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <a class="back" href="../index.html">← All Open Web Tools</a>
+        <h1>Traditional Color Atlas · 中日英传统色图鉴</h1>
+        <p class="sub">588 Chinese Traditional Colors (简/繁) · 250 Japanese Nippon Colors · 151 English Named Colors · Live CIEDE2000 Matcher.</p>
+      </div>
+      <a class="back" href="https://github.com/bryant24hao/colorwander" style="font-weight:600;color:#1A1A1A;">Download JSON / CSS / Tailwind →</a>
+    </header>
+
+    <div class="bar">
+      <select id="localeSelect">
+        <option value="zh-Hans" selected>中国传统色 · 简体 (588)</option>
+        <option value="zh-Hant">中國傳統色 · 繁體 (588)</option>
+        <option value="ja">日本の伝統色 · Nippon (250)</option>
+        <option value="en">English Named Colors (151)</option>
+      </select>
+      <select id="presetSelect">
+        <option value="extended" selected>Extended Encyclopedia</option>
+        <option value="curated">ColorWander iOS Curated</option>
+      </select>
+      <input id="searchInput" type="search" placeholder="Search by name, pinyin, romaji, or #HEX (e.g. 天青, sakura, #5C6E8A)..." />
+      <label class="picker-wrap" title="Find nearest traditional colors via CIEDE2000">
+        <span>Match HEX:</span>
+        <input id="hexPicker" type="color" value="#5C6E8A" />
+        <span id="hexPickerVal" class="mono">#5C6E8A</span>
+      </label>
+    </div>
+
+    <section class="nearest-strip">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <strong>Nearest Traditional Matches via CIEDE2000</strong>
+        <span id="nearestMeta" class="mono" style="font-size:12px;color:var(--muted);"></span>
+      </div>
+      <div id="nearestGrid" class="nearest-grid"></div>
+    </section>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin:0 4px 10px;font-size:13px;color:var(--muted);">
+      <span id="countLabel"></span>
+      <span>Click any swatch to inspect &amp; copy HEX</span>
+    </div>
+    <main id="grid" class="grid"></main>
+  </div>
+
+  <aside id="inspector" class="inspector">
+    <div id="inspBanner" class="inspector-banner"></div>
+    <p id="inspDesc" style="font-size:12px;color:var(--muted);margin:0 0 10px;display:none;"></p>
+    <dl id="inspKv" class="kv"></dl>
+    <div style="display:flex;gap:8px;margin-top:12px;">
+      <button id="copyHexBtn" style="flex:1;padding:8px;border-radius:8px;border:1px solid var(--border);background:#1A1A1A;color:#fff;cursor:pointer;">Copy HEX</button>
+      <button id="copyOklchBtn" style="flex:1;padding:8px;border-radius:8px;border:1px solid var(--border);background:#fff;cursor:pointer;">Copy OKLCH</button>
+      <button id="closeInspBtn" style="padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:#fff;cursor:pointer;">×</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast"></div>
+
+  <script type="module">
+    import {
+      convertColor,
+      getColorDataset,
+      nearestColors,
+      searchColors,
+      swatchInk,
+      wcagAudit,
+    } from '../../src/index.js';
+
+    const $ = (id) => document.getElementById(id);
+    let selectedEntry = null;
+
+    function toast(msg) {
+      const t = $('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => t.classList.remove('show'), 1400);
+    }
+
+    async function copy(text, label) {
+      try {
+        await navigator.clipboard.writeText(text);
+        toast(`Copied ${label || text}`);
+      } catch {
+        toast('Clipboard unavailable');
+      }
+    }
+
+    function openInspector(entry) {
+      selectedEntry = entry;
+      const full = convertColor(entry.hex);
+      const ink = swatchInk(entry.hex);
+      const onCream = wcagAudit(entry.hex, '#F0EEE9');
+      const onInk = wcagAudit(entry.hex, '#1A1A1A');
+
+      $('inspBanner').style.background = entry.hex;
+      $('inspBanner').style.color = ink;
+      $('inspBanner').innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong style="font-size:18px;">${entry.name}</strong>
+          <span class="mono" style="font-size:12px;">${entry.hex}</span>
+        </div>
+        <span style="font-size:12px;opacity:.85;">${entry.romanization || ''}${entry.nameHant && entry.nameHant !== entry.name ? ` · 繁：${entry.nameHant}` : ''}</span>
+      `;
+      if (entry.description) {
+        $('inspDesc').textContent = entry.description;
+        $('inspDesc').style.display = 'block';
+      } else {
+        $('inspDesc').style.display = 'none';
+      }
+      $('inspKv').innerHTML = `
+        <dt>RGB</dt><dd>${full.css.rgb}</dd>
+        <dt>HSL</dt><dd>${full.css.hsl}</dd>
+        <dt>OKLCH</dt><dd>${full.css.oklch}</dd>
+        <dt>CIELAB</dt><dd>L=${full.lab.L} a=${full.lab.a} b=${full.lab.b}</dd>
+        <dt>CMYK</dt><dd>${full.cmyk.c}% ${full.cmyk.m}% ${full.cmyk.y}% ${full.cmyk.k}%</dd>
+        <dt>WCAG</dt><dd>Cream ${onCream.ratio}:1 (${onCream.level}) · Ink ${onInk.ratio}:1 (${onInk.level})</dd>
+      `;
+      $('inspector').classList.add('open');
+    }
+
+    function makeTile(entry, extraRight = '') {
+      const ink = swatchInk(entry.hex);
+      const div = document.createElement('div');
+      div.className = 'tile';
+      div.style.background = entry.hex;
+      div.style.color = ink;
+      div.innerHTML = `
+        <div style="display:flex;justify-content:space-between;gap:6px;align-items:flex-start;">
+          <strong>${entry.name}</strong>
+          <small class="mono">${extraRight}</small>
+        </div>
+        <div>
+          ${entry.romanization ? `<small>${entry.romanization}</small>` : ''}
+          <small class="mono">${entry.hex}</small>
+        </div>
+      `;
+      div.addEventListener('click', () => {
+        openInspector(entry);
+        copy(entry.hex, `${entry.name} ${entry.hex}`);
+      });
+      return div;
+    }
+
+    function renderNearest() {
+      const hex = $('hexPicker').value.toUpperCase();
+      $('hexPickerVal').textContent = hex;
+      const locale = $('localeSelect').value;
+      const preset = $('presetSelect').value;
+      const matches = nearestColors(hex, { locale, preset, limit: 6 });
+      $('nearestMeta').textContent = `Target ${hex} · ${locale} (${preset})`;
+      const wrap = $('nearestGrid');
+      wrap.innerHTML = '';
+      matches.forEach((m) => wrap.appendChild(makeTile(m, `ΔE ${m.deltaE}`)));
+    }
+
+    function renderGrid() {
+      const locale = $('localeSelect').value;
+      const preset = $('presetSelect').value;
+      const q = $('searchInput').value.trim();
+      const list = q
+        ? searchColors(q, { locale, preset, limit: 200 })
+        : getColorDataset({ locale, preset });
+      $('countLabel').textContent = `Showing ${list.length} colors`;
+      const grid = $('grid');
+      grid.innerHTML = '';
+      const frag = document.createDocumentFragment();
+      list.forEach((e) => frag.appendChild(makeTile(e)));
+      grid.appendChild(frag);
+    }
+
+    $('localeSelect').addEventListener('change', () => { renderNearest(); renderGrid(); });
+    $('presetSelect').addEventListener('change', () => { renderNearest(); renderGrid(); });
+    $('searchInput').addEventListener('input', renderGrid);
+    $('hexPicker').addEventListener('input', renderNearest);
+    $('closeInspBtn').addEventListener('click', () => $('inspector').classList.remove('open'));
+    $('copyHexBtn').addEventListener('click', () => selectedEntry && copy(selectedEntry.hex));
+    $('copyOklchBtn').addEventListener('click', () => selectedEntry && copy(convertColor(selectedEntry.hex).css.oklch, 'OKLCH'));
+
+    renderNearest();
+    renderGrid();
+  </script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ColorWander Open Web Tools — Color Science Workbench</title>
+  <meta name="description" content="Zero-dependency, pure-frontend browser tools by ColorWander (朝色夕拾): OKLab photo palette extractor, CIEDE2000 traditional Chinese & Japanese color atlas, and Color Walk wheel." />
+  <style>
+    :root {
+      --cream: #F0EEE9;
+      --paper: #FAF8F5;
+      --ink: #1A1A1A;
+      --muted: #5F5B54;
+      --border: rgba(26, 26, 26, 0.12);
+      --coral: #F4B89D;
+      --slate: #5C6E8A;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans", sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px 80px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .brand img { width: 42px; height: 42px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+    .brand strong { font-size: 18px; letter-spacing: -0.02em; }
+    .brand span { display: block; font-size: 12px; color: var(--muted); }
+    .nav-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px;
+      border-radius: 999px; font-size: 13px; font-weight: 500; text-decoration: none;
+      border: 1px solid var(--border); color: var(--ink); background: var(--paper);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .pill:hover { transform: translateY(-1px); border-color: var(--ink); }
+    .pill.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .hero { margin-bottom: 40px; max-width: 680px; }
+    .hero h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.08; letter-spacing: -0.03em; margin: 0 0 14px; }
+    .hero p { font-size: 17px; color: var(--muted); margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 18px;
+      padding: 26px; display: flex; flex-direction: column; gap: 14px;
+      text-decoration: none; color: inherit; transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: rgba(26,26,26,0.28); box-shadow: 0 12px 30px rgba(26,26,26,0.07); }
+    .swatches { display: flex; gap: 6px; }
+    .swatches i { width: 22px; height: 22px; border-radius: 6px; display: block; border: 1px solid rgba(0,0,0,0.06); }
+    .card h2 { font-size: 20px; margin: 0; letter-spacing: -0.02em; }
+    .card p { font-size: 14px; color: var(--muted); margin: 0; flex: 1; }
+    .card .cta { font-size: 13px; font-weight: 600; color: var(--slate); }
+    footer {
+      margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      font-size: 13px; color: var(--muted);
+    }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://colorwander.app/">
+        <img src="../assets/icon-256.png" alt="ColorWander icon" />
+        <div>
+          <strong>ColorWander 朝色夕拾</strong>
+          <span>Open Color Science Workbench</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a class="pill" href="https://github.com/bryant24hao/colorwander">GitHub</a>
+        <a class="pill" href="https://colorwander.app/">colorwander.app</a>
+        <a class="pill primary" href="https://apps.apple.com/app/id6765602238">App Store (iOS)</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>Zero-dependency color tools, built in the open.</h1>
+      <p>
+        Three pure-frontend browser tools powered directly by <code>colorwander-colors</code> (MIT).
+        Everything runs 100% locally in your browser — no build step, no tracking, no uploads.
+      </p>
+    </section>
+
+    <main class="grid">
+      <a class="card" href="./palette-studio/index.html">
+        <div class="swatches">
+          <i style="background:#0D0806"></i><i style="background:#826F6A"></i><i style="background:#A08172"></i>
+          <i style="background:#F09C57"></i><i style="background:#C59573"></i><i style="background:#D36D42"></i>
+        </div>
+        <h2>Palette Studio · 照片取色与传统色命名</h2>
+        <p>Drop any photo to extract 6 colors using ColorWander's OKLab 3-layer or k-means engine, label every swatch via CIEDE2000 in Chinese / Japanese / English, inspect harmonies & OKLCH 50–950 scales, and export CSS, Tailwind, JSON, SVG, or PNG cards.</p>
+        <span class="cta">Open Palette Studio →</span>
+      </a>
+
+      <a class="card" href="./traditional-colors/index.html">
+        <div class="swatches">
+          <i style="background:#CCA4E3"></i><i style="background:#DC9FB4"></i><i style="background:#789262"></i>
+          <i style="background:#5C6E8A"></i><i style="background:#F4B89D"></i><i style="background:#9D2933"></i>
+        </div>
+        <h2>Traditional Color Atlas · 中日英传统色图鉴</h2>
+        <p>Browse and search 588 Chinese Traditional Colors (简体/繁體 + 拼音 + 典故), 250 Japanese Nippon Colors, and 151 English Named Colors. Pick any HEX to find nearest traditional matches via CIEDE2000 and audit WCAG contrast.</p>
+        <span class="cta">Explore 989 Named Colors →</span>
+      </a>
+
+      <a class="card" href="./color-wheel/index.html">
+        <div class="swatches">
+          <i style="background:#F38D8D"></i><i style="background:#F3C458"></i><i style="background:#76CDBA"></i>
+          <i style="background:#8BC1E1"></i><i style="background:#B598ED"></i><i style="background:#CFB6B0"></i>
+        </div>
+        <h2>Color Walk Wheel · 午后颜色转盘</h2>
+        <p>Spin the interactive Canvas wheel across 4 curated palettes (Dopamine, Morandi, Seasons, Macaron) to receive a color, HEX code, poetic line, and today's Color Walk outing prompt — with deep links and keepsake card export.</p>
+        <span class="cta">Spin the Wheel →</span>
+      </a>
+    </main>
+
+    <footer>
+      <span>Powered by <strong>colorwander-colors</strong> (MIT License) · Serve repo root with <code>npx serve .</code></span>
+      <span>Looking for 28+ iOS card layouts &amp; Live Photo export? <a href="https://apps.apple.com/app/id6765602238">Get ColorWander on iPhone &amp; iPad →</a></span>
+    </footer>
+  </div>
+</body>
+</html>

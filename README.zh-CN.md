@@ -6,9 +6,7 @@
 
 # ColorWander（朝色夕拾）
 
-**照片，即色卡。把日常散步与旅途瞬间变成值得收藏的色彩卡片。**
-
-*从你的照片中在本机自动提取配色，读取拍摄地点与时间（或匹配此刻时辰的文学句子），用 28+ 款设计布局生成色卡、票根、明信片、日历、拍立得、国风色卡与实况动态卡片。*
+**照片，即色卡。iPhone / iPad 独立色彩卡片 App — 同时开源我们的零依赖感知色彩科学库、989 色中日英传统色数据集、CLI 与 3 款纯前端网页工具。**
 
 <p>
   <a href="./README.md">English</a> · <strong>简体中文</strong>
@@ -27,11 +25,14 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/App%20Store-4.9%E2%98%85%20(435%20%E6%9D%A1%E8%AF%84%E5%88%86)-F0EEE9?style=flat-square&labelColor=1A1A1A&color=F4B89D" alt="App Store 评分 4.9" />
+  <a href="https://github.com/bryant24hao/colorwander/actions/workflows/ci.yml">
+    <img src="https://github.com/bryant24hao/colorwander/actions/workflows/ci.yml/badge.svg" alt="CI Status" />
+  </a>
+  <img src="https://img.shields.io/badge/%E4%BE%9D%E8%B5%96-0%20%E4%BE%9D%E8%B5%96-2E7D32?style=flat-square" alt="零依赖" />
+  <img src="https://img.shields.io/badge/%E4%BC%A0%E7%BB%9F%E8%89%B2%E5%BA%93-588%20%E4%B8%AD%E5%9B%BD%E8%89%B2%20%7C%20250%20%E6%97%A5%E6%9C%AC%E8%89%B2%20%7C%20151%20%E8%8B%B1%E6%96%87%E8%89%B2-5C6E8A?style=flat-square" alt="989 中日英色库" />
+  <img src="https://img.shields.io/badge/App%20Store-4.9%E2%98%85%20(435%20%E6%9D%A1%E8%AF%84%E5%88%86)-F4B89D?style=flat-square&labelColor=1A1A1A" alt="App Store 评分 4.9" />
   <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E9%87%8F-30%2C000%2B-1A1A1A?style=flat-square&color=5C6E8A" alt="超过 30,000 次下载" />
-  <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E8%AE%BE%E5%A4%87-iPhone%20%26%20iPad%20(iOS%2016%2B)-1A1A1A?style=flat-square" alt="支持 iPhone 和 iPad" />
-  <img src="https://img.shields.io/badge/%E5%BD%93%E5%89%8D%E7%89%88%E6%9C%AC-v1.6.2-1A1A1A?style=flat-square" alt="最新版本 v1.6.2" />
-  <img src="https://img.shields.io/badge/%E9%9A%90%E7%A7%81-100%25%20%E6%9C%AC%E6%9C%BA%E5%A4%84%E7%90%86-1A1A1A?style=flat-square&color=2E7D32" alt="照片完全在本机处理" />
+  <img src="https://img.shields.io/badge/License-MIT-1A1A1A?style=flat-square" alt="MIT 开源协议" />
 </p>
 
 <br />
@@ -44,13 +45,103 @@
 
 ---
 
-> **官方说明与实体消歧：** 本仓库是独立 iPhone / iPad 照片色卡 App **ColorWander（朝色夕拾）** 的官方 GitHub 主页（官网：[colorwander.app](https://colorwander.app/zh/)，App Store：[`id6765602238`](https://apps.apple.com/app/id6765602238)），由独立开发者 [陈正豪（Bryant）](https://github.com/bryant24hao) 独立设计与开发。本仓库用于集中提供产品文档、完整更新日志、媒体品牌素材、开放配色数据集以及公开问题反馈 / 布局许愿通道。
+> **官方说明与实体消歧：** 本仓库是独立 iPhone / iPad 照片色卡 App **ColorWander（朝色夕拾）** 的官方 GitHub 主页（官网：[colorwander.app/zh/](https://colorwander.app/zh/)，App Store：[`id6765602238`](https://apps.apple.com/app/id6765602238)），由独立开发者 [陈正豪（Bryant）](https://github.com/bryant24hao) 打造。除产品文档、完整更新日志与公开反馈/许愿通道外，本仓库以 MIT 协议开源了 ColorWander 生产级**感知色彩科学引擎**、**中日英传统色数据集**、**CLI 命令行工具**以及 **3 款零构建纯前端网页工具**。
 >
 > *说明：ColorWander（朝色夕拾）与同名开源生成艺术项目（`color-wander`）或海外颜料/涂色品牌无任何关联。*
 
 ---
 
-## 产品预览
+## 开源色彩科学工具箱（`colorwander-colors`）
+
+直接提炼自 ColorWander iOS 线上版本（30,000+ 下载验证）的核心色彩算法，以**零依赖 ES Modules** + 完整 **TypeScript 类型声明**（`types/index.d.ts`）开源，可在 **Node.js、浏览器、Deno、Bun 与 Edge** 环境开箱即用。
+
+### 核心能力一览
+
+| 模块 | 解决什么痛点 / 差异化亮点 |
+|---|---|
+| **CIEDE2000 感知传统色命名引擎** (`src/naming.js`) | 完整实现 Sharma (2005) **CIEDE2000** + **低饱和中性色门控**（杜绝灰褐色被误判成「竹青」、蓝灰被归到紫色）+ **整组色板按置信度去重**（6 色色卡绝不重复出两个「驼色」）+ **三轴 Lab 自然语言兜底**（支持 `zh-Hans` 简中、`zh-Hant` 繁中、`ja` 日文、`en` 英文）。 |
+| **OKLab 三层照片主色提取器** (`src/extract.js`) | 不只是普通 RGB k-means：HSV 鲜艳度分桶 → OKLab 感知空间分层挑选（`dominant` 主色 / `accent` 点缀色 / `neutral` 倾向中性灰 / `shade` 补位色），融合伊顿色相+纯度对比、阿尔伯斯相邻明度隔离，以及单色调照片的**明度空档合成器**（确保纯色照片也能生成 6 个有层次的配色）。同时内置加权感知 `kmeans`。 |
+| **989 色中日英传统色数据集** (`data/`) | **588 个中国传统色**（简体 + 校对繁体 + 拼音 + 传统典故描述）、**250 个日本传统色（Nippon Colors）**（汉字 + 罗马音 + CMYK）、**151 个英文色名**、**48 色 × 12 语言 Color Walk 转盘色库**、**13 组实拍照片配色**——预计算 HEX / RGB / HSL / CIELAB / OKLCH / CMYK，并提供开箱即用的 **CSS Variables、Tailwind、CSV** 导出！ |
+| **色彩空间、WCAG 与 OKLCH 色阶** (`src/spaces.js`, `src/distance.js`, `src/harmony.js`) | 全套 `sRGB` / `HEX` / `HSL` / `HSB` / `CIELAB` / `OKLab` / `OKLCH`（带二分法色度色域裁剪）/ `CMYK` 转换；WCAG 2.1 对比度审计与白字优先标签墨色算法（自动规避黄底白字反模式）；6 种经典配色方案；Tailwind 风格 **OKLCH 50–950 感知色阶**；一键导出 **JSON / CSS / Tailwind / SCSS / SVG**。 |
+| **零依赖命令行工具** (`bin/colorwander-colors.mjs`) | 支持终端 24 位真彩色色块预览：`name` / `palette` / `nearest` / `search` / `harmony` / `scale` / `contrast` / `convert` / `export`（全部支持 `--json`）。 |
+| **3 款零构建纯前端网页工具** (`tools/`) | 原生 HTML/CSS/ESM 实现的 **Palette Studio**（照片取色 + 传统色命名 + 导出色卡）、**Traditional Color Atlas**（989 色图鉴与 CIEDE2000 检索）、**午后颜色转盘**（12 语言 Canvas 转盘）。 |
+
+### 代码快速上手（JS / TS）
+
+```js
+import {
+  nameColor,
+  namePalette,
+  nearestColors,
+  generateTonalScale,
+  wcagAudit,
+  exportPalette,
+} from './src/index.js';
+
+// 1. CIEDE2000 感知匹配中国传统色（带低饱和防误判门控）
+nameColor('#826F6A', { locale: 'zh-Hans' });
+// → { input: '#826F6A', name: '灰褐', romanization: 'huī hè', deltaE: 9.35, isFallback: false }
+
+nameColor('#5C6E8A', { locale: 'zh-Hant' });
+// → { input: '#5C6E8A', name: '藏藍', romanization: 'cáng lán', deltaE: 8.57, isFallback: false }
+
+// 2. 整组色板命名与置信度去重（绝不出现重复色名）
+namePalette(['#0D0806', '#826F6A', '#A08172', '#F09C57', '#C59573', '#D36D42'], {
+  locale: 'zh-Hans',
+});
+// → 漆黑 · 灰褐 · 驼色 · 黄丹 · 黄栌 · 妃红
+
+// 3. 在 250 色日本传统色全集中查找最接近色
+nearestColors('#DC9FB4', { locale: 'ja', preset: 'extended', limit: 3 });
+// → [{ name: '撫子', romanization: 'nadeshiko', hex: '#DC9FB4', deltaE: 0 }, ...]
+
+// 4. 生成 OKLCH 50–950 色阶、WCAG 对比度审计与 CSS 导出
+const scale = generateTonalScale('#5C6E8A');
+const audit = wcagAudit('#1A1A1A', '#F0EEE9'); // { ratio: 15.01, level: 'AAA', ... }
+const css = exportPalette(['#F0EEE9', '#1A1A1A', '#F4B89D', '#5C6E8A'], { format: 'css', prefix: 'cw' });
+```
+
+### CLI 命令行示例
+
+```bash
+node bin/colorwander-colors.mjs name "#5C6E8A" --locale zh-Hans
+node bin/colorwander-colors.mjs palette "#0D0806,#826F6A,#A08172,#F09C57,#C59573,#D36D42" --locale ja
+node bin/colorwander-colors.mjs nearest "#F4B89D" --locale zh-Hans --limit 5
+node bin/colorwander-colors.mjs search "天青" --locale zh-Hans
+node bin/colorwander-colors.mjs scale "#5C6E8A"
+node bin/colorwander-colors.mjs contrast "#1A1A1A" "#F0EEE9"
+node bin/colorwander-colors.mjs export "#F0EEE9,#1A1A1A,#F4B89D,#5C6E8A" --format tailwind
+```
+
+### 本地直接运行 3 款纯前端交互工具（无需打包、零安装）
+
+```bash
+npx serve .
+# 浏览器打开 http://localhost:3000/tools/
+```
+
+- **Palette Studio（照片取色与传统色命名）**：[`tools/palette-studio/index.html`](./tools/palette-studio/index.html)
+- **Traditional Color Atlas（989 色中日英传统色图鉴）**：[`tools/traditional-colors/index.html`](./tools/traditional-colors/index.html)
+- **午后颜色转盘（Color Walk Wheel）**：[`tools/color-wheel/index.html`](./tools/color-wheel/index.html)
+
+### 开箱即用的数据集与多格式导出（`data/`）
+
+- **JSON 原始数据**：[`colors-zh.json`](./data/colors-zh.json)（588 色）· [`colors-ja.json`](./data/colors-ja.json)（250 色）· [`colors-en.json`](./data/colors-en.json)（151 色）· [`curated/`](./data/curated/)（App 精选集）· [`color-wheel.json`](./data/color-wheel.json)（48 色 × 12 语言）· [`palettes.json`](./data/palettes.json)
+- **CSS 变量**：[`colors-zh.css`](./data/exports/colors-zh.css) · [`colors-ja.css`](./data/exports/colors-ja.css) · [`colors-en.css`](./data/exports/colors-en.css)
+- **Tailwind 主题配置**：[`tailwind-colors.json`](./data/exports/tailwind-colors.json)
+- **CSV（Figma / Notion / Excel / Python）**：[`colors-zh.csv`](./data/exports/colors-zh.csv) · [`colors-ja.csv`](./data/exports/colors-ja.csv) · [`colors-en.csv`](./data/exports/colors-en.csv)
+
+运行单元测试（Node 18+，零依赖）：
+
+```bash
+npm test
+```
+
+---
+
+## ColorWander（朝色夕拾）iPhone & iPad App
+
+如果你想在手机和 iPad 上直接体验完整的照片色卡创作，欢迎在 [App Store 免费下载 ColorWander（朝色夕拾）](https://apps.apple.com/app/id6765602238)——免登录、无广告、照片 100% 本机处理：
 
 <table>
   <tr>
@@ -62,83 +153,33 @@
   </tr>
 </table>
 
----
-
-## 核心特性
-
-一张照片本来就知道自己的颜色、地点和时辰。ColorWander 不试图用厚重滤镜改变你的照片，而是帮你看见照片本身的美：
-
-- **本机自动提取六色配色** — 选一张照片即刻提取主色调，支持吸管自定义修改每个色块，搭配纯色、80+ 渐变预设（支持任意角度）或底图模糊背景，以及真实胶片扫描颗粒质感。
-- **28+ 款精心打磨的布局** — 覆盖**色块与渐变、杂志海报、横竖排文字壁纸、双面明信片、票根、小票、旅行吊牌、邮票、拍立得、35mm 胶卷、日历、玻璃色卡、国风传统色卡、拼豆**等；并在 **v1.6.x** 带来全新玩法：**单字句号（One word，支持人像后置文字与 3D/残影/故障等特效）、留白边框、剪影/网点/错版套印、飞机舷窗、撕邮票**。→ [查看全部布局图鉴](./docs/layouts.md)
-- **拍摄地名时间 & 文学模式** — 自动读取照片 EXIF 拍摄地与时间（无 GPS 时启用设备端画面场景描述），也可一键切换**文学模式**，从 **4,200+ 条精选公版中英文及日文文学语料**中匹配贴合拍摄时辰的一句话（原创短句全语言免费）。
-- **39 款精选字体** — 包含霞鹜文楷（LXGW WenKai）、思源宋体、得意黑（Smiley Sans）、昭源环方等手写、毛笔、衬线、无衬线与打字机字体，完整覆盖简繁中日韩、越南语与泰语字符。
-- **实况照片、透明背景与 4K 无损导出** — 免费导出 **2K JPEG** 与保留原声的 **Live Photo 实况照片卡片**；票根、小票、旅行吊牌及主体贴纸支持**免费透明 PNG 导出**；Pro 支持 **4K JPEG 与最高 6144 px 无损 PNG**。
-- **可再编辑作品库** — 保存过的每一张卡片都保留完整参数，随时二次编辑，支持按**颜色、地点、拍摄时间或布局**重新检索。
-- **iPhone 与原生 iPad 体验** — iPad 原生横屏双栏编辑器，支持拖放导入导出、分屏浏览（Split View）与台前调度（Stage Manager），并适配 iPhone Duo。
-- **隐私优先，免登录、无广告** — 无需注册账号，照片 100% 在本机处理，离线也能照常使用。
-- **支持 12 种语言** — 简体中文、繁體中文、English、日本語、한국어、Deutsch、Français、Español、Português (Brasil)、Tiếng Việt、ไทย、Türkçe。
+- **28+ 款精心打磨的布局**：色块与渐变、杂志海报、横竖排文字壁纸、双面明信片、票根、小票、旅行吊牌、邮票、拍立得、35mm 胶卷、日历、玻璃色卡、国风传统色卡、拼豆；并在 **v1.6.x** 新增**单字句号（人像后置文字 + 3D/残影/故障特效）、留白边框、剪影/网点/错版套印、飞机舷窗、撕邮票**。→ [完整布局图鉴](./docs/layouts.md)
+- **拍摄地名时间 & 文学模式**：自动读取照片 EXIF 地点与时间，也可一键切换 **4,200+ 条精选公版文学语料**匹配拍摄时辰。
+- **39 款精选字体**：覆盖霞鹜文楷、思源宋体、得意黑、昭源环方等简繁中日韩及东南亚语种字形。
+- **实况照片、透明背景与 4K 无损导出**：2K JPEG、保留原声的 Live Photo 卡片及票根/小票/旅行吊牌/主体贴纸透明 PNG 免费导出；Pro 解锁 4K 与最高 6144 px 无损 PNG（支持一次买断永久版）。
+- **原生 iPad 体验 & 12 种语言**：支持横屏双栏编辑、拖放、分屏浏览、台前调度与离线使用。
 
 ---
 
-## 5 款免费在线配色网页工具
+## 官网在线免费工具（`colorwander.app`）
 
-无需下载 App，打开浏览器即可免费使用——所有计算都在本地浏览器完成，照片绝不上传服务器：
-
-| 工具 | 功能简介 | 在线体验 |
+| 工具 | 功能简介 | 在线地址 |
 |---|---|---|
-| **照片取色** | 上传一张照片，几秒内提取主色调与 HEX 色值。 | [立即使用 →](https://colorwander.app/zh/tools/palette-from-photo) |
-| **照片转毛线配色** | 提取照片颜色并匹配真实毛线色号（Cascade 220、DROPS、Rauma 等），预览 Fair Isle 小样并下载配色卡。 | [立即使用 →](https://colorwander.app/zh/tools/photo-to-yarn-palette/) |
-| **在线色卡制作** | 在浏览器中一键生成带渐变色带、五个色块与文字的简洁色卡并免费下载。 | [立即使用 →](https://colorwander.app/zh/tools/color-card-maker) |
-| **配色方案生成器** | 输入任意颜色，生成互补色、邻近色、三角配色、分裂互补、四角配色与单色系方案。 | [立即使用 →](https://colorwander.app/zh/tools/color-harmony) |
-| **午后颜色转盘** | 随机抽取今天 Color Walk 的主题颜色、色值、短句与出门寻找颜色的小任务。 | [立即使用 →](https://colorwander.app/zh/tools/color-wheel) |
+| **照片取色** | 上传照片，几秒提取主色调与 HEX 色值 | [colorwander.app/zh/tools/palette-from-photo](https://colorwander.app/zh/tools/palette-from-photo) |
+| **照片转毛线配色** | 提取颜色并匹配真实毛线色号（Cascade 220、DROPS、Rauma） | [colorwander.app/zh/tools/photo-to-yarn-palette/](https://colorwander.app/zh/tools/photo-to-yarn-palette/) |
+| **在线色卡制作** | 在浏览器中一键生成带渐变色带与文字的简洁色卡 | [colorwander.app/zh/tools/color-card-maker](https://colorwander.app/zh/tools/color-card-maker) |
+| **配色方案生成器** | 一键生成互补、邻近、三角、分裂互补、四角与单色系方案 | [colorwander.app/zh/tools/color-harmony](https://colorwander.app/zh/tools/color-harmony) |
+| **午后颜色转盘** | 随机抽取今天 Color Walk 的主题色与出门任务 | [colorwander.app/zh/tools/color-wheel](https://colorwander.app/zh/tools/color-wheel) |
 
 ---
 
-## 本仓库目录导航与开放资源
+## 文档、反馈与官方链接
 
-| 路径 | 内容说明 |
-|---|---|
-| [`docs/layouts.md`](./docs/layouts.md) | 28+ 款布局完整中英对照图鉴与官网预览链接 |
-| [`docs/web-tools.md`](./docs/web-tools.md) | 5 款免费浏览器配色工具介绍 |
-| [`docs/faq.md`](./docs/faq.md) | 中英双语常见问题（免费/永久版、隐私、离线、透明背景导出等） |
-| [`docs/brand-kit.md`](./docs/brand-kit.md) | 媒体报道与创作者品牌素材规范（命名规范、品牌色、图标与封面） |
-| [`CHANGELOG.md`](./CHANGELOG.md) | 从 `v1.0` 到 `v1.6.2` 的完整版本更新记录 |
-| [`data/`](./data/README.md) | MIT 协议开放配色数据集（首批包含 [`palettes.json`](./data/palettes.json) 13 组实拍照片配色） |
-| [`tools/`](./tools/README.md) | 预留用于后续陆续开源的轻量网页配色小工具 |
-
----
-
-## 免费与 Pro 方案
-
-无需登录、无广告，**每一款 Pro 布局都可以先用自己的照片免费预览**，满意再解锁：
-
-- **永久免费：**「色块在上」「杂志海报」两款布局、本机取色、全部 39 款字体与色彩调节、2K JPEG 导出、实况照片导出、作品库、票根/小票/旅行吊牌透明导出，另有多款布局限时免费。
-- **ColorWander Pro（月付 / 年付含 7 天免费试用 / 一次性买断永久版）：** 解锁全部布局、文学模式导出、4K JPEG 与最高 6144 px 无损 PNG、自定义或关闭水印。**永久版一次买断，包含后续更新新增的布局、滤镜与核心编辑功能。**
-
----
-
-## 问题反馈 & 向开发者许愿
-
-ColorWander 由独立开发者 [陈正豪（Bryant）](https://github.com/bryant24hao) 持续维护。如果你想要某个新布局、发现 Bug，或者希望我们开源某份配色数据/工具，欢迎直接提交 Issue：
-
-- [提交 Bug / 问题反馈](https://github.com/bryant24hao/colorwander/issues/new?template=bug_report.md)
-- [向开发者许愿新布局](https://github.com/bryant24hao/colorwander/issues/new?template=layout_wish.md)
-- [功能建议 / 开放数据集建议](https://github.com/bryant24hao/colorwander/issues/new?template=feature_request.md)
-- 联系邮箱：**bryant@colorwander.app**
-
----
-
-## 官方链接
-
-- **官方网站：** [colorwander.app/zh/](https://colorwander.app/zh/)（[使用手册](https://colorwander.app/zh/docs/) · [更新记录](https://colorwander.app/zh/changelog) · [博客](https://colorwander.app/zh/blog/) · [隐私政策](https://colorwander.app/zh/privacy) · [品牌素材](https://colorwander.app/zh/brand)）
-- **App Store 下载：** [apps.apple.com/app/id6765602238](https://apps.apple.com/app/id6765602238)
-- **小红书：** [朝色夕拾 ColorWander](https://www.xiaohongshu.com/user/profile/5eb18e9b0000000001004cea)
-- **抖音：** [朝色夕拾 ColorWander](https://www.douyin.com/user/MS4wLjABAAAAySuys0NeOHWAfIcQQsaX4DbqtGOugfCOQAOpGanSzHouVj8Y9Mwunr3zIHpz8k-f)
-- **Instagram：** [@colorwander.app](https://www.instagram.com/colorwander.app/)
-- **Threads：** [@colorwander.app](https://www.threads.com/@colorwander.app)
-- **X (Twitter)：** [@bryantChenzh](https://x.com/bryantChenzh)
+- **仓库文档**：[布局图鉴](./docs/layouts.md) · [网页工具](./docs/web-tools.md) · [常见问题](./docs/faq.md) · [品牌素材](./docs/brand-kit.md) · [更新记录 (v1.0–v1.6.2)](./CHANGELOG.md) · [数据集说明](./data/README.md) · [第三方开源致谢](./THIRD_PARTY_NOTICES.md)
+- **问题反馈与许愿**：[提交 Bug](https://github.com/bryant24hao/colorwander/issues/new?template=bug_report.md) · [向开发者许愿新布局](https://github.com/bryant24hao/colorwander/issues/new?template=layout_wish.md) · [功能 / 数据集建议](https://github.com/bryant24hao/colorwander/issues/new?template=feature_request.md) · **bryant@colorwander.app**
+- **官方入口**：[中文官网](https://colorwander.app/zh/) · [App Store](https://apps.apple.com/app/id6765602238) · [小红书](https://www.xiaohongshu.com/user/profile/5eb18e9b0000000001004cea) · [抖音](https://www.douyin.com/user/MS4wLjABAAAAySuys0NeOHWAfIcQQsaX4DbqtGOugfCOQAOpGanSzHouVj8Y9Mwunr3zIHpz8k-f) · [Instagram](https://www.instagram.com/colorwander.app/) · [Threads](https://www.threads.com/@colorwander.app) · [X](https://x.com/bryantChenzh)
 
 <div align="center">
   <br />
-  <sub>Made with ♥︎ by <a href="https://github.com/bryant24hao">陈正豪 (Bryant)</a> · 如果喜欢 ColorWander，欢迎点一颗 ⭐ Star 支持！</sub>
+  <sub>Made with ♥︎ by <a href="https://github.com/bryant24hao">陈正豪 (Bryant)</a> · 如果 ColorWander 或这套开源色彩工具对你有帮助，欢迎点一颗 ⭐ Star！</sub>
 </div>

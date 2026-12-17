@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Color Walk Wheel · 午后颜色转盘 — ColorWander</title>
+  <style>
+    :root {
+      --cream: #F0EEE9;
+      --paper: #FAF8F5;
+      --ink: #1A1A1A;
+      --muted: #66615A;
+      --border: rgba(26, 26, 26, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 72px; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    header a { color: inherit; text-decoration: none; }
+    .back { font-size: 13px; color: var(--muted); }
+    h1 { font-size: clamp(24px, 4vw, 34px); margin: 4px 0; letter-spacing: -0.025em; }
+    .sub { margin: 0; font-size: 14px; color: var(--muted); }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 20px; }
+    .pill {
+      font: inherit; font-size: 13px; padding: 8px 14px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--paper); color: var(--ink); cursor: pointer;
+    }
+    .pill.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .stage { display: grid; grid-template-columns: 380px 1fr; gap: 28px; align-items: center; }
+    @media (max-width: 820px) { .stage { grid-template-columns: 1fr; } }
+    .wheel-wrap { position: relative; width: 340px; max-width: 100%; margin: 0 auto; }
+    .pointer {
+      position: absolute; top: -8px; left: 50%; transform: translateX(-50%);
+      width: 0; height: 0; border-left: 11px solid transparent; border-right: 11px solid transparent;
+      border-top: 20px solid var(--ink); z-index: 3; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+    }
+    #wheelCanvas { width: 100%; height: auto; display: block; border-radius: 50%; box-shadow: 0 14px 36px rgba(26,26,26,0.12); cursor: pointer; }
+    .spin-center {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      width: 78px; height: 78px; border-radius: 50%; border: 3px solid var(--paper);
+      background: var(--ink); color: #fff; font-weight: 600; font-size: 14px; cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    }
+    .spin-center:disabled { opacity: 0.7; cursor: wait; }
+    .result-card {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 20px;
+      padding: 26px; display: flex; flex-direction: column; gap: 16px;
+    }
+    .swatch-hero {
+      border-radius: 14px; padding: 24px 20px; min-height: 150px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      transition: background 0.25s ease;
+    }
+    .swatch-hero h2 { margin: 0; font-size: 28px; letter-spacing: -0.02em; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .task-box { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+    .task-box small { display: block; text-transform: uppercase; letter-spacing: 0.06em; font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .actions button {
+      font: inherit; font-size: 13px; padding: 10px 16px; border-radius: 10px;
+      border: 1px solid var(--border); background: #fff; color: var(--ink); cursor: pointer;
+    }
+    .actions button.primary { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 500; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <a class="back" href="../index.html">← All Open Web Tools</a>
+        <h1>Color Walk Wheel · 午后颜色转盘</h1>
+        <p class="sub">Spin to pick today's Color Walk color — 4 curated palettes × 12 languages, pure Canvas, zero dependencies.</p>
+      </div>
+      <select id="langSelect" class="pill" aria-label="Language">
+        <option value="en" selected>English</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+      </select>
+    </header>
+
+    <div class="controls" id="paletteBar"></div>
+
+    <div class="stage">
+      <div class="wheel-wrap">
+        <div class="pointer"></div>
+        <canvas id="wheelCanvas" width="680" height="680"></canvas>
+        <button id="spinBtn" class="spin-center">Spin</button>
+      </div>
+
+      <section class="result-card">
+        <div id="swatchHero" class="swatch-hero">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span id="tradBadge" style="font-size:12px;opacity:.85;"></span>
+            <span id="hexText" class="mono" style="font-size:14px;"></span>
+          </div>
+          <div>
+            <h2 id="colorName">Spin the wheel</h2>
+            <p id="colorCaption" style="margin:6px 0 0;font-size:14px;opacity:.9;"></p>
+          </div>
+        </div>
+
+        <div class="task-box">
+          <small id="taskLabel">Today's colorwalk</small>
+          <div id="taskText" style="font-size:15px;"></div>
+        </div>
+
+        <div class="actions">
+          <button id="spinBtn2" class="primary">Spin again</button>
+          <button id="copyHexBtn">Copy HEX</button>
+          <button id="downloadCardBtn">Download Keepsake PNG</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script type="module">
+    import { nameColor, swatchInk } from '../../src/index.js';
+
+    const wheelData = await fetch('../../data/color-wheel.json').then((r) => r.json());
+    const canvas = document.getElementById('wheelCanvas');
+    const ctx = canvas.getContext('2d');
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    let lang = 'en';
+    let pi = 0;
+    let ci = 0;
+    let angle = 0;
+    let spinning = false;
+
+    function currentPalette() { return wheelData.palettes[pi]; }
+    function currentCopy() { return wheelData.copy[lang] || wheelData.copy.en; }
+
+    function drawWheel() {
+      const cols = currentPalette().colors;
+      const n = cols.length;
+      const cx = canvas.width / 2;
+      const cy = canvas.height / 2;
+      const r = cx - 8;
+      const step = (Math.PI * 2) / n;
+
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (let i = 0; i < n; i += 1) {
+        const a0 = angle + i * step - Math.PI / 2;
+        const a1 = a0 + step;
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.arc(cx, cy, r, a0, a1);
+        ctx.closePath();
+        ctx.fillStyle = cols[i];
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(255,255,255,0.65)';
+        ctx.lineWidth = 3;
+        ctx.stroke();
+      }
+    }
+
+    function renderResult() {
+      const pal = currentPalette();
+      const copy = currentCopy();
+      const hex = pal.colors[ci].toUpperCase();
+      const meta = copy.palettes[pal.id].colors[ci];
+      const ink = swatchInk(hex);
+      const named = nameColor(hex, {
+        locale: lang === 'zh-Hans' || lang === 'zh-Hant' || lang === 'ja' ? lang : 'en',
+        preset: 'extended',
+      });
+
+      const hero = document.getElementById('swatchHero');
+      hero.style.background = hex;
+      hero.style.color = ink;
+      document.getElementById('colorName').textContent = meta.name;
+      document.getElementById('colorCaption').textContent = meta.caption;
+      document.getElementById('hexText').textContent = hex;
+      document.getElementById('tradBadge').textContent = `≈ ${named.name} (ΔE ${named.deltaE ?? '—'})`;
+      document.getElementById('taskLabel').textContent = copy.ui.taskLabel;
+      document.getElementById('taskText').textContent = meta.task;
+      document.getElementById('spinBtn').textContent = copy.ui.spin;
+      document.getElementById('spinBtn2').textContent = copy.ui.again;
+      document.getElementById('copyHexBtn').textContent = copy.ui.copy;
+    }
+
+    function renderPaletteBar() {
+      const bar = document.getElementById('paletteBar');
+      const copy = currentCopy();
+      bar.innerHTML = '';
+      wheelData.palettes.forEach((p, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'pill' + (idx === pi ? ' active' : '');
+        btn.textContent = copy.palettes[p.id].name;
+        btn.addEventListener('click', () => {
+          if (spinning) return;
+          pi = idx;
+          ci = ci % currentPalette().colors.length;
+          renderPaletteBar();
+          drawWheel();
+          renderResult();
+        });
+        bar.appendChild(btn);
+      });
+    }
+
+    function spin() {
+      if (spinning) return;
+      const n = currentPalette().colors.length;
+      let next = Math.floor(Math.random() * n);
+      if (next === ci) next = (next + 1) % n;
+      const step = (Math.PI * 2) / n;
+      const targetAngle = (Math.PI * 2) - (next + 0.5) * step;
+
+      if (reduced.matches) {
+        ci = next;
+        angle = targetAngle;
+        drawWheel();
+        renderResult();
+        return;
+      }
+
+      spinning = true;
+      document.getElementById('spinBtn').disabled = true;
+      const startAngle = angle;
+      const spins = 5 * Math.PI * 2;
+      const delta = spins + (((targetAngle - startAngle) % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2);
+      const t0 = performance.now();
+      const dur = 2600;
+
+      function tick(now) {
+        const t = Math.min(1, (now - t0) / dur);
+        const ease = 1 - Math.pow(1 - t, 3.6);
+        angle = startAngle + delta * ease;
+        drawWheel();
+        if (t < 1) {
+          requestAnimationFrame(tick);
+        } else {
+          ci = next;
+          spinning = false;
+          document.getElementById('spinBtn').disabled = false;
+          renderResult();
+        }
+      }
+      requestAnimationFrame(tick);
+    }
+
+    function downloadKeepsake() {
+      const pal = currentPalette();
+      const copy = currentCopy();
+      const hex = pal.colors[ci].toUpperCase();
+      const meta = copy.palettes[pal.id].colors[ci];
+      const ink = swatchInk(hex);
+
+      const c = document.createElement('canvas');
+      c.width = 1080;
+      c.height = 1350;
+      const g = c.getContext('2d');
+      g.fillStyle = '#F0EEE9';
+      g.fillRect(0, 0, c.width, c.height);
+
+      g.fillStyle = hex;
+      g.fillRect(80, 80, 920, 760);
+
+      g.fillStyle = ink;
+      g.font = '600 64px -apple-system, "PingFang SC", sans-serif';
+      g.fillText(meta.name, 130, 720);
+      g.font = '32px ui-monospace, Menlo, monospace';
+      g.fillText(hex, 130, 780);
+
+      g.fillStyle = '#1A1A1A';
+      g.font = '500 34px -apple-system, "PingFang SC", sans-serif';
+      g.fillText(meta.caption, 80, 950);
+      g.fillStyle = '#66615A';
+      g.font = '28px -apple-system, "PingFang SC", sans-serif';
+      g.fillText(meta.task, 80, 1020);
+      g.font = '24px ui-monospace, Menlo, monospace';
+      g.fillText('ColorWander · colorwander.app/tools/color-wheel', 80, 1250);
+
+      const a = document.createElement('a');
+      a.download = `colorwander-walk-${hex.slice(1)}.png`;
+      a.href = c.toDataURL('image/png');
+      a.click();
+    }
+
+    // Parse optional deep-link ?p=morandi&c=3
+    const qs = new URLSearchParams(window.location.search);
+    const pParam = qs.get('p');
+    if (pParam) {
+      const found = wheelData.palettes.findIndex((p) => p.id === pParam.toLowerCase());
+      if (found >= 0) pi = found;
+    }
+    const cParam = qs.get('c');
+    if (cParam && /^\d+$/.test(cParam)) {
+      ci = Number(cParam) % currentPalette().colors.length;
+    }
+
+    document.getElementById('langSelect').addEventListener('change', (e) => {
+      lang = e.target.value;
+      renderPaletteBar();
+      renderResult();
+    });
+    document.getElementById('spinBtn').addEventListener('click', spin);
+    document.getElementById('spinBtn2').addEventListener('click', spin);
+    canvas.addEventListener('click', spin);
+    document.getElementById('copyHexBtn').addEventListener('click', async () => {
+      const hex = currentPalette().colors[ci].toUpperCase();
+      try {
+        await navigator.clipboard.writeText(hex);
+        const btn = document.getElementById('copyHexBtn');
+        btn.textContent = currentCopy().ui.copied;
+        setTimeout(() => { btn.textContent = currentCopy().ui.copy; }, 1200);
+      } catch {}
+    });
+    document.getElementById('downloadCardBtn').addEventListener('click', downloadKeepsake);
+
+    renderPaletteBar();
+    drawWheel();
+    renderResult();
+  </script>
+</body>
+</html>

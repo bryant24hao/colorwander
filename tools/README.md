@@ -1,21 +1,31 @@
-# Open Color Web Tools
+# Pure-Frontend Open Web Tools (Zero Build · Zero Dependencies)
 
-This directory is reserved for standalone, open-source browser utilities released by **ColorWander (朝色夕拾)**.
+Three standalone, browser-native color tools powered directly by [`src/`](../src/index.js) and [`data/`](../data/). No bundler, no frameworks, no tracking, and photos never leave your device.
 
-## Live Free Web Tools on colorwander.app
+## Included Open-Source Tools
 
-All five ColorWander browser tools run **100% locally in your browser** — no sign-up, no watermarks, and your photos are never uploaded to a server:
-
-| Tool | What it does | Live URL |
+| Tool | Source | What it does |
 |---|---|---|
-| **Color Palette from Photo** | Upload a photo and extract its dominant color palette with HEX codes in seconds | [colorwander.app/tools/palette-from-photo](https://colorwander.app/tools/palette-from-photo) |
-| **Photo to Yarn Palette** | Extract colors from a photo, match real yarn shades (Cascade 220, DROPS, Rauma, etc.), preview a Fair Isle swatch, and download a palette card | [colorwander.app/tools/photo-to-yarn-palette/](https://colorwander.app/tools/photo-to-yarn-palette/) |
-| **Color Card Maker** | Build a clean color card online with a gradient band, five swatches, and your caption | [colorwander.app/tools/color-card-maker](https://colorwander.app/tools/color-card-maker) |
-| **Color Harmony Generator** | Generate complementary, analogous, triadic, split-complementary, tetradic, and monochrome harmonies with HEX codes | [colorwander.app/tools/color-harmony](https://colorwander.app/tools/color-harmony) |
-| **Color Wheel Spinner** | Spin a random color wheel for today's Color Walk — lands on a color name, HEX code, short caption, and a small outing prompt | [colorwander.app/tools/color-wheel](https://colorwander.app/tools/color-wheel) |
+| **Open Web Workbench** | [`tools/index.html`](./index.html) | Landing launcher for all 3 browser tools |
+| **Palette Studio** | [`tools/palette-studio/index.html`](./palette-studio/index.html) | Drop any photo → extract 4–8 colors (OKLab 3-layer or k-means) → CIEDE2000 naming in 简体中文 / 繁體中文 / 日本語 / English → harmonies & OKLCH 50–950 scale → export CSS / Tailwind / SCSS / JSON / SVG / PNG card |
+| **Traditional Color Atlas** | [`tools/traditional-colors/index.html`](./traditional-colors/index.html) | Browse & search 588 Chinese + 250 Japanese + 151 English colors, live CIEDE2000 HEX matcher, WCAG AA/AAA audit, OKLCH/Lab/CMYK inspector |
+| **Color Walk Wheel (午后颜色转盘)** | [`tools/color-wheel/index.html`](./color-wheel/index.html) | Interactive Canvas color wheel with 4 palettes (Dopamine, Morandi, Seasons, Macaron), multi-language support, deep-link URLs, and downloadable PNG keepsake card |
 
-Full descriptions & Chinese links are in [`docs/web-tools.md`](../docs/web-tools.md).
+## Run Locally (Zero Install)
 
-## Roadmap
+Serve the repository root with any static HTTP server (needed for native ES Module imports):
 
-Selected lightweight color utilities and browser scripts from the ColorWander web toolbox will be open-sourced directly in this directory over time. Star or watch this repository to follow along.
+```bash
+npx serve .
+# or with Python:
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000/tools/` in your browser.
+
+---
+
+## Live Hosted Tools on colorwander.app
+
+Want to try all five hosted tools online right now?
+- [Color Palette from Photo](https://colorwander.app/tools/palette-from-photo) · [Photo to Yarn Palette](https://colorwander.app/tools/photo-to-yarn-palette/) · [Color Card Maker](https://colorwander.app/tools/color-card-maker) · [Color Harmony Generator](https://colorwander.app/tools/color-harmony) · [Color Wheel Spinner](https://colorwander.app/tools/color-wheel)
