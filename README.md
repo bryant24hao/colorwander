@@ -19,8 +19,8 @@
   <a href="https://colorwander.app/">
     <img src="https://img.shields.io/badge/Website-colorwander.app-5C6E8A?style=for-the-badge&logo=safari&logoColor=white" alt="ColorWander Official Website" />
   </a>
-  <a href="https://colorwander.app/tools/">
-    <img src="https://img.shields.io/badge/Web%20Tools-5%20Free%20Tools-F4B89D?style=for-the-badge&logoColor=1A1A1A" alt="Free Online Color Tools" />
+  <a href="https://bryant24hao.github.io/colorwander/tools/">
+    <img src="https://img.shields.io/badge/Live%20Demo-Interactive%20Workbench-F4B89D?style=for-the-badge&logo=googlechrome&logoColor=1A1A1A" alt="Try ColorWander Open Web Tools Live" />
   </a>
 </p>
 
@@ -116,17 +116,19 @@ node bin/colorwander-colors.mjs contrast "#1A1A1A" "#F0EEE9"
 node bin/colorwander-colors.mjs export "#F0EEE9,#1A1A1A,#F4B89D,#5C6E8A" --format tailwind
 ```
 
-### Run the 3 Pure-Frontend Web Tools Locally
+### Try the 3 Pure-Frontend Web Tools Live (or Run Locally)
+
+**Live Online Demo (GitHub Pages):** https://bryant24hao.github.io/colorwander/tools/
+
+- **Palette Studio:** [Live Demo](https://bryant24hao.github.io/colorwander/tools/palette-studio/) · [`source`](./tools/palette-studio/index.html) — Photo → OKLab 3-layer / k-means → CIEDE2000 Chinese/Japanese/English naming → Harmonies, OKLCH 50–950 scale, CSS / Tailwind / SVG / PNG card export
+- **Traditional Color Atlas:** [Live Demo](https://bryant24hao.github.io/colorwander/tools/traditional-colors/) · [`source`](./tools/traditional-colors/index.html) — Interactive search & CIEDE2000 HEX matcher across all 989 colors
+- **Color Walk Wheel (午后颜色转盘):** [Live Demo](https://bryant24hao.github.io/colorwander/tools/color-wheel/) · [`source`](./tools/color-wheel/index.html) — Interactive Canvas wheel (4 palettes × 12 languages) with PNG keepsake export
 
 ```bash
-# Serve the repo root with any static HTTP server (zero build, zero npm install)
+# Or serve the repo root locally with any static HTTP server (zero build, zero npm install)
 npx serve .
 # Open http://localhost:3000/tools/
 ```
-
-- **Palette Studio:** [`tools/palette-studio/index.html`](./tools/palette-studio/index.html) — Photo → OKLab 3-layer / k-means → CIEDE2000 Chinese/Japanese/English naming → Harmonies, OKLCH 50–950 scale, CSS / Tailwind / SVG / PNG card export
-- **Traditional Color Atlas:** [`tools/traditional-colors/index.html`](./tools/traditional-colors/index.html) — Interactive search & CIEDE2000 HEX matcher across all 989 colors
-- **Color Walk Wheel:** [`tools/color-wheel/index.html`](./tools/color-wheel/index.html) — Interactive Canvas wheel (4 palettes × 12 languages) with PNG keepsake export
 
 ### Drop-in Datasets & Exports (`data/`)
 

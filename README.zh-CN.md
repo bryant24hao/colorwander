@@ -19,8 +19,8 @@
   <a href="https://colorwander.app/zh/">
     <img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-colorwander.app-5C6E8A?style=for-the-badge&logo=safari&logoColor=white" alt="ColorWander 中文官网" />
   </a>
-  <a href="https://colorwander.app/zh/tools/">
-    <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E5%B7%A5%E5%85%B7-5%20%E6%AC%BE%E5%85%8D%E8%B4%B9%E9%85%8D%E8%89%B2%E5%B7%A5%E5%85%B7-F4B89D?style=for-the-badge&logoColor=1A1A1A" alt="免费在线配色工具" />
+  <a href="https://bryant24hao.github.io/colorwander/tools/">
+    <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%20Demo-3%20%E6%AC%BE%E5%BC%80%E6%BA%90%E4%BA%A4%E4%BA%92%E5%B7%A5%E5%85%B7-F4B89D?style=for-the-badge&logo=googlechrome&logoColor=1A1A1A" alt="在线体验 ColorWander 开源网页工具" />
   </a>
 </p>
 
@@ -113,16 +113,19 @@ node bin/colorwander-colors.mjs contrast "#1A1A1A" "#F0EEE9"
 node bin/colorwander-colors.mjs export "#F0EEE9,#1A1A1A,#F4B89D,#5C6E8A" --format tailwind
 ```
 
-### 本地直接运行 3 款纯前端交互工具（无需打包、零安装）
+### 在线体验 3 款纯前端开源工具（也支持本地零构建运行）
+
+**在线体验（GitHub Pages）：** https://bryant24hao.github.io/colorwander/tools/
+
+- **Palette Studio（照片取色与传统色命名）**：[在线体验](https://bryant24hao.github.io/colorwander/tools/palette-studio/) · [`源码`](./tools/palette-studio/index.html)
+- **Traditional Color Atlas（989 色中日英传统色图鉴）**：[在线体验](https://bryant24hao.github.io/colorwander/tools/traditional-colors/) · [`源码`](./tools/traditional-colors/index.html)
+- **午后颜色转盘（Color Walk Wheel）**：[在线体验](https://bryant24hao.github.io/colorwander/tools/color-wheel/) · [`源码`](./tools/color-wheel/index.html)
 
 ```bash
+# 或直接在本地启动任意静态服务器（无需打包、零安装）
 npx serve .
 # 浏览器打开 http://localhost:3000/tools/
 ```
-
-- **Palette Studio（照片取色与传统色命名）**：[`tools/palette-studio/index.html`](./tools/palette-studio/index.html)
-- **Traditional Color Atlas（989 色中日英传统色图鉴）**：[`tools/traditional-colors/index.html`](./tools/traditional-colors/index.html)
-- **午后颜色转盘（Color Walk Wheel）**：[`tools/color-wheel/index.html`](./tools/color-wheel/index.html)
 
 ### 开箱即用的数据集与多格式导出（`data/`）
 
